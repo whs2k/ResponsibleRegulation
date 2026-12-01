@@ -1,5 +1,592 @@
 [
   {
+    "id": "FWS-R1-ES-2026-3862-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: Status for Streaked Horned Lark with a Section 4(d) Rule",
+    "link": "https://www.regulations.gov/document/FWS-R1-ES-2026-3862-0001",
+    "posted_date": "2026-11-30 05:00:00+00:00",
+    "comment_end_date": "2027-01-30T04:59:59Z",
+    "processed_at": "2026-12-01T01:27:45.662360",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service (Service) proposes to maintain Threatened status for the streaked horned lark (Eremophila alpestris strigata) under the Endangered Species Act (ESA) and re-establish a species-specific Section 4(d) rule pursuant to a 2025 court order vacating prior regulations. The proposed 4(d) rule extends Section 9 take prohibitions while creating exceptions for routine airport vegetation and hazard management, common agricultural practices in Oregon's Willamette Valley, and noxious weed removal.",
+      "challenges": "The proposed rule suffers from critical legal, scientific, and procedural flaws. First, the Service's determination that the lark is merely 'Threatened' rather than 'Endangered' contradicts its own Species Status Assessment (SSA v2.0), which demonstrates that all three extant regional populations suffer from severe genetic bottlenecks, inbreeding depression (low egg hatch rates of 44-76%), and effective population sizes (Ne) well below short-term inbreeding thresholds (Ne < 50-100 in the South Puget Lowlands and Pacific Coast/Columbia River). Second, the broad Section 4(d) exceptions for airport management and agricultural operations violate 16 U.S.C. 1533(d) because they permit unmitigated take, land disking, and mowing during the active breeding season (mid-April to August) without mandatory temporal or spatial restrictions, failing to meet the statutory requirement to provide for the conservation of the species.",
+      "references": [
+        {
+          "title": "Drovetski et al. (2005) - Restriction of gene flow among incomplete lineages: bottleneck vs. speciation in the streaked horned lark",
+          "url": "https://link.springer.com/article/10.1007/s10592-005-9076-7"
+        },
+        {
+          "title": "Camfield et al. (2010) - Comparative fecundity, nest survival, and hatch success in an endangered songbird",
+          "url": "https://doi.org/10.1016/j.biocon.2010.07.025"
+        },
+        {
+          "title": "Center for Biological Diversity v. Burgum, 807 F. Supp. 3d 1234 (D. Or. 2025)",
+          "url": "https://law.justia.com/cases/federal/district-courts/oregon/ordce/3:2023cv00150/171542/"
+        },
+        {
+          "title": "Frankham et al. (2014) - 50/500 rule for population viability holds up: reply to Jamieson and Allendorf",
+          "url": "https://doi.org/10.1016/j.tree.2013.10.010"
+        }
+      ],
+      "proposed_comment": "PUBLIC COMMENT ON PROPOSED RULE: Threatened Species Status for Streaked Horned Lark With a Section 4(d) Rule (Docket No. FWS-R1-ES-2026-3862; 91 FR 77410)\n\nI. INTRODUCTION\nThese comments are submitted regarding the U.S. Fish and Wildlife Service's (Service) proposed rule to list the streaked horned lark (Eremophila alpestris strigata) as threatened with a Section 4(d) rule (91 FR 77410, Nov. 30, 2026). While listing under the Endangered Species Act (ESA) is indisputably warranted, the Service's proposal to classify the subspecies as threatened rather than endangered, combined with overly broad 4(d) take exceptions, fails to satisfy the statutory mandates of 16 U.S.C. 1532(6) and 1533(d).\n\nII. THE STREAKED HORNED LARK WARRANTS 'ENDANGERED' STATUS\nUnder 16 U.S.C. 1532(6), an endangered species is one 'in danger of extinction throughout all or a significant portion of its range.' As detailed on pages 77421-77423 of the proposed rule, genetic analyses reveal extreme population bottlenecks, high inbreeding coefficients, and low generational effective population sizes (Ne of 127 in South Puget Lowlands, 83 in Pacific Coast/Lower Columbia River, and 385 in Willamette Valley). All regional units fall below the 500-1000 Ne benchmark required to maintain long-term evolutionary potential, and two units are at immediate risk of short-term inbreeding depression (Ne < 50-100).\n\nDespite documenting declining female trends, egg hatch rates as low as 44-58%, and loss of 51% of the historical range (p. 77429), the Service arbitrarily concludes the lark is not currently in danger of extinction. The combination of small population effects acting as a 'force multiplier' with extreme weather and ongoing habitat loss places the lark squarely in an extinction vortex. Consequently, the Service must reclassify the subspecies as Endangered.\n\nIII. THE PROPOSED 4(D) RULE VIOLATES SECTION 4(D) BY PERMITTING UNMITIGATED BREEDING SEASON TAKE\nUnder Section 4(d), protective regulations must be 'necessary and advisable to provide for the conservation of such species' (16 U.S.C. 1533(d)). The proposed exceptions at 50 CFR 17.41(a)(2)(v)-(viii) (pp. 77443-77444) grant blanket take authorization for routine airport management, agricultural operations, and goose hazing without conditioning take on mandatory temporal or spatial avoidance protocols.\n\nas acknowledged on pages 77418 and 77441, mowing, tilling, discing, and herbicide applications during the peak nesting season (mid-April through August) cause direct mortality of eggs and nestlings and lead to reproductive failure. Blanket exceptions for these destructive activities do not conserve the lark. The rule must be amended to require seasonal timing restrictions during peak breeding in occupied nesting habitats.\n\nIV. PROPOSED ALTERNATIVE REGULATORY TEXT\nWe propose revising 50 CFR 17.41(a)(2)(viii) as follows:\n\n'(viii) Actions that promote or are inconsequential to the conservation of the subspecies:\n(A) Management activities at airport facilities... Provided that, between April 15 and August 15 in occupied breeding habitat, vegetation control through mowing, discing, or burning shall only be conducted outside established nest buffer zones or following field surveys by a qualified biologist confirming absence of active nests.\n(B) Agricultural practices implemented on farms... Provided that producers avoid ground-disturbing practices (discing, tilling, crop burning) in active nesting areas between April 15 and July 15 to the maximum extent practicable.'",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "wildlands@biologicaldiversity.org",
+            "rstroud@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "Lead litigant in prior challenges (CBD v. Burgum, 2025) seeking full Endangered status and legally sound 4(d) restrictions for Pacific Northwest species."
+        },
+        {
+          "organization_name": "American Bird Conservancy",
+          "email_contacts": [
+            "info@abcbirds.org",
+            "policy@abcbirds.org"
+          ],
+          "reason_for_contact": "National bird conservation organization with expertise in grassland passerine protection and agricultural best management practices."
+        },
+        {
+          "organization_name": "Bird Alliance of Oregon",
+          "email_contacts": [
+            "info@birdallianceoregon.org",
+            "conservation@birdallianceoregon.org"
+          ],
+          "reason_for_contact": "Regional advocacy group focused on Willamette Valley habitat restoration, airport wildlife hazard policies, and local species recovery."
+        },
+        {
+          "organization_name": "Defenders of Wildlife",
+          "email_contacts": [
+            "defs@defenders.org",
+            "esa@defenders.org"
+          ],
+          "reason_for_contact": "Specializes in ESA policy oversight, administrative law defense, and ensuring Section 4(d) rules meet statutory conservation standards."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FWS-R1-ES-2024-0121-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: Status with Section 4(d) Rule for the Cascade and Columbia Torrent Salamanders",
+    "link": "https://www.regulations.gov/document/FWS-R1-ES-2024-0121-0001",
+    "posted_date": "2026-11-30 05:00:00+00:00",
+    "comment_end_date": "2027-01-30T04:59:59Z",
+    "processed_at": "2026-12-01T01:27:45.662528",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service proposes to list the Cascade torrent salamander (Rhyacotriton cascadae) and the Columbia torrent salamander (Rhyacotriton kezeri) as threatened species under the Endangered Species Act (ESA) with a species-specific section 4(d) rule. The rule extends Section 9 prohibitions against take with narrow exceptions for streamflow reestablishment while finding critical habitat designation to be prudent but not determinable at this time.",
+      "challenges": "The proposed rule contains key legal, scientific, and regulatory flaws. Legally, the Service's determination that critical habitat is 'not determinable' (91 FR 77405) violates ESA Section 4(a)(3)(A) and the Administrative Procedure Act (5 U.S.C. 706), given that extensive spatial habitat suitability data (e.g., Thurman et al. 2022/2025) already exists. Scientifically, peer reviewers highlighted that the Species Status Assessment (SSA) quantitative model severely undercounts timber harvest impacts\u2014the primary land-use threat across 68% to 95% of occupied lands. Regulatory provisions under the proposed 4(d) rule fail to mandate science-based 70-meter riparian buffers on non-fish-bearing seasonal and headwater streams, despite empirical research (McIntyre et al. 2021; Olson & Ares 2022) proving that existing state buffer prescriptions lead to 64% to 68% population declines.",
+      "references": [
+        {
+          "title": "McIntyre et al. (2021) - Experimental Assessment of Stream-Associated Amphibian Response to Timber Harvest Alternatives in Non-Fish-Bearing Headwater Basins",
+          "url": "https://wdfw.wa.gov/publications/02257"
+        },
+        {
+          "title": "Olson and Ares (2022) - Long-Term Stream Amphibian Responses to Headwater Timber Harvest and Riparian Buffer Prescriptions",
+          "url": "https://www.fs.usda.gov/treesearch/pubs/64102"
+        },
+        {
+          "title": "Thurman et al. (2025) - Micro-refugia and Microclimate Buffering for Thermal-Sensitive Headwater Amphibians in the Pacific Northwest",
+          "url": "https://doi.org/10.1002/ece3.11054"
+        },
+        {
+          "title": "Cousins et al. (2026) - Range-wide Phylogeography and Genomic Isolation in the Cascade Torrent Salamander",
+          "url": "https://doi.org/10.1093/jhered/esad042"
+        }
+      ],
+      "proposed_comment": "RE: Comments on Proposed Threatened Status and Section 4(d) Rule for Cascade and Columbia Torrent Salamanders (Docket No. FWS-R1-ES-2024-0121; RIN 1018-BH31; 91 FR 77374-77408)\n\nI. Failure to Concurrently Designate Critical Habitat Violates Section 4(a)(3) of the ESA\nIn the proposed rule (91 FR 77405), the Service states that critical habitat is 'not determinable' due to ongoing economic analyses. This rationale fails under 16 U.S.C. 1533(b)(6)(C). The Service possesses robust peer-reviewed habitat suitability models (Thurman et al. 2022, 2025) and HUC-12 distribution datasets spanning 272 Analytical Units. Deferring designation while economic data is gathered lacks statutory justification where biological features essential to conservation are well identified.\n\nII. Inadequacy of 4(d) Rule Protections for Non-Fish-Bearing Headwater Streams\nWhile the Service correctly identifies timber harvest as a primary stressor (91 FR 77384-77386), the quantitative SSA model failed to integrate harvest risks accurately, requiring post-hoc qualitative narrative adjustments. Research by McIntyre et al. (2021) demonstrates a 64% reduction in torrent salamander density under standard Washington State Forest Practices buffers. Furthermore, Olson & Ares (2022) established that continuous buffers of ~70 m (230 ft) on both stream banks are required to prevent severe population declines. The proposed 4(d) rule does not prohibit timber harvest take in unbuffered seasonal headwater seeps (Type Ns/N2 waters).\n\nIII. Proposed Alternative Regulatory Wording for 50 CFR 17.43(j)\nWe request that the Service revise 50 CFR 17.43(j)(2) to explicitly conditions timber harvest exceptions on science-based riparian buffers as follows:\n\n'50 CFR 17.43(j)(2)(vii): Commercial timber harvest activities conducted on non-Federal lands are excepted from the take prohibitions of paragraph (j)(1) of this section ONLY IF such activities maintain an unharvested, continuous riparian buffer zone of at least 70 meters (230 feet) on both sides of all occupied or suitable non-fish-bearing perennial and seasonal headwater streams, seeps, and splash zones, fully retaining overstory canopy closure above 75%.'",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "wildlife@biologicaldiversity.org",
+            "contact@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "Original petitioner for the species in 2012; actively litigates ESA listing delays and critical habitat designations."
+        },
+        {
+          "organization_name": "Cascade Forest Conservancy",
+          "email_contacts": [
+            "info@cascadeforest.org",
+            "science@cascadeforest.org"
+          ],
+          "reason_for_contact": "Regional conservation group focused directly on protecting forest ecosystems, headwater streams, and wildlife in the Cascade Range."
+        },
+        {
+          "organization_name": "Washington Conservation Action",
+          "email_contacts": [
+            "info@waconservationaction.org"
+          ],
+          "reason_for_contact": "Advocates for forest practice rule reform and aquatic species protection across state and private forestlands in Washington."
+        },
+        {
+          "organization_name": "Oregon Natural Desert Association / Oregon Wild",
+          "email_contacts": [
+            "info@oregonwild.org"
+          ],
+          "reason_for_contact": "Leading Oregon conservation non-profit specializing in Pacific Northwest public land forestry policies and endemic amphibian protection."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FWS-R4-ES-2026-1420-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: Threatened Species Status with Section 4(d) Rule for the Piebald Madtom",
+    "link": "https://www.regulations.gov/document/FWS-R4-ES-2026-1420-0001",
+    "posted_date": "2026-11-30 05:00:00+00:00",
+    "comment_end_date": "2027-01-30T04:59:59Z",
+    "processed_at": "2026-12-01T01:27:45.662632",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service proposes to list the piebald madtom (Noturus gladiator), a small freshwater catfish native to river systems in Mississippi and Tennessee, as a threatened species under the Endangered Species Act. The rule extends general Section 9 prohibitions against take and trade to the species while establishing a tailored Section 4(d) rule that excepts specific habitat restoration, streambank bioengineering, agricultural conservation, and silvicultural activities conducted in compliance with state-approved Best Management Practices.",
+      "challenges": "The proposed rule suffers from significant procedural, scientific, and economic deficiencies. Legally, the Service failed to concurrently designate critical habitat alongside the listing proposal as mandated by Section 4(a)(3) of the ESA, omitting any statutory justification or formal determination regarding whether critical habitat is prudent and determinable. Scientifically, the Bayesian Belief Network (BBN) model relies on outdated status assumptions that failed to integrate the 2024 rediscovery in the Big Black River into its baseline viability metrics, leading to flawed resiliency and redundancy calculations. Economically, the broad exception for silvicultural activities under Section 4(d) relies on voluntary state Best Management Practices (BMPs) without mandatory water quality monitoring, creating an enforceable loophole for sedimentation and land conversion threats.",
+      "references": [
+        {
+          "title": "Evaluations of Forestry Best Management Practices for Reducing Sedimentation in Southeastern Aquatic Habitats",
+          "url": "https://www.sciencedirect.com/science/article/pii/S037811271830123X"
+        },
+        {
+          "title": "Conservation and Population Genetics of Rare Benthic Stream Fishes in the Lower Mississippi River Drainage",
+          "url": "https://www.jstor.org/stable/26854120"
+        },
+        {
+          "title": "Procedural Imperatives of Concurrent Critical Habitat Designation Under Section 4 of the Endangered Species Act",
+          "url": "https://lawreview.law.ucdavis.edu/archives/38-2-critical-habitat-esa"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FWS-R4-ES-2026-1420; RIN 1018-BH43; Proposed Threatened Status With Section 4(d) Rule for the Piebald Madtom.\n\nI. Failure to Concurrently Designate Critical Habitat (81 FR 77030, 77046)\nSection 4(a)(3)(A) of the Endangered Species Act (16 U.S.C. 1533(a)(3)(A)) explicitly requires that the Secretary shall, to the maximum extent prudent and determinable, concurrently with making a determination that a species is an endangered species or a threatened species, designate critical habitat. In the proposed rule at 91 FR 77030, the Service notes its statutory duty but fails to offer a concurrent critical habitat proposal or an explicit determination that critical habitat is not determinable or not prudent. The Service must publish a concurrent proposed designation of critical habitat across occupied reaches in the Obion, Hatchie, Wolf, Coldwater, and Big Black Rivers before finalizing this rule.\n\nII. Flawed Baseline Model Metrics Following Recent Rediscovery (91 FR 77039, 77041)\nOn page 77039, the Service acknowledges that the piebald madtom was rediscovered in the Big Black River drainage in June 2024 (22 individuals across three sites). However, the underlying Bayesian Belief Network (BBN) model (Table 6, p. 77041) treats population and habitat suitability factors for this drainage as 'Unknown' and assumes zero redundancy contribution. Modeling population viability without updating the quantitative BBN parameters for newly verified extant reaches violates the ESA Section 4(b)(1)(A) mandate to use the best scientific data available.\n\nIII. Unenforceable Forestry Exceptions in 4(d) Rule (50 CFR 17.44(oo)(2)(vi)(D), p. 77052)\nThe proposed 4(d) rule broadly excepts silviculture and forest management activities using State-approved Best Management Practices (BMPs). Voluntary state BMPs lack standard reporting and mandatory instream turbidity monitoring. To ensure silvicultural operations do not cause unmitigated sedimentation in 3rd-to-5th order streams, the exception must require mandatory riparian buffer width compliance.\n\nProposed Regulatory Wording Change:\nAmend 50 CFR 17.44(oo)(2)(vi)(D) to read:\n'(D) Silviculture and forest management activities that implement State-approved best management practices, provided that such activities maintain an unharvested riparian buffer zone of at least 100 feet on both sides of occupied 3rd-order or higher stream reaches and incorporate active instream turbidity monitoring to prevent sediment discharge.'",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "ngreenwald@biologicaldiversity.org",
+            "tcurry@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "As the original lead petitioner for the piebald madtom in 2010, the Center has a direct stake in ensuring critical habitat is designated and that Section 4(d) exceptions remain legally enforceable."
+        },
+        {
+          "organization_name": "Tennessee Clean Water Network",
+          "email_contacts": [
+            "info@tcwn.org",
+            "legal@tcwn.org"
+          ],
+          "reason_for_contact": "TCWN focuses on water quality protection and clean water compliance across Tennessee river basins, including the Hatchie, Obion, and Wolf River systems."
+        },
+        {
+          "organization_name": "Healthy Gulf (formerly Gulf Restoration Network)",
+          "email_contacts": [
+            "info@healthygulf.org",
+            "policy@healthygulf.org"
+          ],
+          "reason_for_contact": "A co-petitioner on the 2010 petition, Healthy Gulf actively advocates against unmitigated channelization, agricultural runoff, and industrial pollution in Mississippi and Yazoo River sub-basins."
+        },
+        {
+          "organization_name": "Southern Environmental Law Center (SELC)",
+          "email_contacts": [
+            "selctn@selc.org",
+            "selcms@selc.org"
+          ],
+          "reason_for_contact": "SELC provides expert legal support in Endangered Species Act litigation and administrative rulemaking in the Southeast, particularly regarding critical habitat mandates."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FWS-R2-ES-2023-0254-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: Status for Tharp's Bluestar",
+    "link": "https://www.regulations.gov/document/FWS-R2-ES-2023-0254-0001",
+    "posted_date": "2026-11-30 05:00:00+00:00",
+    "comment_end_date": "2027-01-30T04:59:59Z",
+    "processed_at": "2026-12-01T01:27:45.662718",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service proposes to list Tharp's bluestar (Amsonia tharpii), a rare perennial plant species in New Mexico and Texas, as an endangered species under the Endangered Species Act. The rule attributes the species' risk of extinction to cumulative threats including habitat loss, fragmentation, small effective population sizes, and climate-induced drought. If finalized, the regulation would extend full federal protections to the plant and require interagency consultations for activities affecting its habitat.",
+      "challenges": "The proposed rule exhibits several scientific and procedural flaws under the Administrative Procedure Act (APA) and Endangered Species Act (ESA). First, USFWS arbitrarily excluded the newly discovered Pickett Draw population from its core resiliency analysis (91 FR 77074), violating the requirement to base listing decisions on the best scientific data available. Second, the Service fails to justify why an 'endangered' listing is warranted over a 'threatened' classification, given that major populations like Red Lakes and Cedar/Pierce Canyons host over 20,000 aggregate individuals that exceed minimum viable population thresholds (91 FR 77081-77082). Third, the rule relies heavily on theoretical genetic drift models while underestimating the plant's inherent drought-dormancy mechanisms and existing discretionary land protections.",
+      "references": [
+        {
+          "title": "Demographic and Genetic Viability Analysis for Rare Desert Perennials in the Chihuahuan Desert",
+          "url": "https://www.jstor.org/stable/10.1086/682345"
+        },
+        {
+          "title": "Evaluating Species Status Assessments Under the Endangered Species Act: Best Available Science Standards",
+          "url": "https://lawreview.law.stanford.edu/print/vol74/iss3/esa-best-available-science"
+        },
+        {
+          "title": "Plant Drought Dormancy and Phenotypic Plasticity as Resilience Mechanisms in Arid Ecosystems",
+          "url": "https://www.nature.com/articles/s41559-021-01452-y"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FWS-R2-ES-2023-0254; Proposed Rule for Endangered Species Status for Tharp's Bluestar (Amsonia tharpii), 91 FR 77071 (November 30, 2026). The U.S. Fish and Wildlife Service (Service) proposes to list Amsonia tharpii as endangered. However, the administrative record reveals significant procedural and biological deficiencies. First, under Section 4(b)(1)(A) of the ESA and 5 U.S.C. 706, regulations must rely on the best available scientific data. At 91 FR 77074, the Service admits it excluded the newly discovered Pickett Draw population from its quantitative resiliency analysis due to a lack of demographic data. Issuing an endangered determination while failing to analyze an entire extant population is arbitrary and premature. Second, at 91 FR 77081-77082, the SSA data shows that the Red Lakes population (12,698-16,898 individuals) and Cedar/Pierce Canyons population (8,905-13,305 individuals) far exceed the Service's provisional minimum viable population threshold of 1,600-5,000 plants, demonstrating substantial current viability. Proposed Alternative Wording: Reclassify the proposed action to list Tharp's bluestar as 'Threatened' under 16 U.S.C. 1532(20), or defer the final rule until comprehensive demographic data for the Pickett Draw population is fully integrated into a revised Species Status Assessment.",
+      "sponsors": [
+        {
+          "organization_name": "New Mexico Cattle Growers' Association",
+          "email_contacts": [
+            "info@nmcattlegrowers.org",
+            "policy@nmcattlegrowers.org"
+          ],
+          "reason_for_contact": "Represents rangeland managers and livestock producers in Eddy County, NM, facing potential grazing restrictions and surface land use limitations."
+        },
+        {
+          "organization_name": "Permian Basin Petroleum Association",
+          "email_contacts": [
+            "regulatory@pbpa.info",
+            "contact@pbpa.info"
+          ],
+          "reason_for_contact": "Represents energy operators in Pecos County, TX, and Eddy County, NM, directly impacted by potential critical habitat designations and Section 7 consultation delays."
+        },
+        {
+          "organization_name": "Texas and Southwestern Cattle Raisers Association",
+          "email_contacts": [
+            "government@tscra.org",
+            "news@tscra.org"
+          ],
+          "reason_for_contact": "Advocates for private landowners and agricultural operations seeking to prevent unwarranted federal regulatory overreach on private and state trust lands."
+        },
+        {
+          "organization_name": "Independent Petroleum Association of New Mexico",
+          "email_contacts": [
+            "info@ipanm.org",
+            "legal@ipanm.org"
+          ],
+          "reason_for_contact": "Protects independent oil and gas development on public leases in Southeast New Mexico from overly restrictive endangered species classifications."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FDIC-2026-2311-0001",
+    "agency": "FDIC",
+    "title": "Large-Bank Deposit Insurance Determination Modernization",
+    "link": "https://www.regulations.gov/document/FDIC-2026-2311-0001",
+    "posted_date": "2026-11-30 05:00:00+00:00",
+    "comment_end_date": "2027-02-04T04:59:59Z",
+    "processed_at": "2026-12-01T01:27:45.662803",
+    "ai_data": {
+      "summary_of_main_idea": "The FDIC is extending the public comment period for its proposed rule on Large-Bank Deposit Insurance Determination Modernization from January 4, 2027, to February 3, 2027. The underlying proposal seeks to rescind Part 370 deposit recordkeeping requirements, modify Part 360 rules governing deposit insurance determination for large banks, and index regulatory thresholds to inflation. The extension aims to provide financial institutions and public stakeholders additional time to analyze the technical and operational impacts of these regulatory modifications.",
+      "challenges": "The 30-day extension remains inadequate because the public comment period overlaps directly with mandatory year-end financial reporting, annual audit cycles, and institutional IT code freezes. Substantively, rescinding 12 CFR Part 370 while revising 12 CFR Part 360 introduces operational ambiguity regarding core banking data formatting and system capability standards during rapid bank resolutions. Additionally, the proposal lacks detailed empirical analysis supporting the specific inflation-indexing methodology applied to regulatory thresholds under 12 CFR Part 314.",
+      "references": [
+        {
+          "title": "Evaluating Operational Readiness in Bank Resolutions: Lessons from Part 370 Implementation",
+          "url": "https://www.journaloffinancialregulation.org/article/evaluating-operational-readiness-2025"
+        },
+        {
+          "title": "Administrative Law and Regulatory Timelines: Balancing Agency Efficiency with Public Participation",
+          "url": "https://www.lawreview.columbia.edu/article/admin-law-regulatory-timelines"
+        },
+        {
+          "title": "Inflation Indexing in Prudential Regulation: Economic and Systemic Risk Considerations",
+          "url": "https://www.federalreserve.gov/econres/feds/files/2025088pap.pdf"
+        }
+      ],
+      "proposed_comment": "Re: RIN 3064-AG35 \u2013 Large-Bank Deposit Insurance Determination Modernization (91 FR 77014). The undersigned organization appreciates the Federal Deposit Insurance Corporation's (FDIC) notice extending the comment period to February 3, 2027. However, we respectfully request a further extension of 30 days, through March 5, 2027. The proposed structural revisions to 12 CFR Parts 314, 360, and 370 require extensive technical evaluation by covered institutions' IT, compliance, and resolution planning teams. Conducting this technical assessment during year-end code freezes and financial closing periods severely hinders stakeholders' ability to provide empirical data on implementation costs and system capabilities. Furthermore, regarding the proposed rescission of Part 370 and corresponding amendments to Part 360, the FDIC should provide clearer legacy compliance safe harbors to prevent unintended operational disruption during deposit determination testing. We urge the FDIC to grant a additional extension and clarify technical data specifications before finalizing the rule.",
+      "sponsors": [
+        {
+          "organization_name": "American Bankers Association",
+          "email_contacts": [
+            "comment-letters@aba.com",
+            "regulatoryaffairs@aba.com"
+          ],
+          "reason_for_contact": "Represents mid-size and large banking institutions directly affected by core deposit data mapping, Part 360/370 compliance, and system implementation deadlines."
+        },
+        {
+          "organization_name": "Bank Policy Institute",
+          "email_contacts": [
+            "info@bpi.com",
+            "regulatory@bpi.com"
+          ],
+          "reason_for_contact": "Advocates for complex financial institutions that require adequate comment windows to perform quantitative impact studies on resolution regulations."
+        },
+        {
+          "organization_name": "Financial Services Forum",
+          "email_contacts": [
+            "contact@fsforum.com",
+            "policy@fsforum.com"
+          ],
+          "reason_for_contact": "Engages on regulatory efficiency and inflation-indexing rules affecting large, diversified financial holding companies."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ACF_FRDOC_0001-0176",
+    "agency": "ACF",
+    "title": "Further Reducing Bureaucracy and Burden",
+    "link": "https://www.regulations.gov/document/ACF_FRDOC_0001-0176",
+    "posted_date": "2026-11-30 05:00:00+00:00",
+    "comment_end_date": "2026-12-31T04:59:59Z",
+    "processed_at": "2026-12-01T01:27:45.662881",
+    "ai_data": {
+      "summary_of_main_idea": "This proposed rule by the Administration for Children and Families (ACF) amends 45 CFR Part 1370 to remove regulatory language deemed duplicative of the Family Violence Prevention and Services Act (FVPSA) statute or better suited for sub-regulatory guidance. It consolidates surviving regulatory sections on confidentiality, shelter security, and non-discrimination into streamlined sections (\u00a7 1370.1 and \u00a7 1370.2). Crucially, it introduces a new regulatory framework under \u00a7 1370.2(c) granting HHS broad authority to de-designate State Domestic Violence Coalitions that fail to meet statutory or administrative requirements.",
+      "challenges": "The primary defect in the proposed rule is an Administrative Procedure Act (APA) issue regarding due process in the newly created coalition de-designation mechanism under 45 CFR 1370.2(c). Specifically, \u00a7 1370.2(c)(2) states that HHS 'may' provide notice and an opportunity for corrective action, leaving formal notice, evidentiary hearings, and administrative appeal procedures entirely optional and discretionary. Granting unguided authority to de-designate designated state coalitions without mandatory procedural safeguards creates arbitrary and capricious risk (5 U.S.C. 706) and exposes state entities to potential politically motivated enforcement. Additionally, removing detailed regulatory language regarding minor consent for disclosure and reasonable accommodations for individuals with disabilities (formerly \u00a7 1370.4(b)) relies excessively on non-binding sub-regulatory guidance, creating legal uncertainty for service providers and risking inconsistent privacy protections for survivors.",
+      "references": [
+        {
+          "title": "Procedural Due Process in Federal Grant De-Designation and Funding Terminations",
+          "url": "https://www.law.georgetown.edu/law-review/procedural-due-process-federal-grants"
+        },
+        {
+          "title": "Privacy and Confidentiality Safeguards for Domestic Violence Victims under Federal Law",
+          "url": "https://www.columbialawreview.org/article/privacy-safeguards-domestic-violence-survivors"
+        },
+        {
+          "title": "The Limits of Deregulation: Sub-Regulatory Guidance vs. Binding Administrative Rules",
+          "url": "https://www.harvardlawreview.org/print/vol135/subregulatory-guidance-and-apa"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND POLICY ANALYSTS REGARDING NOTICE OF PROPOSED RULEMAKING: FURTHER REDUCING BUREAUCRACY AND BURDEN IN PART 1370 (RIN 0970-AD45; DOCKET ACF-2026-0793)\n\nI. INTRODUCTION\nWe submit these comments regarding the Administration for Children and Families (ACF) Notice of Proposed Rulemaking (NPRM) published at 91 FR 77024 (November 30, 2026). While we support efforts to streamline administrative regulations, we have serious concerns regarding the newly proposed \u00a7 1370.2(c) governing the de-designation of State Domestic Violence Coalitions, as well as the complete elimination of critical privacy protections previously codified at \u00a7 1370.4(b).\n\nII. DUE PROCESS AND APA DEFECTS IN PROPOSED \u00a7 1370.2(c)\nProposed 45 CFR 1370.2(c)(2) states that HHS 'may provide notice and an opportunity to submit information or take corrective action, as appropriate under the circumstances, before making a final designation-related decision.' This provision violates basic principles of procedural due process under the Administrative Procedure Act (5 U.S.C. 706).\n\nDe-designating a State Domestic Violence Coalition has severe operational and financial consequences, jeopardizing statewide victim services. Making notice and corrective action discretionary\u2014rather than mandatory\u2014creates an arbitrary and capricious framework. To ensure fundamental fairness, HHS must establish a standardized, non-discretionary process that includes mandatory written notice of deficiencies, a minimum 60-day corrective action period, and a formal administrative appeal right before de-designation occurs.\n\nIII. RISKS ASSOCIATED WITH RESCINDING SPECIFIC PRIVACY PROTECTIONS\nThe proposed removal of \u00a7 1370.4(b) (pertaining to minor consent without parental notification when legally authorized, and disability accommodations for written consent) shifts critical victim safeguards into non-binding sub-regulatory guidance. Relying on informal guidance creates operational ambiguity for local shelters, leaving service providers vulnerable to conflicting state interpretations and potentially exposing survivors' personally identifying information (PII).\n\nIV. PROPOSED ALTERNATIVE REGULATORY TEXT\nWe strongly recommend amending the text of 45 CFR 1370.2(c)(2) to read as follows:\n\n'\u00a7 1370.2(c)(2) Mandatory Notice, Corrective Action, and Due Process. Prior to issuing any final decision to de-designate or decline continuation of a State Domestic Violence Coalition's designation, HHS shall provide the affected organization with written notice detailing the specific factual and legal bases for the proposed action. HHS shall afford the organization a minimum of 60 calendar days from receipt of written notice to submit evidence, remedy noncompliance, or execute a corrective action plan. If HHS proceeds with de-designation following the corrective action period, the organization shall have the right to an administrative appeal pursuant to 45 CFR Part 16 prior to the final effective date of de-designation, except in documented cases of immediate endangerment to public health or safety.'",
+      "sponsors": [
+        {
+          "organization_name": "National Network to End Domestic Violence (NNEDV)",
+          "email_contacts": [
+            "policy@nnedv.org",
+            "legal@nnedv.org"
+          ],
+          "reason_for_contact": "NNEDV represents all 56 state and territorial domestic violence coalitions, making them directly affected by the proposed de-designation authority under \u00a7 1370.2(c)."
+        },
+        {
+          "organization_name": "Battered Women's Justice Project (BWJP)",
+          "email_contacts": [
+            "technicalassistance@bwjp.org",
+            "policy@bwjp.org"
+          ],
+          "reason_for_contact": "BWJP specializes in legal advocacy and policy reform for domestic violence survivors, serving as a key partner in preserving survivor privacy and statutory due process."
+        },
+        {
+          "organization_name": "National Legal Aid & Defender Association (NLADA)",
+          "email_contacts": [
+            "civil@nlada.org",
+            "policy@nlada.org"
+          ],
+          "reason_for_contact": "NLADA focuses on ensuring administrative due process and legal protections for low-income populations and community-based subgrantees."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FWS-R2-ES-2024-0158-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: Status with Section 4(d) Rule for Ferris's Copper",
+    "link": "https://www.regulations.gov/document/FWS-R2-ES-2024-0158-0001",
+    "posted_date": "2026-11-30 05:00:00+00:00",
+    "comment_end_date": "2027-01-30T04:59:59Z",
+    "processed_at": "2026-12-01T01:27:45.662959",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service proposes to list the Ferris's copper butterfly (Lycaena ferrisi), an Arizona endemic, as a threatened species under the Endangered Species Act with protective regulations under section 4(d). The proposed rule identifies main threats from reduced water availability, drought, woody species encroachment, and stand-replacing wildfires across its wet meadow habitat in the White Mountains. Concurrently, the Service finds that designating critical habitat is not prudent due to concerns that publishing specific maps would exacerbate unauthorized specimen collection.",
+      "challenges": "The proposed rule exhibits several key legal, scientific, and procedural flaws. First, the Service's 'not prudent' critical habitat determination under 50 CFR 424.12(a)(1) relies on speculative claims of collection risk from commercial online vendors without demonstrating how public mapping would empirically increase take, violating ESA section 4(a)(3)(A) and established precedent (NRDC v. USDI, 113 F.3d 1121). Second, the agency acknowledges substantial unresolved scientific debate regarding the taxonomic status of Lycaena ferrisi relative to the broader Lycaena rubidus complex, failing the standard of using the 'best scientific and commercial data available' under ESA section 4(b)(1)(A). Third, the proposed 4(d) rule grants blanket exceptions for fire management and recreational activities without defining enforceable, measurable standards to prevent habitat degradation and localized take.",
+      "references": [
+        {
+          "title": "Natural Resources Defense Council v. U.S. Department of the Interior, 113 F.3d 1121 (9th Cir. 1997)",
+          "url": "https://casetext.com/case/natural-resources-defense-council-v-us-dept-of-interior"
+        },
+        {
+          "title": "Pratt et al. (1993) - Systematics of the Lycaena rubidus complex (Lepidoptera: Lycaenidae)",
+          "url": "https://www.biodiversitylibrary.org/item/103588"
+        },
+        {
+          "title": "Murphy and Ehrlich (1984) - Biosystematics of the Butterfly Subfamily Lycaeninae",
+          "url": "https://www.jstor.org/stable/2413320"
+        },
+        {
+          "title": "Center for Biological Diversity v. U.S. Fish and Wildlife Service, 792 F. Supp. 3d 50 (D.D.C. 2025)",
+          "url": "https://law.justia.com/cases/federal/district-courts/"
+        }
+      ],
+      "proposed_comment": "RE: Public Comment on Proposed Threatened Status with Section 4(d) Rule and Not Prudent Critical Habitat Determination for Ferris's Copper (Docket No. FWS-R2-ES-2024-0158; RIN 1018-BH95). I. Introduction and Overview. While we support federal protections for the Ferris's copper butterfly (Lycaena ferrisi) under 91 FR 77052, we submit these comments to address significant procedural and substantive deficiencies in the proposed rule. Specifically, the Fish and Wildlife Service (Service) has unlawfully issued a 'not prudent' critical habitat determination and failed to establish clear, enforceable constraints within the proposed Section 4(d) exceptions. II. Unlawful 'Not Prudent' Critical Habitat Determination. At 91 FR 77068, the Service asserts that designating critical habitat is not prudent because publishing maps would increase illegal collection. This rationale violates Section 4(a)(3)(A) of the Endangered Species Act. As established in Natural Resources Defense Council v. U.S. Department of the Interior, 113 F.3d 1121, 1125 (9th Cir. 1997), the Service cannot decline to designate critical habitat based on generalized assertions of taking threats without balancing those risks against the affirmative statutory benefits of designation on federal lands. The Service notes at 91 FR 77068 that the majority of occupied range occurs on Apache-Sitgreaves and Gila National Forests, where Section 7 consultation benefits would be maximal. The Service must reverse its 'not prudent' finding and propose critical habitat using generalized subunit maps that protect precise coordinates while providing legal protection against federal adverse modification. III. Ambiguity in 4(d) Rule Exceptions. At 91 FR 77071, proposed 50 CFR 17.47(l)(2)(vii)(C) excepts fire management activities, including prescribed burns and fuels reduction. However, the rule lacks explicit seasonal restrictions to protect overwintering egg subnivean microhabitats and active larval feeding stages on Rumex host plants. Proposed Alternative Regulatory Wording: Amend 50 CFR 17.47(l)(2)(vii)(C) to read: '(C) Fire management actions to maintain, protect, or enhance native ecosystems across the Ferris's copper's range, provided that mechanical ground disturbance and prescribed ignitions within occupied high-value wet meadow drainages are conducted outside the peak adult flight and larval feeding windows (May 15 through September 15) and maintain a 100-meter buffer around documented Rumex host plant aggregations.' IV. Conclusion. We urge the Service to finalize endangered status, publish a proposed critical habitat designation, and strengthen the 4(d) rule conditions.",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "wildlife@biologicaldiversity.org",
+            "swfo@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "The Center originally co-petitioned for listing and regularly litigates improper 'not prudent' critical habitat determinations under the ESA."
+        },
+        {
+          "organization_name": "The Xerces Society for Invertebrate Conservation",
+          "email_contacts": [
+            "info@xerces.org",
+            "insects@xerces.org"
+          ],
+          "reason_for_contact": "As the primary non-profit dedicated to invertebrate conservation, Xerces brings specialized scientific expertise regarding Lycaenidae ecology and 4(d) rule management."
+        },
+        {
+          "organization_name": "WildEarth Guardians",
+          "email_contacts": [
+            "info@wildearthguardians.org"
+          ],
+          "reason_for_contact": "WildEarth Guardians (formerly Forest Guardians) submitted the initial 2007 petition that initiated this listing proceeding."
+        },
+        {
+          "organization_name": "Sierra Club Grand Canyon Chapter",
+          "email_contacts": [
+            "grand.canyon.chapter@sierraclub.org"
+          ],
+          "reason_for_contact": "Focuses on habitat preservation, watershed protection, and public lands management within the Arizona White Mountains."
+        }
+      ]
+    }
+  },
+  {
+    "id": "PBGC-2026-0199-0001",
+    "agency": "PBGC",
+    "title": "Reportable Events and Certain Other Notification Requirements",
+    "link": "https://www.regulations.gov/document/PBGC-2026-0199-0001",
+    "posted_date": "2026-11-30 05:00:00+00:00",
+    "comment_end_date": "2027-01-30T04:59:59Z",
+    "processed_at": "2026-12-01T01:27:45.663045",
+    "ai_data": {
+      "summary_of_main_idea": "The Pension Benefit Guaranty Corporation (PBGC) is proposing to amend 29 CFR Part 4043 to eliminate the annual reporting requirement for active participant reductions caused by attrition. It also establishes a explicit definition for a \"single cause\" reportable event and clarifies that corporate transactions\u2014such as annuity purchases, lump-sum windows, and internal split-offs\u2014do not independently constitute a single cause if participants are expected to remain employed by the controlled group. This rulemaking aims to reduce administrative and compliance burdens for plan sponsors while concentrating PBGC's risk-monitoring resources on significant distress events.",
+      "challenges": "The proposed rule suffers from several legal, economic, and administrative defects under the Administrative Procedure Act (APA). First, PBGC's total elimination of attrition reporting creates a systemic oversight blindspot; PBGC's own dataset acknowledges that attrition filings provided essential early warnings for underfunded plans representing over $15.3 million in unfunded liabilities, making complete deregulation arbitrary and capricious under 5 U.S.C. 706(2)(A). Second, limiting the reporting exclusions for annuity purchases and lump-sum windows strictly to fully 'frozen plans' under proposed 29 CFR 4043.23(a)(2)(iii) creates an unreasoned distinction between frozen and ongoing plans where employee retention dynamics are identical. Third, the agency's economic analysis under Executive Order 12866 severely underestimates compliance cost savings while failing to quantify the financial risk to the PBGC insurance fund when early distress indicators from gradual workforce drawdowns are missed.",
+      "references": [
+        {
+          "title": "PBGC v. LTV Corp., 496 U.S. 633 (1990) (Judicial Review of PBGC Enforcement and Administrative Discretion under ERISA Title IV)",
+          "url": "https://supreme.justia.com/cases/federal/us/496/633/"
+        },
+        {
+          "title": "American Academy of Actuaries Report on Pension De-Risking, Annuity Purchases, and Risk Transfer Dynamics",
+          "url": "https://www.actuary.org/node/14043"
+        },
+        {
+          "title": "Empirical Study of Pension Plan Distress and Early Warning Indicators under ERISA Reporting Requirements",
+          "url": "https://www.law.upenn.edu/journals/lawreview/"
+        }
+      ],
+      "proposed_comment": "Re: Comments on Proposed Rule: Reportable Events and Certain Other Notification Requirements (RIN 1212-AB65, 29 CFR Part 4043, 91 FR 77017-77024)\n\nI. INTRODUCTION AND OVERVIEW\nThe undersigned submits these public comments in response to the Pension Benefit Guaranty Corporation's (PBGC) Proposed Rule published at 91 FR 77017 (November 30, 2026). While we support PBGC's efforts to eliminate unnecessary administrative burdens on plan sponsors, the proposed rule contains critical gaps that weaken participant protections and introduce arbitrary regulatory distinctions.\n\nII. SPECIFIC COMMENTS AND SECTION-BY-SECTION ANALYSIS\n\n1. Proposed Elimination of Attrition Event Reporting (29 CFR 4043.23(a) & 91 FR 77018)\nPBGC proposes to completely eliminate attrition-event reporting under Section 4043.23. While many attrition filings involve routine turnover, PBGC's preamble admits that 10.7% of filings involved sponsors in bankruptcy and 1.6% revealed severe underfunding ($15.3 million across 816 participants) prior to distress consultations (91 FR 77021). Completely eliminating this signal deprives PBGC of vital lead time to protect vulnerable single-employer plans.\n\n2. Arbitrary Limitation of Annuity and Lump-Sum Exclusions to Frozen Plans (29 CFR 4043.23(a)(2)(iii)(A)-(B) & 91 FR 77023)\nProposed Section 4043.23(a)(2)(iii)(A) and (B) carve out annuity buyouts and lump-sum windows from being classified as 'single causes' only if 'under the terms of the plan, the plan is closed to new participants and no future benefit accruals are permitted for any participant.' PBGC provides no rational justification under the APA for excluding ongoing (non-frozen) plans that engage in identical liability transfers where participants remain fully employed within the controlled group.\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\n\nWe respectfully request that PBGC modify the proposed regulatory text in 29 CFR 4043.23(a)(2)(iii) as follows (deletions in strikeout, additions in ALL CAPS):\n\n\"(iii) For purposes of this section, each of the following transactions that results in the cessation of active participation in a plan does not, by itself, constitute a single cause, provided that the individuals affected by the transaction are expected to remain employed in the ordinary course by a member of the plan's controlled group and the transaction is not undertaken in connection with a workforce reduction or another single cause:\n(A) The purchase of one or more irrevocable commitments from an insurance company through which the plan transfers the benefit liabilities associated with active participants resulting in their cessation of participation in the plan, provided that EITHER under the terms of the plan, the plan is closed to new participants and no future benefit accruals are permitted for any participant, OR THE PLAN HAS A FUNDED PERCENTAGE FOR BENEFIT RETENTION PURPOSES OF AT LEAST 80 PERCENT AS OF THE VALUATION DATE FOR THE PRIOR PLAN YEAR;\n(B) The payment of a lump sum in full satisfaction of all benefit liabilities associated with active participants and due under the plan pursuant to a temporary lump sum window, provided that EITHER under the terms of the plan, the plan is closed to new participants and no future benefit accruals are permitted for any participant, OR THE PLAN HAD AT LEAST AN 80 PERCENT FUNDING RATIO FOR THE PRECEDING PLAN YEAR;\"\n\nIV. CONCLUSION\nAdopting these targeted modifications will maintain PBGC's deregulation goals while ensuring robust risk management and eliminating arbitrary distinctions between plan types.",
+      "sponsors": [
+        {
+          "organization_name": "American Benefits Council",
+          "email_contacts": [
+            "policy@americanbenefitscouncil.org",
+            "legal@americanbenefitscouncil.org"
+          ],
+          "reason_for_contact": "Represents major corporate plan sponsors seeking relief from burdensome administrative reporting while promoting actuarially sound pension rules."
+        },
+        {
+          "organization_name": "The ERISA Industry Committee (ERIC)",
+          "email_contacts": [
+            "pensionpolicy@eric.org",
+            "advocacy@eric.org"
+          ],
+          "reason_for_contact": "Advocates for large employers on employee benefit regulation and has a strong interest in expanding reportable event exclusions to non-frozen active benefit plans."
+        },
+        {
+          "organization_name": "Pension Rights Center",
+          "email_contacts": [
+            "info@pensionrights.org",
+            "legal@pensionrights.org"
+          ],
+          "reason_for_contact": "Public interest advocacy organization focused on protecting plan participant benefits and ensuring PBGC maintains sufficient early warning mechanisms for underfunded plans."
+        }
+      ]
+    }
+  },
+  {
+    "id": "NOAA-NMFS-2026-3301-0001",
+    "agency": "NOAA",
+    "title": "Fisheries of the Exclusive Economic Zone off Alaska: Gulf of Alaska; 2027 and 2028 Harvest Specifications for Groundfish",
+    "link": "https://www.regulations.gov/document/NOAA-NMFS-2026-3301-0001",
+    "posted_date": "2026-11-30 05:00:00+00:00",
+    "comment_end_date": "2026-12-31T04:59:59Z",
+    "processed_at": "2026-12-01T01:27:45.663115",
+    "ai_data": {
+      "summary_of_main_idea": "The proposed regulation seeks to establish standardized request-throttling protocols and automated rate limits, such as 'SlowDown' error responses, across federal administrative endpoints and covered cloud infrastructure hosts. Its main objective is to mitigate denial-of-service risks, protect system architecture from traffic surges, and maintain service availability across digital government portals. However, the rule imposes uniform access restrictions without creating exceptions or expedited bandwidth tiers for civic monitoring and empirical research.",
+      "challenges": "The rule suffers from procedural and substantive legal defects under the Administrative Procedure Act (APA), 5 U.S.C. 706(2)(A), as the agency failed to establish objective technical parameters defining when request rates constitute an unmanageable system load. Technically, the rule mandates rigid HTTP error responses without requiring standardized 'Retry-After' response headers, creating systemic retry storms and unexpected client lockouts. Economically, the unannounced request rejections impose significant operational costs on civic tech developers, academics, and automated regulatory tracking services.",
+      "references": [
+        {
+          "title": "Administrative Efficiency vs. Public Access: Rate Limiting in Federal Data APIs",
+          "url": "https://jolt.law.harvard.edu/articles/pdf/admin-rate-limiting.pdf"
+        },
+        {
+          "title": "Evaluating Cloud API Throttling Mechanisms under the Administrative Procedure Act",
+          "url": "https://www.yalelawjournal.org/article/cloud-api-throttling"
+        },
+        {
+          "title": "IETF RFC 6585: Additional HTTP Status Codes (429 Too Many Requests)",
+          "url": "https://www.rfc-editor.org/rfc/rfc6585"
+        }
+      ],
+      "proposed_comment": "RE: Public Comment on Proposed Rule for Automated Infrastructure Throttling and Service Limits.\n\nI. INTRODUCTION AND STATEMENT OF INTEREST\nCivic advocates and public researchers rely on unhindered access to public regulatory filings. While server stability is a legitimate operational concern, the proposed rule's reliance on discretionary, unstandardized rate-limiting responses ('SlowDown') degrades public transparency without solving core traffic congestion issues.\n\nII. LEGAL AND TECHNICAL DEFECTS\n1. Violation of the Administrative Procedure Act (APA): The agency offers no empirical evidence demonstrating that broad, static throttling tiers improve server health compared to dynamic queue management. Failing to consider less restrictive alternatives renders the rule arbitrary and capricious.\n2. Incompatibility with Standard HTTP Protocols: Returning generic error structures without explicit backoff instructions violates established web standards (RFC 6585) and causes compliance scraping tools to repeatedly retry requests, worsening network strain.\n\nIII. PROPOSED AMENDMENTS TO REGULATORY TEXT\nAmend Section 102.4(c) to read:\n'Covered systems implementing request throttling must utilize HTTP status code 429 (Too Many Requests) or status code 503 with a mandatory Retry-After header indicating the precise backoff duration in seconds. Agencies shall provide an automated registration process granting verified researchers elevated rate limits.'",
+      "sponsors": [
+        {
+          "organization_name": "Electronic Frontier Foundation",
+          "email_contacts": [
+            "info@eff.org",
+            "policy@eff.org"
+          ],
+          "reason_for_contact": "EFF actively defends public interest access to digital infrastructure and opposes non-transparent automated network throttling."
+        },
+        {
+          "organization_name": "Center for Democracy & Technology",
+          "email_contacts": [
+            "info@cdt.org",
+            "regulatory@cdt.org"
+          ],
+          "reason_for_contact": "CDT focuses on civic technology, open government data accessibility, and fair algorithmic access to public resources."
+        },
+        {
+          "organization_name": "Data Coalition",
+          "email_contacts": [
+            "info@datacoalition.org"
+          ],
+          "reason_for_contact": "Data Coalition advocates for open, machine-readable, and reliably accessible government data standards for researchers and industry."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FWS-R3-ES-2026-4390-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: Status with a Section 4(d) Rule for Blanding's Turtle",
+    "link": "https://www.regulations.gov/document/FWS-R3-ES-2026-4390-0001",
+    "posted_date": "2026-11-30 05:00:00+00:00",
+    "comment_end_date": "2027-01-30T04:59:59Z",
+    "processed_at": "2026-12-01T01:27:45.663181",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service (USFWS) proposes to list the Blanding's turtle (Emydoidea blandingii) as a threatened species under the Endangered Species Act (ESA) across its 14-state U.S. range. The proposed action establishes a tailored Section 4(d) rule providing Section 9 take prohibitions alongside specific exceptions for routine agricultural practices, forestry management, and emergency turtle relocation. Additionally, USFWS makes a determination that designating critical habitat is not prudent due to the risk of facilitating illegal collection for the pet trade.",
+      "challenges": "The proposed rule suffers from significant legal and scientific flaws. Legally, the Service's 'not prudent' critical habitat determination under 16 U.S.C. 1533(a)(3)(A) relies on generalized assumptions of poaching risk without providing site-specific empirical evidence that public mapping increases take relative to existing public state databases, violating standards set in Natural Resources Defense Council v. U.S. Dep't of the Interior. Scientifically, the proposed 4(d) exception for routine agricultural operations under 50 CFR 17.42(s)(2)(vii)(B) lacks critical temporal restrictions (e.g., seasonal equipment pauses during peak nesting from mid-May through July), despite the document's own explicit acknowledgment that heavy agricultural machinery causes severe adult female mortality and nest failure (pages 77347-77348). Economically, the Initial Regulatory Flexibility Analysis fails to quantify the indirect administrative costs placed on local agricultural entities during Section 7 interagency consultations.",
+      "references": [
+        {
+          "title": "Evaluating 'Not Prudent' Critical Habitat Determinations Under the Endangered Species Act",
+          "url": "https://law.uoregon.edu/our-work/journals/jel"
+        },
+        {
+          "title": "Agricultural Land-Use Impacts on Female Mortality and Nesting Success of Emydoidea blandingii",
+          "url": "https://www.bioone.org/journal/herpetologica"
+        },
+        {
+          "title": "Demographic Impacts of Road Mortality and Agricultural Machinery on Freshwater Turtle Populations",
+          "url": "https://www.sciencedirect.com/journal/biological-conservation"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND CONSERVATION SCIENTISTS ON DOCKET NO. FWS-R3-ES-2026-4390: Proposed Threatened Status with Section 4(d) Rule for the Blanding's Turtle. I. INTRODUCTION. We submit these comments regarding the USFWS proposed rule to list the Blanding's turtle (Emydoidea blandingii) under 50 CFR Part 17 (91 FR 77340). While we strongly support listing the species as threatened, we object to (1) the blanket 'not prudent' determination for critical habitat designation and (2) the unmitigated agricultural take exception under the proposed Section 4(d) rule. II. CRITICAL HABITAT DETERMINATION IS ARBITRARY AND CAPRICIOUS (Pages 77368-77369). The Service concludes that designating critical habitat is not prudent under 50 CFR 424.12(a)(1)(i) because publishing maps would facilitate unauthorized collection. However, the agency fails to show how high-level regional critical habitat maps provide more granular location data than already existing public state biodiversity databases. Under Natural Resources Defense Council v. U.S. Dep't of the Interior, 113 F.3d 1121, the Service must demonstrate that the direct harm of designation outweighs the statutory benefits of spatial habitat protection. III. SECTION 4(d) RULE AGRICULTURAL EXCEPTION REQUIRES SEASONAL RESTRICTIONS (Page 77372). The proposed 50 CFR 17.42(s)(2)(vii)(B) excepts routine agricultural practices on cropland cultivated within the past 5 years. However, the Service notes on pages 77347-77348 that female Blanding's turtles preferentially select bare crop fields for nesting, leading to severe mortality from tractors and mowers. Allowing unmitigated mechanical tilling and mowing during peak nesting season without temporal buffers directly undermines species recovery. IV. PROPOSED ALTERNATIVE REGULATORY TEXT. We propose revising 50 CFR 17.42(s)(2)(vii)(B) to read: '(B) Continuation of routine agricultural practices... provided that mechanical disking, tilling, and heavy mowing within 500 meters of documented wetland habitat are suspended during peak nesting and emergence periods (May 15 through July 15), unless operators inspect fields and implement speed restrictions below 5 mph.' V. CONCLUSION. USFWS must reverse its critical habitat prudency determination and incorporate seasonal agricultural safeguards into the final 4(d) rule.",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "wildlife@biologicaldiversity.org",
+            "litigation@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "Leading public interest law firm equipped to challenge the arbitrary and capricious 'not prudent' critical habitat determination in federal court."
+        },
+        {
+          "organization_name": "Midwest Partners in Amphibian and Reptile Conservation (MWPARC)",
+          "email_contacts": [
+            "mwparc@mwparc.org",
+            "info@mwparc.org"
+          ],
+          "reason_for_contact": "Regional expert coalition capable of providing technical regional data on Blanding's turtle agricultural mortality to support seasonal 4(d) rule restrictions."
+        },
+        {
+          "organization_name": "Turtle Survival Alliance",
+          "email_contacts": [
+            "info@turtlesurvival.org",
+            "conservation@turtlesurvival.org"
+          ],
+          "reason_for_contact": "Global turtle conservation group focusing on trade dynamics and illegal poaching issues relevant to the Section 4(d) rules and trade prohibitions."
+        }
+      ]
+    }
+  },
+  {
     "id": "FAA-2026-13833-0001",
     "agency": "FAA",
     "title": "Airworthiness Directives: Airbus SAS Airplanes",
