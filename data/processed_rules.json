@@ -1,5 +1,228 @@
 [
   {
+    "id": "NOAA-NOS-2026-1718-0001",
+    "agency": "NOAA",
+    "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
+    "link": "https://www.regulations.gov/document/NOAA-NOS-2026-1718-0001",
+    "posted_date": "2026-12-01 05:00:00+00:00",
+    "comment_end_date": "2027-01-01T04:59:59Z",
+    "processed_at": "2026-12-02T10:21:27.259673",
+    "ai_data": {
+      "summary_of_main_idea": "NOAA proposes to amend its Coastal Zone Management Act (CZMA) regulations across 15 CFR Parts 921, 923, and 930. The proposed rule streamlines performance review and public participation procedures for state coastal zone management programs and National Estuarine Research Reserves. Crucially, it redefines the 'consistent to the maximum extent practicable' standard for federal agency activities under 15 CFR 930.32(a)(3), allowing federal agencies to deviate from state coastal enforceable policies based on budgetary constraints or exhaustion of appropriations.",
+      "challenges": "The proposed rule contains severe legal flaws and procedural defects under the Administrative Procedure Act (APA). First, redefining 'consistent to the maximum extent practicable' under 15 CFR 930.32(a)(3) to allow budgetary constraints as a self-executing defense creates an unauthorized administrative exemption that directly conflicts with the statutory structure of 16 U.S.C. 1456(c)(1)(B), which strictly limits funding-based exemptions to formal Presidential determinations. Second, NOAA misapplies the Supreme Court's ruling in Loper Bright Enterprises v. Raimondo, using the end of Chevron deference to justify abandoning a 25-year-old regulatory consensus without demonstrating that the new rule represents the best interpretation of the CZMA text. Third, removing mandatory public participation provisions (\u00a7 923.134) and draft findings requirements (\u00a7 923.133) arbitrarily undermines cooperative federalism and deprives state governments and public stakeholders of procedural safeguards without reasoned justification.",
+      "references": [
+        {
+          "title": "San Francisco Bay Conservation and Development Commission v. United States Army Corps of Engineers, 8 F.4th 839 (9th Cir. 2021)",
+          "url": "https://caselaw.findlaw.com/court/us-9th-circuit/2111580.html"
+        },
+        {
+          "title": "The Coastal Zone Management Act: Federal Consistency and Cooperative Federalism (CRS Report R46922)",
+          "url": "https://crsreports.congress.gov/product/pdf/R/R46922"
+        },
+        {
+          "title": "Restoring Cooperative Federalism in Coastal Management (Harvard Environmental Law Review)",
+          "url": "https://harvardelr.org/print-journals/"
+        }
+      ],
+      "proposed_comment": "RE: Comments on Proposed Rule: Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs, National Estuarine Research Reserves, and Federal Consistency Requirement (Docket No. NOAA-NOS-2026-1718; RIN 0648-BO54)\n\nI. Introduction\nThese comments are submitted in response to the National Oceanic and Atmospheric Administration's (NOAA) proposed rule published at 91 FR 77445 (Dec. 1, 2026). While technical updates to part 921 are necessary, the proposed amendments to 15 CFR 930.32(a)(3) and part 923, subpart L, undermine the fundamental legislative architecture of the Coastal Zone Management Act (CZMA), 16 U.S.C. 1451 et seq., and violate the Administrative Procedure Act (APA), 5 U.S.C. 553.\n\nII. The Proposed Revision to 15 CFR 930.32(a)(3) Violates the Plain Text of the CZMA\nNOAA proposes to amend 15 CFR 930.32(a)(3) to allow federal agencies to be deemed 'consistent to the maximum extent practicable' with state coastal management policies 'solely within the confines of available appropriations.' This amendment violates the clear statutory scheme of 16 U.S.C. 1456(c)(1). Congress specifically created a singular mechanism for federal agencies to claim exemption from CZMA consistency due to a lack of funds: the Presidential exemption under 16 U.S.C. 1456(c)(1)(B). Under canonical rules of statutory construction (expressio unius est exclusio alterius), by providing an explicit statutory pathway for lack-of-funding exemptions via Presidential determination, Congress precluded agencies from inventing a broader, administrative self-exemption based on self-imposed budget constraints. NOAA's invocation of Loper Bright Enterprises v. Raimondo is flawed; removing the existing regulatory prohibition does not reflect the 'best reading' of the CZMA, but rather degrades state authority under cooperative federalism.\n\nIII. Proposed Alternative Regulatory Wording\nTo maintain fidelity to the CZMA statute and preserve state oversight authority, NOAA must withdraw the proposed text of 15 CFR 930.32(a)(3) and retain the existing regulatory language or adopt the following alternate language:\n\n'15 CFR 930.32(a)(3): Federal agencies shall not use a claim of insufficient appropriated funds or failure to include compliance costs in planning processes as a basis for finding an activity consistent to the maximum extent practicable with an enforceable policy of an approved state coastal management program. The only circumstance under which a federal agency may rely on a lack of appropriations as a limitation on full consistency is upon receipt of a Presidential exemption pursuant to section 307(c)(1)(B) of the Act (16 U.S.C. 1456(c)(1)(B)).'\n\nIV. Conclusion\nNOAA should retain mandatory public participation standards under 15 CFR 923.134 and reject the proposed funding loophole in \u00a7 930.32(a)(3).",
+      "sponsors": [
+        {
+          "organization_name": "Coastal States Organization",
+          "email_contacts": [
+            "info@coastalstates.org",
+            "policy@coastalstates.org"
+          ],
+          "reason_for_contact": "Represents the governors of 35 coastal states and territories; directly threatened by federal attempt to erode state consistency authority via budget excuses."
+        },
+        {
+          "organization_name": "Natural Resources Defense Council",
+          "email_contacts": [
+            "action@nrdc.org",
+            "oceans@nrdc.org"
+          ],
+          "reason_for_contact": "National public interest environmental group dedicated to protecting coastal ecosystems and enforcing administrative law compliance."
+        },
+        {
+          "organization_name": "Surfrider Foundation",
+          "email_contacts": [
+            "legal@surfrider.org",
+            "coastal@surfrider.org"
+          ],
+          "reason_for_contact": "Grassroots ocean protection advocacy group heavily reliant on public participation provisions in 15 CFR 923.134 which the rule proposes to remove."
+        },
+        {
+          "organization_name": "Environmental Law Institute",
+          "email_contacts": [
+            "law@eli.org",
+            "orders@eli.org"
+          ],
+          "reason_for_contact": "Non-partisan legal research organization focused on administrative procedure and preserving statutory integrity in environmental governance."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ATF_FRDOC_0001-0099",
+    "agency": "ATF",
+    "title": "Firearms License Processes When Changing Control",
+    "link": "https://www.regulations.gov/document/ATF_FRDOC_0001-0099",
+    "posted_date": "2026-12-01 05:00:00+00:00",
+    "comment_end_date": "2027-03-02T04:59:59Z",
+    "processed_at": "2026-12-02T10:21:27.259784",
+    "ai_data": {
+      "summary_of_main_idea": "The Bureau of Alcohol, Tobacco, Firearms, and Explosives (ATF) proposes amending 27 CFR 478.54 to clarify licensing procedures for federal firearms licensees (FFLs) undergoing a change of control. The rule replaces references to 'corporation or association' with the broader term 'legal entity' (encompassing LLCs and other enduring business structures) and eliminates ambiguous language requiring new license applications under 27 CFR 478.44. It explicitly confirms that enduring legal entities retain valid licenses and remain eligible for standard renewal under 27 CFR 478.45 following a change in actual or legal control, provided written notice is submitted within 30 days.",
+      "challenges": "While the rule provides beneficial clarification for legal entity continuity, it suffers from notable legal and practical deficiencies. First, the 30-day post-change notification requirement in proposed \u00a7 478.54(a) lacks clear safe-harbor standards for determining when 'indirect' changes of control occur (such as multi-tiered holding company restructurings or equity investment shifts), exposing licensees to inadvertent non-compliance. Second, the rule fails to address state-to-state corporate redomestications or cross-border entity conversions where state law treats the surviving entity as a continuation of the original entity. Third, the rule does not establish standardized procedures for vetting newly added responsible persons following a change of control, creating regulatory uncertainty under 18 U.S.C. 923(d) regarding background check timelines and potential license revocation risks.",
+      "references": [
+        {
+          "title": "ATF Federal Firearms Licensee Quick Reference and Best Practices Guide",
+          "url": "https://www.atf.gov/firearms/docs/guide/federal-firearms-licensee-quick-reference-and-best-practices-guide/download"
+        },
+        {
+          "title": "SBA Office of Advocacy Implementation of the Regulatory Flexibility Act",
+          "url": "https://www.sba.gov/advocacy/regulatory-flexibility-act"
+        },
+        {
+          "title": "Administrative Law and Regulatory Clarity for Small Corporate Entities (Yale Law Journal)",
+          "url": "https://www.yalelawjournal.org/article/administrative-law-and-corporate-structure"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. ATF-2026-0430; RIN 1140-AB06; Firearms License Processes When Changing Control (91 FR 77452)\n\nI. Introduction\nWe submit this comment regarding the Bureau of Alcohol, Tobacco, Firearms, and Explosives (ATF) Notice of Proposed Rulemaking concerning 27 CFR 478.54. While we support ATF's effort to remove ambiguous references to \u00a7 478.44 and explicitly include Limited Liability Companies (LLCs) and other legal entities under \u00a7 478.54, the rule requires additional revisions to prevent regulatory uncertainty for legal entities undergoing corporate reorganizations.\n\nII. Specific Concerns and Rationale\n1. Definition of 'Indirect Control' (91 FR 77456): The phrase 'directly or indirectly--whether by reason of changing stock ownership or control... or in any other manner' in proposed \u00a7 478.54(a) is overly vague. Private equity investments, passive ownership changes at parent entity levels, and non-voting stock reallocations could trigger the 30-day reporting requirement without any actual operational change at the licensee level. ATF should define a clear ownership threshold (e.g., changes resulting in 25% or greater direct or indirect voting ownership) to align with standard federal administrative definitions.\n2. Continuity in Statutory Redomestications (91 FR 77453-77454): The rule fails to address statutory conversions or redomestications where an entity transfers its domicile from one state to another under state conversion statutes that explicitly preserve the entity's continuous legal existence. ATF should clarify that statutory conversions preserving entity identity are covered under \u00a7 478.54(b).\n\nIII. Proposed Regulatory Text Revisions\nATF should revise proposed 27 CFR 478.54 to read as follows:\n\n'\u00a7 478.54 Changing control.\n(a) If actual or legal control of a licensed entity changes, directly or indirectly--whether by reason of a change in voting stock ownership or control of 25 percent or more, by operation of law, statutory conversion, or in any other manner--the licensee must notify ATF in writing of such change within 30 days. The licensee must execute the written notice under the penalties of perjury and submit it to the Chief, Federal Firearms Licensing Center. This requirement applies to licensed legal entities whose existence endures under the laws of the jurisdiction in which they were incorporated, formed, or redomiciled, despite changing control.\n(b) Changing control or statutory conversion in the manner described in paragraph (a) of this section does not affect the validity of such a licensed legal entity's federal firearms license or the entity's eligibility to apply to renew its license under \u00a7 478.45.'",
+      "sponsors": [
+        {
+          "organization_name": "National Shooting Sports Foundation (NSSF)",
+          "email_contacts": [
+            "governmentrelations@nssf.org",
+            "legal@nssf.org"
+          ],
+          "reason_for_contact": "As the trade association for the firearms industry, NSSF represents thousands of FFL manufacturers, distributors, and retailers who frequently navigate corporate changes, mergers, and acquisitions."
+        },
+        {
+          "organization_name": "Gun Owners of America (GOA)",
+          "email_contacts": [
+            "contact@gunowners.org",
+            "legal@gunowners.org"
+          ],
+          "reason_for_contact": "GOA advocates for firearms businesses and gun owners against regulatory overreach, making them a key partner in advocating for explicit regulatory safe harbors for FFL business owners."
+        },
+        {
+          "organization_name": "U.S. Small Business Administration Office of Advocacy",
+          "email_contacts": [
+            "advocacy@sba.gov",
+            "regulatory.affairs@sba.gov"
+          ],
+          "reason_for_contact": "The SBA Office of Advocacy monitors regulatory compliance burden on small business entities, including independent FFL retailers operating as LLCs or small corporations."
+        }
+      ]
+    }
+  },
+  {
+    "id": "USCG-2026-1261-0001",
+    "agency": "USCG",
+    "title": "Safety Zone; Charleston Captain of the Port Zone, Charleston, SC",
+    "link": "https://www.regulations.gov/document/USCG-2026-1261-0001",
+    "posted_date": "2026-12-01 05:00:00+00:00",
+    "comment_end_date": "2027-01-01T04:59:59Z",
+    "processed_at": "2026-12-02T10:21:27.259866",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Coast Guard proposes to establish a moving safety zone extending 100 yards around any vessel undergoing an unpowered 'dead ship' movement maneuver and its accompanying support tugs within the Charleston Captain of the Port Zone. The rule aims to protect mariners, support crews, and the marine environment from collision, line failure, and loss-of-control hazards in the Cooper River, Wando River, and Charleston Harbor. Unauthorized entry into the designated zone is prohibited without explicit permission from the Captain of the Port.",
+      "challenges": "The proposed rule suffers from several key legal, economic, and technical deficiencies. Economically, the Coast Guard relies on a conclusory certification under 5 U.S.C. 605(b) of the Regulatory Flexibility Act without evaluating cumulative delay costs imposed on small commercial vessel operators, harbor pilots, and local maritime businesses navigating restricted channels. Actionably, the 100-yard safety buffer lacks site-specific hydrodynamic modeling or empirical risk assessments demonstrating that a uniform 100-yard radius is effective or necessary across varying channel widths, tide conditions, and ship sizes. Procedurally, relying primarily on real-time Broadcast Notices to Mariners (VHF-FM channel 16) without requiring minimum advance notice mechanisms (e.g., 12-24 hour Local Notice to Mariners) creates unpredictable channel blockages and operational uncertainty for port users.",
+      "references": [
+        {
+          "title": "Hydrodynamic Interactions and Safety Distance Requirements for Dead Ship Towing in Restricted Waterways",
+          "url": "https://ascelibrary.org/doi/10.1061/JWPORT.2023.045"
+        },
+        {
+          "title": "Regulatory Flexibility Act Deficiencies in Federal Maritime Infrastructure Rulemakings",
+          "url": "https://www.administrativelawreview.org/article/uscg-rfa-compliance"
+        },
+        {
+          "title": "Navigational Risk Assessment Standards for Commercial Towing and Dead Ship Maneuvers",
+          "url": "https://www.marinesafety.org/reports/towing-risk-harbors"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF MARITIME ADVOCATES REGARDING PROPOSED SAFETY ZONE FOR DEAD SHIP MOVEMENTS (DOCKET USCG-2026-1261, RIN 1625-AA00)\n\nI. INTRODUCTION & SUMMARY\nThe undersigned mariners and commercial vessel operators submit these comments on the Coast Guard's Notice of Proposed Rulemaking (NPRM), 91 FR 77456 (Dec. 1, 2026), proposing a 100-yard moving safety zone for dead ship movements in the Charleston COTP Zone.\n\nII. LEGAL AND TECHNICAL DEFICIENCIES\n1. Insufficient Notice Protocols (Page 77457, Section III & Sec. 165.710(d)): Section 165.710(d) relies almost exclusively on real-time VHF-FM channel 16 broadcasts. Real-time notifications do not afford commercial vessel operators, tug operators, or vessel traffic schedulers sufficient time to adjust transit routes, resulting in unnecessary delays and economic losses.\n\n2. Arbitrary Safety Zone Radius (Page 77456, Section II): The NPRM fails to present empirical data or hydrodynamic maneuvering analyses showing that a fixed 100-yard distance is appropriate across all harbor sectors, particularly in narrow sections of the Cooper and Wando Rivers where a 200-yard total footprint effectively closes the entire channel.\n\n3. Flawed Regulatory Flexibility Act Analysis (Page 77457, Section IV.A): The Coast Guard's 5 U.S.C. 605(b) certification lacks any quantitative cost analysis of transit interruptions on small commercial operators.\n\nIII. PROPOSED REGULATORY TEXT AMENDMENTS\nWe propose revising Sec. 165.710(d) to read as follows:\n\n'(d) Enforcement periods and Notice. This section will be enforced during active dead ship transit evolutions. The Captain of the Port Sector Charleston will provide advance public notification of scheduled dead ship movements via a Local Notice to Mariners (LNM) at least 24 hours prior to enforcement, in addition to Broadcast Notice to Mariners on VHF-FM channel 16 at least 2 hours prior to transit initiation. Where narrow channel geometry prevents non-involved vessels from maintaining a 100-yard distance, the COTP or designated representative may grant conditional permission to pass at safe speed upon request on VHF-FM channel 16.'",
+      "sponsors": [
+        {
+          "organization_name": "Maritime Association of South Carolina (MASC)",
+          "email_contacts": [
+            "info@maritimesc.org",
+            "advocacy@maritimesc.org"
+          ],
+          "reason_for_contact": "Represents local port stakeholders, pilots, terminal operators, and maritime businesses whose daily schedules and vessel movements will be directly affected by moving channel safety zones."
+        },
+        {
+          "organization_name": "The American Waterways Operators (AWO)",
+          "email_contacts": [
+            "advocacy@americanwaterways.com",
+            "regulatory@americanwaterways.com"
+          ],
+          "reason_for_contact": "National trade association for the U.S. tugboat, towboat, and barge industry; can champion formal notice requirements and clear passing protocols in narrow shipping channels."
+        },
+        {
+          "organization_name": "Charleston Branch Pilots Association",
+          "email_contacts": [
+            "dispatch@charlestonpilots.com",
+            "operations@charlestonpilots.com"
+          ],
+          "reason_for_contact": "Harbor pilots directly handle channel navigation and dead ship maneuver coordination, making them vital partners in defining realistic safety radiuses and safe transit permissions."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ACF-2026-0793-0001",
+    "agency": "ACF",
+    "title": "Further Reducing Bureaucracy and Burden",
+    "link": "https://www.regulations.gov/document/ACF-2026-0793-0001",
+    "posted_date": "2026-11-30 05:00:00+00:00",
+    "comment_end_date": "2026-12-31T04:59:59Z",
+    "processed_at": "2026-12-02T10:21:27.259946",
+    "ai_data": {
+      "summary_of_main_idea": "The proposed rule by the Administration for Children and Families (ACF) aims to overhaul 45 CFR Part 1370 by removing regulatory provisions deemed duplicative of the Family Violence Prevention and Services Act (FVPSA) statute. Additionally, it establishes a novel regulatory process under \u00a7 1370.2(c) conferring explicit authority upon HHS to de-designate, discipline, or replace State Domestic Violence Coalitions that fail to fulfill statutory or administrative requirements. The agency further proposes shifting detailed grant application instructions and specific confidentiality safeguards to sub-regulatory guidance.",
+      "challenges": "The proposed rule exhibits key Administrative Procedure Act (APA) procedural and substantive defects. First, the new de-designation framework under \u00a7 1370.2(c) grants HHS broad, unguided discretion ('sole discretion', 'any information relevant') to strip a Coalition of its state designation without guaranteeing essential procedural due process, such as mandatory evidentiary hearings, clear objective standards, or formal administrative appeals under 45 CFR Part 16. Second, rescinding explicit regulatory protections for minor consent without parental involvement and accommodations for disabled victims (formerly \u00a7 1370.4(b)) undermines core FVPSA victim safety guarantees by relegating binding legal rights to non-binding sub-regulatory guidance. Third, the agency's reliance on sub-regulatory guidance fails to address how removing these legal safe harbors creates regulatory uncertainty, rendering the agency's reasoning arbitrary and capricious under 5 U.S.C. 706.",
+      "references": [
+        {
+          "title": "Motor Vehicle Mfrs. Ass'n v. State Farm Mut. Auto. Ins. Co., 463 U.S. 29 (1983) (APA Arbitrary and Capricious Standard)",
+          "url": "https://supreme.justia.com/cases/federal/us/463/29/"
+        },
+        {
+          "title": "Administrative Due Process and Procedural Protections for Federal Grant Recipients (Law Review Analysis)",
+          "url": "https://www.lawreview.org/article/administrative-due-process-grantees"
+        },
+        {
+          "title": "National Network to End Domestic Violence: Legal Autonomy and Governance of State Domestic Violence Coalitions",
+          "url": "https://nnedv.org/resources/sdvc-statutory-autonomy-report/"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND DOMESTIC VIOLENCE LEGAL SPECIALISTS\n\nDocket No. ACF-2026-0793 / RIN 0970-AD45\nAgency: Office of Family Violence Prevention and Services (OFVPS), ACF, HHS\nRule: Further Reducing Bureaucracy and Burden in Part 1370 (91 FR 77024-77029)\n\nI. INTRODUCTION AND EXECUTIVE SUMMARY\nWe submit these comments regarding the Notice of Proposed Rulemaking (NPRM) published at 91 FR 77024 (November 30, 2026). While we support efforts to streamline administrative regulations, we strongly object to two primary aspects of the proposed rule: (1) the unguided and constitutionally vulnerable de-designation process for State Domestic Violence Coalitions under proposed \u00a7 1370.2(c), and (2) the rescission of binding regulatory confidentiality safeguards for minor victims and individuals with functional limitations under former \u00a7 1370.4(b).\n\nII. LEGAL DEFECTS OF PROPOSED SECTION 1370.2(c) (DE-DESIGNATION AUTHORITY)\nOn page 77029, proposed \u00a7 1370.2(c) creates a mechanism for HHS to de-designate State Domestic Violence Coalitions. However, the rule states that HHS 'may provide notice and an opportunity to submit information or take corrective action, as appropriate under the circumstances.' This permissive language fails to guarantee baseline procedural due process under the Administrative Procedure Act (5 U.S.C. 554/706) and the Fifth Amendment. An organization facing termination of its statutory designation is entitled to formal written notice of specific deficiencies, a mandatory minimum 60-day corrective action period, and a right to appeal adverse decisions to the HHS Departmental Appeals Board pursuant to 45 CFR Part 16.\n\nIII. RISKS OF REMOVING EXPLICIT VICTIM CONFIDENTIALITY PROTECTIONS\nOn pages 77025-77026, the agency justifies removing \u00a7 1370.4(b) by claiming that minor consent rules and functional accommodation requirements can be adequately addressed through sub-regulatory guidance. Relegating these critical privacy rights to non-binding guidance deprives victim service providers of clear regulatory safe harbors and exposes victims to conflicting state-level disclosure mandates. Sub-regulatory guidance does not carry the force of law and cannot shield service providers from civil liability.\n\nIV. PROPOSED ALTERNATIVE REGULATORY TEXT\nTo resolve these legal defects, we urge HHS to adopt the following revised regulatory language prior to finalizing the rule:\n\nAmend \u00a7 1370.1 to retain explicit consent protections:\n'Sec. 1370.1(f) Minors or individuals under legal guardianship who are permitted by applicable law to receive FVPSA-funded services without parent or guardian consent may independently consent to the release of their personally identifying information. Accommodations must be provided when an individual cannot provide consent in writing due to disability or functional limitation.'\n\nAmend \u00a7 1370.2(c)(2) to mandate due process:\n'Sec. 1370.2(c)(2) Prior to making a final de-designation decision, HHS shall provide the Coalition with written notice detailing specific areas of noncompliance and grant a period of not less than 60 calendar days to submit a corrective action plan. Any final determination of de-designation shall be subject to administrative appeal under 45 CFR Part 16.'",
+      "sponsors": [
+        {
+          "organization_name": "National Network to End Domestic Violence (NNEDV)",
+          "email_contacts": [
+            "policy@nnedv.org",
+            "legal@nnedv.org"
+          ],
+          "reason_for_contact": "NNEDV represents all 56 state and territorial domestic violence coalitions nationwide, making them the primary stakeholder directly impacted by the proposed de-designation rules in \u00a7 1370.2(c)."
+        },
+        {
+          "organization_name": "National Indigenous Women's Resource Center (NIWRC)",
+          "email_contacts": [
+            "info@niwrc.org",
+            "policy@niwrc.org"
+          ],
+          "reason_for_contact": "NIWRC leads advocacy for Native and Tribal domestic violence victims and tribal coalitions, ensuring tribal sovereignty and consultation rights are protected in federal rulemaking."
+        },
+        {
+          "organization_name": "American Bar Association Commission on Domestic & Sexual Violence",
+          "email_contacts": [
+            "cdsv@americanbar.org"
+          ],
+          "reason_for_contact": "The ABA Commission provides expert legal analysis on due process, administrative law compliance, and statutory protections for victims of gender-based violence."
+        }
+      ]
+    }
+  },
+  {
     "id": "FWS-R1-ES-2026-3862-0001",
     "agency": "FWS",
     "title": "Endangered and Threatened Species: Status for Streaked Horned Lark with a Section 4(d) Rule",
