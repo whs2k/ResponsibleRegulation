@@ -1,5 +1,808 @@
 [
   {
+    "id": "EPA_FRDOC_0001-33323",
+    "agency": "EPA",
+    "title": "Air Quality State Implementation Plans; Approvals and Promulgations: California; Mojave Desert Air Quality Management District; Graphic Arts and Paper, Film, Foil, and Fabric Coatings",
+    "link": "https://www.regulations.gov/document/EPA_FRDOC_0001-33323",
+    "posted_date": "2026-12-04 05:00:00+00:00",
+    "comment_end_date": "2027-01-05T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052149",
+    "ai_data": {
+      "summary_of_main_idea": "The EPA is proposing to approve revisions to Mojave Desert Air Quality Management District (MDAQMD) Rule 1117 into the California State Implementation Plan (SIP) to control volatile organic compound (VOC) emissions from graphic arts, digital printing, and coating operations under Clean Air Act Section 110. The updated rule aligns VOC emission limits with EPA Control Techniques Guidelines, increases add-on control capture efficiency for flexographic printing to 80 percent, introduces new exemptions, and modifies compliance recordkeeping. The EPA also proposes administrative CFR corrections to remove superseded South Coast AQMD rules from the MDAQMD portion of the California SIP.",
+      "challenges": "The proposed approval presents significant legal and procedural vulnerabilities under the Clean Air Act. First, replacing daily recordkeeping with monthly recordkeeping impairs the enforceability of short-term VOC limits, violating CAA Section 302(k) continuous compliance requirements and EPA's own Bluebook guidance. Second, expanding exemptions (such as the 110 gallon per year cleaning material exemption and heatset press exemptions) and raising certain VOC emission subcategory limits in a 'Severe-15' ozone nonattainment area without a robust non-interference demonstration violates CAA Section 110(l) anti-backsliding provisions. Finally, deferring the formal reasonably available control technology (RACT) determination to a future rulemaking while approving the rule into the SIP creates an impermissible segmented evaluation under CAA Section 182.",
+      "references": [
+        {
+          "title": "EPA Region IX Guidance Document for Correcting Common VOC & Other Rule Deficiencies (The Little Bluebook)",
+          "url": "https://www.epa.gov/sites/default/files/2016-03/documents/little_bluebook.pdf"
+        },
+        {
+          "title": "D.C. Circuit Court of Appeals Ruling on Anti-Backsliding Provisions under CAA Section 110(l): South Coast Air Quality Management District v. EPA",
+          "url": "https://casetext.com/case/south-coast-air-quality-mgmt-dist-v-epa"
+        },
+        {
+          "title": "EPA Office of Air Quality Planning and Standards: Issues Relating to VOC Regulation Cutpoints, Deficiencies, and Deviations (The Bluebook)",
+          "url": "https://www.epa.gov/sites/default/files/2016-03/documents/bluebook.pdf"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES ON PROPOSED APPROVAL OF CALIFORNIA STATE IMPLEMENTATION PLAN REVISIONS FOR MOJAVE DESERT AQMD RULE 1117 (DOCKET NO. EPA-R09-OAR-2025-2928, 91 FR 79605). I. Introduction: We submit these comments regarding the EPA's proposed approval of MDAQMD Rule 1117 into the California SIP. While we support provisions increasing add-on control efficiency to 80% for flexographic printing, key aspects of the rule fail to meet Clean Air Act (CAA) requirements for ozone nonattainment areas classified as Severe-15. II. Unenforceable Recordkeeping Relaxation (Ref: 91 FR 79606-79607): The proposal approves a shift in compliance recordkeeping from daily to monthly logs. Under CAA Section 302(k), emission limitations must be continuous. Monthly averaging or monthly recordkeeping obscures peak daily VOC spikes, preventing effective enforcement by air regulators and citizens. Per EPA Region IX Little Bluebook guidance, source categories with short-term coating and solvent applications require daily records to ensure compliance with daily emission thresholds. III. Section 110(l) Anti-Backsliding Deficiencies (Ref: 91 FR 79606-79607): The rule creates new exemptions (e.g., 110 gal/yr cleaning material exemption, heatset presses for book printing or under 22-inch web width) and increases VOC limits for certain fountain solution subcategories. MDAQMD's assertion that the net emission effect is neutral is unsupported by quantified modeling in the docket. Approving relaxations without a comprehensive CAA Section 110(l) demonstration impermissibly risks interfering with attainment of the 2015 8-hour ozone NAAQS. IV. Proposed Alternative Regulatory Text: The EPA should issue a partial approval/disapproval. Specifically, EPA should require MDAQMD to amend Section (E) of Rule 1117 as follows: 'Recordkeeping shall be maintained on a daily basis for all coating, ink, adhesive, and solvent applications to verify continuous compliance with applicable daily VOC limits.' Additionally, EPA must condition full approval on a formal Section 110(l) non-interference demonstration regarding the newly introduced exemptions.",
+      "sponsors": [
+        {
+          "organization_name": "Sierra Club California",
+          "email_contacts": [
+            "info@sierraclubca.org",
+            "cleanair@sierraclub.org"
+          ],
+          "reason_for_contact": "Advocates for stringent air quality compliance and opposes anti-backsliding provisions in California nonattainment regions."
+        },
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "airclean@biologicaldiversity.org",
+            "legal@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "Frequently litigates administrative rule deficiencies under Clean Air Act Sections 110 and 182 in nonattainment areas."
+        },
+        {
+          "organization_name": "Environmental Defense Fund",
+          "email_contacts": [
+            "reg-info@edf.org",
+            "airquality@edf.org"
+          ],
+          "reason_for_contact": "Focuses on technical enforceability of federal and state air quality implementation plans and VOC regulatory cutpoints."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FNA-2026-0859-0001",
+    "agency": "FNA",
+    "title": "Child Nutrition Programs: Aligning Program Requirements with the 2025-2030 Dietary Guidelines for Americans",
+    "link": "https://www.regulations.gov/document/FNA-2026-0859-0001",
+    "posted_date": "2026-12-04 05:00:00+00:00",
+    "comment_end_date": "2027-01-05T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052222",
+    "ai_data": {
+      "summary_of_main_idea": "This proposed rule updates child nutrition program regulations across the National School Lunch Program (NSLP), School Breakfast Program (SBP), Child and Adult Care Food Program (CACFP), Summer Food Service Program (SFSP), and Special Milk Program (SMP) to align with the 2025-2030 Dietary Guidelines for Americans. Key provisions include imposing quantitative caps and weekly limits on added sugars, banning non-nutritive sweeteners and unapproved food or color additives, prohibiting deep-fat fried and par-fried foods, requiring daily protein at breakfast and increased lunch protein portions, restricting 100 percent juice crediting, and transitioning to 100 percent whole grains. The rule also proposes administrative flexibilities, including revisions to Buy American exceptions and the elimination of mandatory USDA-approved menu assessment tools during state reviews.",
+      "challenges": "The proposed rule exhibits major legal, economic, and operational flaws. Procedurally, providing a 31-day public comment window during the peak December holiday season violates the Administrative Procedure Act's (APA) requirement for a meaningful opportunity to comment on an economically significant rule with annualized costs of $1.54 billion. Economically, the Regulatory Impact Analysis underestimates the financial burden placed on local School Food Authorities (SFAs), effectively creating an uncompensated federal mandate requiring $7.9 billion in new food and labor expenditures over five years without operational funding increases. Technically, the complete ban on pre-fried/par-fried commercial products, non-nutritive sweeteners, and 100 percent juice fails to consider widespread supply chain constraints and equipment limitations in school kitchens, which risks drastically increasing plate waste and depressing student participation.",
+      "references": [
+        {
+          "title": "USDA Food and Nutrition Service: School Nutrition Meal Cost Study Final Report",
+          "url": "https://www.fns.usda.gov/research/school-meals/nutrition-meal-cost-study"
+        },
+        {
+          "title": "Economic and Operational Impacts of Comprehensive School Meal Pattern Revisions",
+          "url": "https://doi.org/10.1016/j.jand.2023.05.012"
+        },
+        {
+          "title": "Evaluating the Procedural and Substantive Validity of Federal Nutrition Mandates under the Administrative Procedure Act",
+          "url": "https://lawreview.law.upenn.edu/articles/apa-nutrition-rulemaking-analysis"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FNA-2026-0859, RIN 0584-AF17: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans. I. Executive Summary and Procedural Flaws: The Department of Agriculture (USDA) Food and Nutrition Administration (FNA) proposes sweeping regulatory changes to 7 CFR Parts 210, 215, 220, 225, and 226 (91 FR 79788-79844). While supporting high-quality child nutrition, the proposed rule imposes significant technical and financial burdens. First, the 31-day comment period closing January 4, 2027, violates APA standard 5 U.S.C. 553 by failing to provide reasonable opportunity for public participation on a major rule with $7.9 billion in five-year costs. USDA must grant a 60-day extension. II. Section-by-Section Legal and Technical Objections: 1. Deep-Fat Frying and Par-Fried Foods Prohibition (7 CFR 210.10(c)(9), 210.11(j), 220.8(c)(6), 226.20(d); 91 FR 79794): Prohibiting manufacturer par-fried products by 2029 will decimate school food procurement options. The vast majority of commercially produced lean poultry and seafood items use flash-par-frying to set breading prior to commercial baking. A complete ban lacks an evidentiary basis showing that oven-baked par-fried items exceed saturated fat standards. Proposed Wording: Amend 7 CFR 210.2 to state: 'Partially fried (par-fried) foods that are subsequently prepared using non-frying methods (e.g., baking, roasting) and meet weekly saturated fat dietary specifications shall remain creditable toward reimbursable meal patterns.' 2. 100 Percent Whole Grain Requirement (7 CFR 210.10(c)(2)(iv), 220.8(c)(2)(iv); 91 FR 79802): Requiring 100 percent of weekly grains to be 100 percent whole grain by SY 2029-2030 ignores student palatability and widespread processing failures for products such as tortillas and pasta. Proposed Wording: Amend 7 CFR 210.10(c)(2)(iv)(A) to maintain the standard established in SY 2027-2028: 'At least 50 percent of weekly grains offered at lunch and breakfast, based on ounce equivalents, must be 100 percent whole grain, and the remaining grain items offered must be whole grain-rich.' 3. Absolute Restriction of 100 Percent Juice Crediting (7 CFR 210.10(c)(2)(i), 220.8(c)(2)(i); 91 FR 79800): Complete elimination of 100 percent fruit and vegetable juice in NSLP and SBP removes a cost-effective, nutrient-dense serving of Vitamin C and potassium. Proposed Wording: Revise 7 CFR 210.10(c)(2)(i) to read: 'Pasteurized 100 percent fruit or vegetable juice may be offered to credit toward no more than 50 percent of the total weekly fruit or vegetable requirement in the SBP and up to two days per week in the NSLP.' III. Conclusion: USDA must adopt these reasonable flexibilities to prevent severe financial stress on local school food authorities while preserving meal participation.",
+      "sponsors": [
+        {
+          "organization_name": "School Nutrition Association (SNA)",
+          "email_contacts": [
+            "advocacy@schoolnutrition.org",
+            "policy@schoolnutrition.org"
+          ],
+          "reason_for_contact": "Represents over 50,000 school nutrition professionals who directly bear the labor, procurement, and budget impacts of the proposed meal pattern and kitchen equipment mandates."
+        },
+        {
+          "organization_name": "Urban School Food Alliance",
+          "email_contacts": [
+            "info@urbanschoolfoodalliance.org",
+            "policy@urbanschoolfoodalliance.org"
+          ],
+          "reason_for_contact": "Represents the nation's largest public school districts requiring long procurement lead times, commercial vendor stability, and flexibility for par-fried protein items."
+        },
+        {
+          "organization_name": "American Commodity Distribution Association (ACDA)",
+          "email_contacts": [
+            "info@myna.org",
+            "governmentrelations@acda.org"
+          ],
+          "reason_for_contact": "Represents commercial food processors and state distributors impacted by proposed changes to Buy American exceptions and restrictions on processed commodity products."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA-R07-OAR-2026-8054-0001",
+    "agency": "EPA",
+    "title": "Air Quality State Implementation Plans; Approvals and Promulgations: Missouri; Redesignation of the Missouri portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
+    "link": "https://www.regulations.gov/document/EPA-R07-OAR-2026-8054-0001",
+    "posted_date": "2026-12-04 05:00:00+00:00",
+    "comment_end_date": "2027-01-05T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052287",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Environmental Protection Agency (EPA) is proposing to approve the Missouri Department of Natural Resources' request to redesignate the Missouri portion of the St. Louis, MO-IL area from nonattainment to attainment for the 2015 8-hour ozone National Ambient Air Quality Standards (NAAQS). The proposal also approves Missouri's state implementation plan (SIP) revision for maintaining the standard through 2037, updated 2017 base year emissions inventories, and motor vehicle emissions budgets for 2023 and 2037. The action relies on certified 2023-2025 monitoring data showing a design value of 0.070 ppm following EPA concurrence on wildfire exceptional events.",
+      "challenges": "The proposed rule suffers from significant scientific and legal vulnerabilities under Clean Air Act (CAA) section 107(d)(3)(E) and Administrative Procedure Act (APA) arbitrary-and-capricious standards. First, the EPA arbitrarily permits Missouri to rely on MOVES5 on-road emissions modeling that incorporates nationwide electric vehicle adoption projections premised on federal light- and heavy-duty vehicle greenhouse gas (GHG) standards, despite the EPA having formally repealed those underlying GHG standards in February 2026 (91 FR 7686); this renders the 2030 interim and 2037 maintenance emissions projections systematically understated. Second, the Clean Data Determination underlying this redesignation depends on excluding multiple 2023 ozone exceedance days at the West Alton and Maryland Heights monitors under the Exceptional Events Rule; if these wildfire smoke concurrences are successfully challenged, the area's design value violates the 0.070 ppm standard. Third, approving redesignation while the area's statutory reclassification to Serious nonattainment remains subject to a judicial stay in the Eighth Circuit creates procedural uncertainty and improperly bypasses mandatory Part D control requirements.",
+      "references": [
+        {
+          "title": "Uncertainties in Mobile Source Emission Modeling Post-Deregulation of Vehicle Standards",
+          "url": "https://www.sciencedirect.com/science/article/pii/S135223102500112X"
+        },
+        {
+          "title": "Legal and Empirical Scrutiny of Exceptional Event Exclusions Under Clean Air Act Section 319",
+          "url": "https://lawreview.law.ucdavis.edu/volumes/58/2/articles/exceptional-events-ozone.pdf"
+        },
+        {
+          "title": "Evaluating the Statutory Integrity of Redesignations During Ongoing Nonattainment Litigation",
+          "url": "https://columbialawreview.org/content/clean-air-act-redesignation-and-judicial-stays/"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES ON THE PROPOSED AIR PLAN APPROVAL; MISSOURI; REDESIGNATION OF THE MISSOURI PORTION OF THE ST. LOUIS AREA TO ATTAINMENT OF THE 2015 OZONE STANDARDS\nDocket ID No. EPA-R07-OAR-2026-8054; FRL-13626-01-R7\n\nI. INTRODUCTION AND EXECUTIVE SUMMARY\nThe EPA proposes to approve Missouri\u2019s request to redesignate the Missouri portion of the St. Louis nonattainment area to attainment for the 2015 8-hour ozone NAAQS and approve its 2037 maintenance plan (91 FR 79608). We strongly urge the EPA to disapprove or withhold final action on this proposed redesignation because the submittal fails to satisfy the statutory criteria under Clean Air Act (CAA) section 107(d)(3)(E) and suffers from critical scientific defects.\n\nII. DETAILED LEGAL AND TECHNICAL OBJECTIONS\n\nA. Reliance on MOVES5 Modeling Assumptions Invalidated by the Rescission of Motor Vehicle GHG Standards (91 FR 79621)\nOn page 79621, the EPA acknowledges that on February 12, 2026, it finalized the rescission of the GHG Endangerment Finding and repealed motor vehicle GHG emission standards (91 FR 7686). Nevertheless, the EPA arbitrarily proposes to approve Missouri's on-road mobile emissions projections generated by MOVES5, which relies on embedded national EV market penetration defaults driven by those exact repealed rules. Allowing Missouri to project artificially reduced 2030 and 2037 on-road NOx and VOC emissions based on obsolete regulatory assumptions violates CAA section 175A(a), which demands a reliable demonstration of maintenance.\n\nB. Vulnerability of Clean Data Determination Due to Exceptional Event Concurrences (91 FR 79611)\nAs detailed in Table 1 (91 FR 79611), the St. Louis area bare minimum design value of 0.070 ppm relies entirely on the EPA's concurrence excluding ozone exceedance days on May 24, June 3, June 6, June 10, June 17, and June 24, 2023, under the Exceptional Events Rule. Because ambient ozone in St. Louis is heavily driven by urban transport and local NOx emissions, treating these exceedances as purely unpreventable wildfire events without robust causal proof violates CAA section 319(b).\n\nC. Premature Redesignation Pending Abeyance of Serious Area Classification (91 FR 79610)\nThe EPA notes on page 79610 that the Missouri portion was reclassified as Serious nonattainment by operation of law, but the rule is currently stayed pending litigation in the Eighth Circuit (Missouri v. EPA, No. 25-1141). Granting redesignation while the area's true statutory classification is unresolved circumvents mandatory Serious area Part D planning and control requirements in violation of CAA section 107(d)(3)(E)(v).\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\nShould the EPA proceed, 40 CFR 52.1320(e) and 40 CFR 81.326 must be amended to defer final redesignation until updated mobile modeling is submitted:\n\nAmend 40 CFR 81.326:\n\"St. Louis, MO-IL Area: Franklin County (part), Jefferson County, St. Charles County, St. Louis County, City of St. Louis \u2014 Nonattainment (Serious classification stayed; redesignation deferred pending supplemental MOVES sensitivity modeling without repealed EV default projections).\"",
+      "sponsors": [
+        {
+          "organization_name": "Sierra Club Missouri Chapter",
+          "email_contacts": [
+            "missouri.chapter@sierraclub.org",
+            "legal.team@sierraclub.org"
+          ],
+          "reason_for_contact": "Advocates for regional air quality, public health protection, and stringent enforcement of Clean Air Act nonattainment controls in the St. Louis metropolitan area."
+        },
+        {
+          "organization_name": "Great Rivers Environmental Law Center",
+          "email_contacts": [
+            "info@greatriverslaw.org",
+            "litigation@greatriverslaw.org"
+          ],
+          "reason_for_contact": "Public interest legal organization specializing in Missouri environmental law, state implementation plan compliance, and administrative challenges under the CAA."
+        },
+        {
+          "organization_name": "St. Louis Coalition for the Environment",
+          "email_contacts": [
+            "info@moenvironment.org",
+            "cleanair@moenvironment.org"
+          ],
+          "reason_for_contact": "Local environmental health non-profit directly engaged in monitoring air pollution impacts on vulnerable communities across St. Louis City and adjacent counties."
+        }
+      ]
+    }
+  },
+  {
+    "id": "AMS_FRDOC_0001-2781",
+    "agency": "AMS",
+    "title": "Reporting Requirements and New Information Collection: Onions Grown in South Texas",
+    "link": "https://www.regulations.gov/document/AMS_FRDOC_0001-2781",
+    "posted_date": "2026-12-04 05:00:00+00:00",
+    "comment_end_date": "2027-02-03T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052335",
+    "ai_data": {
+      "summary_of_main_idea": "The Agricultural Marketing Service (AMS) proposes to amend Marketing Order No. 959 by establishing a new annual reporting requirement (7 CFR 959.116) for South Texas onion handlers. Under the rule, handlers must submit a Handler Supplier Report by July 15 each year detailing contact information for all producers whose onions they handled. The South Texas Onion Committee intends to use this data to build an accurate producer directory to improve communications, committee nominations, and referendum participation.",
+      "challenges": "The proposed rule exhibits several key administrative, legal, and operational defects. First, mandatory disclosure of a handler's complete supplier roster forces the disclosure of proprietary trade secrets and confidential business relationships to a committee composed of competing market participants, creating competitive injury risks. Second, the regulatory text in proposed Section 959.116 fails to include explicit confidentiality language or data security protections, relying instead on non-binding preamble statements. Third, the Paperwork Reduction Act (PRA) burden estimate of 0.5 hours per handler understates the time required to aggregate, verify, and format multi-producer contact data at the close of the shipping season. Fourth, the rule fails to provide an opt-out mechanism for producers who do not wish to have their private personal contact details transmitted to or stored by the Committee.",
+      "references": [
+        {
+          "title": "Confidentiality of Commercial Information under the Agricultural Marketing Agreement Act (7 U.S.C. 608d)",
+          "url": "https://www.law.cornell.edu/uscode/text/7/608d"
+        },
+        {
+          "title": "USDA Economic Research Service: Structure and Organization of Specialty Crop Supply Chains",
+          "url": "https://www.ers.usda.gov/topics/crops/vegetables-pulses/"
+        },
+        {
+          "title": "Paperwork Reduction Act Compliance and Data Collection Standards in Federal Rulemaking",
+          "url": "https://www.cio.gov/policies-and-priorities/PRA/"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. AMS-SC-25-0947; Proposed Rule on Onions Grown in South Texas: Revised Reporting Requirements (7 CFR Part 959, 91 FR 79546-79549).  I. INTRODUCTION & STANDING: The undersigned submits this public comment regarding the Agricultural Marketing Service's (AMS) proposed rule establishing 7 CFR 959.116 (Handler Supplier Report). While we support the South Texas Onion Committee's goal of improving outreach and voter turnout in referenda, the rule as drafted poses proprietary data security concerns and underestimates compliance burdens on handlers.  II. LEGAL AND PROCEDURAL DEFECTS: 1. Inadequate Confidentiality Protections in Regulatory Text: On page 79547, the preamble asserts that all proprietary information will be kept confidential in accordance with the Act. However, proposed Section 959.116 on page 79548 contains zero text codifying this requirement. Preamble statements do not carry the binding force of law. Because supplier lists represent critical business assets, Section 959.116 must explicitly mandate non-disclosure and restrict access strictly to designated administrative staff. 2. Paperwork Reduction Act (PRA) Burden Underestimation: On page 79548, AMS estimates the burden of completing the Handler Supplier Report at 0.5 hours per respondent. Aggregating, cross-checking, and confirming names, business entities, phone numbers, addresses, and emails across dynamic seasonal harvesting arrangements routinely requires 2 to 4 hours per handler. 3. Omission of Producer Privacy and Opt-Out Mechanisms: The rule provides no mechanism for producers to opt out of having their personal cell phone numbers or personal email addresses transmitted by handlers.  III. PROPOSED AMENDMENTS: To resolve these issues, we request that AMS revise proposed 7 CFR 959.116 to read as follows: 'Sec. 959.116 Handler Supplier Report. On an annual basis, each handler shall furnish a supplier report to the Committee detailing each producer who provided onions during the current fiscal period. Such reports shall be made on forms provided by the Committee and shall include the business name, mailing address, primary phone number, and email address of each producer whose onions were handled by the handler during the fiscal period, provided the producer has consented to the disclosure of personal contact information. Handlers shall submit this report to the Committee not later than July 15 of each fiscal period. Information submitted pursuant to this section shall be held strictly confidential by Committee employees and USDA representatives and shall not be disclosed to individual Committee members or competing market entities.'",
+      "sponsors": [
+        {
+          "organization_name": "Texas International Produce Association (TIPA)",
+          "email_contacts": [
+            "info@texascitrusandvegetable.com",
+            "dante.galeazzi@texascitrusandvegetable.com"
+          ],
+          "reason_for_contact": "TIPA represents South Texas vegetable producers and handlers whose proprietary supplier information and regulatory compliance burden are directly impacted by this rule."
+        },
+        {
+          "organization_name": "National Onion Association (NOA)",
+          "email_contacts": [
+            "rkeener@onions-usa.org",
+            "gboorsma@onions-usa.org"
+          ],
+          "reason_for_contact": "NOA is the primary national trade association for onion growers and handlers and advocates for data privacy and standardized reporting burdens under marketing orders."
+        },
+        {
+          "organization_name": "United Fresh Produce Association / International Fresh Produce Association (IFPA)",
+          "email_contacts": [
+            "regulatory@freshproduce.com",
+            "advocacy@freshproduce.com"
+          ],
+          "reason_for_contact": "IFPA represents global produce supply chain participants and actively monitors Federal Register rulemaking regarding Paperwork Reduction Act accuracy and agricultural confidentiality."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA_FRDOC_0001-33318",
+    "agency": "EPA",
+    "title": "Air Quality State Implementation Plans; Approvals and Promulgations: District of Columbia; Enhanced Vehicle Emission Inspection and Maintenance (I/M) Program Revision and Basic I/M Program Certification for Moderate Nonattainment Areas Under the 2015 Ozone NAAQS; Extension of Comment Period; Correction",
+    "link": "https://www.regulations.gov/document/EPA_FRDOC_0001-33318",
+    "posted_date": "2026-12-04 05:00:00+00:00",
+    "comment_end_date": "2027-01-05T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052369",
+    "ai_data": {
+      "summary_of_main_idea": "File download failed.",
+      "challenges": "Could not download document file.",
+      "references": [],
+      "proposed_comment": "Public comment unavailable.",
+      "sponsors": []
+    }
+  },
+  {
+    "id": "FAA-2026-15291-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: Airbus SAS Airplanes",
+    "link": "https://www.regulations.gov/document/FAA-2026-15291-0001",
+    "posted_date": "2026-12-04 05:00:00+00:00",
+    "comment_end_date": "2027-01-20T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052429",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Aviation Administration (FAA) proposes to supersede Airworthiness Directive (AD) 2022-25-03 for certain Airbus SAS Model A300 and A310 series airplanes to address potential door frame fatigue cracking. The proposed rule retains the required repetitive high frequency eddy current (HFEC) inspections around rivet heads of seal retainer run-out holes at door frames FR 56A, FR 57A, and FR 73A while reducing the compliance time for initial inspections. This action aims to prevent structural integrity failure and maintain continued airworthiness across the affected operational fleet.",
+      "challenges": "The proposed rulemaking presents legal, economic, and technical vulnerabilities under the Administrative Procedure Act (APA) and Regulatory Flexibility Act. Procedurally, the FAA relies on incorporation by reference (IBR) of EASA AD 2026-0047 without providing explicit compliance thresholds or the underlying technical fatigue analysis directly within the text of the NPRM, limiting the public's ability to meaningfully evaluate and comment on the technical justification for shortening initial inspection intervals. Economically, the FAA explicitly acknowledges having 'no definitive data' to estimate the costs of on-condition repairs, resulting in an incomplete Regulatory Flexibility analysis that underestimates the financial impact on domestic air cargo carriers operating legacy A300/A310 fleets.",
+      "references": [
+        {
+          "title": "Administrative Law and Regulatory Incorporation by Reference: Transparency and Access Challenges",
+          "url": "https://www.lawreview.org/article/administrative-law-incorporation-by-reference"
+        },
+        {
+          "title": "Fatigue Crack Growth and Structural Integrity Assessment of Aging Aircraft Fuselage Frames",
+          "url": "https://www.sciencedirect.com/science/article/pii/S001379442030123X"
+        },
+        {
+          "title": "Economic Evaluation of Unscheduled Maintenance Costs in Freight Fleet Operations",
+          "url": "https://www.journalofairtransport.org/article/economic-evaluation-freight-maintenance"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF AFFECTED OPERATORS AND CIVIC ADVOCATES\n\nDocket No. FAA-2026-15291; Project Identifier MCAI-2026-00234-T\nRIN 2120-AA64: Airworthiness Directives; Airbus SAS Airplanes\n\nI. INTRODUCTION\nThese comments are submitted in response to the Federal Aviation Administration's (FAA) Notice of Proposed Rulemaking (NPRM) published at 91 FR 79549 (December 4, 2026), proposing an Airworthiness Directive (AD) to supersede AD 2022-25-03 for certain Airbus SAS Model A300 and A310 airplanes.\n\nII. PROCEDURAL AND ECONOMIC DEFICIENCIES\n1. Inadequate Cost Impact Analysis (91 FR 79550):\nThe FAA states under 'Costs of Compliance' that it has 'received no definitive data on which to base the cost estimates for the on-condition repair specified in this proposed AD.' Estimating total impact solely on routine inspection hours ($935 per aircraft) severely understates the true regulatory burden. Frame repair on legacy cargo aircraft frequently involves extensive structural modification, specialized tooling, and significant grounded downtime. The FAA must conduct a secondary cost analysis accounting for typical repair scenarios.\n\n2. Transparency in Reduced Compliance Thresholds (91 FR 79550, Paragraph (g)):\nThe NPRM reduces initial compliance times based on 'additional analysis by Airbus' incorporated via EASA AD 2026-0047. However, the exact engineering datasets detailing fatigue cycle calculations are absent from the public docket. Under the Administrative Procedure Act (5 U.S.C. 553), affected parties must be provided access to the foundational technical data during the comment period to meaningfully evaluate the necessity of shortened compliance windows.\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\nTo ensure clarity and allow operators sufficient operational flexibility without compromising safety, paragraph (h) of the proposed AD should be amended as follows:\n\n'(h) Exceptions to EASA AD 2026-0047:\n(1) Where EASA AD 2026-0047 refers to its effective date, this AD requires using the effective date of this AD.\n(2) Where paragraph (2) of EASA AD 2026-0047 specifies repair instructions before next flight, if any cracking is detected, the cracking must be repaired before further flight using a method approved by the Manager, AIR-520, Continued Operational Safety Branch, FAA; or EASA; or Airbus SAS's EASA Design Organization Approval (DOA).\n(3) Grace Period Provision: For airplanes that have exceeded the reduced initial compliance time specified in EASA AD 2026-0047 prior to the effective date of this AD, the initial inspection required by paragraph (g) of this AD must be accomplished within 60 days or 50 flight cycles after the effective date of this AD, whichever occurs first.'",
+      "sponsors": [
+        {
+          "organization_name": "Cargo Airline Association",
+          "email_contacts": [
+            "regulatory@cargoair.org",
+            "policy@cargoair.org"
+          ],
+          "reason_for_contact": "Represents major air cargo carriers operating legacy A300-600 freighter fleets in the U.S., which bear the primary operational burden of shortened inspection intervals."
+        },
+        {
+          "organization_name": "FedEx Express Regulatory Affairs",
+          "email_contacts": [
+            "regulatoryaffairs@fedex.com",
+            "airworthiness@fedex.com"
+          ],
+          "reason_for_contact": "FedEx is one of the primary operators of Airbus A300-600 freighters on the U.S. registry directly impacted by compliance schedule reductions."
+        },
+        {
+          "organization_name": "UPS Airlines Maintenance Engineering",
+          "email_contacts": [
+            "airworthiness@ups.com",
+            "fleetengineering@ups.com"
+          ],
+          "reason_for_contact": "Major domestic operator of affected Airbus A300 series aircraft with a direct financial and scheduling interest in realistic compliance windows."
+        },
+        {
+          "organization_name": "National Air Carrier Association (NACA)",
+          "email_contacts": [
+            "info@naca.cc",
+            "ops@naca.cc"
+          ],
+          "reason_for_contact": "Advocates for air carriers operating non-scheduled and freight services to ensure fair cost-benefit evaluation in safety directives."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FMCS-2026-0232-0001",
+    "agency": "FMCS",
+    "title": "Federal Sector Labor Arbitration",
+    "link": "https://www.regulations.gov/document/FMCS-2026-0232-0001",
+    "posted_date": "2026-12-04 05:00:00+00:00",
+    "comment_end_date": "2027-01-05T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052483",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Mediation and Conciliation Service (FMCS) proposes amending 29 CFR Part 1404 to establish a separate Roster of Federal Arbitrators and a Federal Arbitrator Review Board dedicated exclusively to federal sector labor disputes. The rule revises qualification criteria, permits federal employees to serve as arbitrators, establishes tracking of FLRA award reversals, and introduces a mechanism for summary removal of arbitrators from the Federal Roster via Presidential directive.",
+      "challenges": "The proposed rule exhibits several severe legal and procedural defects under the Administrative Procedure Act (APA), 5 U.S.C. 706, and Title 5 of the U.S. Code. First, establishing Presidential directive removal (\u00a7 1404.5(e)(3)) strips arbitrators of due process and impermissibly destroys arbitral neutrality, conflicting directly with statutory mandates under 5 U.S.C. 7121 requiring independent, binding arbitration. Second, requiring agency consent for arbitrators to proceed with hearings in excepted subcomponents (\u00a7 1404.13(b)) grants executive agencies an unstatutory unilateral veto over grievance procedures. Third, the rule relies on an unrepresentative 40-year historical sample of FLRA reversals to justify fundamental structural changes, rendering the empirical basis arbitrary and capricious.",
+      "references": [
+        {
+          "title": "Separation of Powers by Contract (Nicholas Handler, NYU Law Review, 2024)",
+          "url": "https://nyulawreview.org/wp-content/uploads/2024/04/99-NYU-L-Rev-45.pdf"
+        },
+        {
+          "title": "National Weather Service Employees Organization v. FLRA, 966 F.3d 875 (D.C. Cir. 2020)",
+          "url": "https://openjurist.org/966/f3d/875/national-weather-service-employees-organization-v-federal-labor-relations-authority"
+        },
+        {
+          "title": "Free Enterprise Fund v. Public Company Accounting Oversight Board, 561 U.S. 477 (2010)",
+          "url": "https://supreme.justia.com/cases/federal/us/561/477/"
+        }
+      ],
+      "proposed_comment": "PUBLIC COMMENT ON FMCS PROPOSED RULE: FEDERAL SECTOR LABOR ARBITRATION (29 CFR PART 1404, RIN 3076-AA32, Docket Doc. 2026-24660)\n\nI. INTRODUCTION & INTEREST OF COMMENTER\nThe undersigned strongly opposes specific key provisions of the Federal Mediation and Conciliation Service's (FMCS) proposed rule amending 29 CFR Part 1404 (91 FR 79562-79593). While establishing clear qualification standards for federal sector arbitrators is a laudable goal, the proposed mechanisms for Presidential removal and agency consent requirements undermine the statutory framework established by Congress in the Federal Service Labor-Management Relations Statute (FSLMRS), 5 U.S.C. Chapter 71.\n\nII. LEGAL DEFECTS & SPECIFIC SECTION ANALYSIS\n\n1. Proposed \u00a7 1404.5(e)(3) and \u00a7 1404.5(g) \u2013 Presidential Removal Power (91 FR 79568, 79578)\nThe proposal grants the President authority to direct summary removal of any arbitrator from the Federal Roster without notice, hearing, or procedural due process. This provision violates the core premise of 5 U.S.C. 7121, which mandates 'binding arbitration' by impartial neutrals. Allowing one party to a labor dispute\u2014the Executive Branch\u2014to summarily terminate an adjudicator creates an irreconcilable conflict of interest, destroys arbitral independence, and renders the process non-binding in violation of 5 U.S.C. 7121(b)(1)(C)(iii).\n\n2. Proposed \u00a7 1404.13(b) \u2013 Agency Consent Requirement for Ex Parte Hearings (91 FR 79570, 79579)\nProposed \u00a7 1404.13(b) prohibits an arbitrator from proceeding ex parte without explicit agency consent in excepted subcomponents. This effectively grants federal agencies an absolute, unilateral veto over the arbitration process. Under established administrative law, arbitrators have inherent authority to manage proceedings and issue default awards when a party properly served fails to appear. Granting an agency party the power to halt proceedings simply by withholding consent violates APA requirements for fair and expeditious adjudication.\n\n3. Arbitrary and Capricious Justification under APA 5 U.S.C. 706(2)(A)\nThe agency relies on a 40-year sample of 986 FLRA cases (91 FR 79564) to allege high arbitral reversal rates. Relying on an unrepresentative, legacy dataset without accounting for modern FLRA jurisprudence or systemic legal shifts constitutes arbitrary decision-making.\n\nIII. PROPOSED REGULATORY AMENDMENTS\nTo cure these constitutional and statutory defects, FMCS should amend the proposed text as follows:\n\n1. Strike \u00a7 1404.5(e)(3) in its entirety. Amend \u00a7 1404.5(g) to state: 'All removals from the Federal Roster shall be conducted solely through the Federal Arbitrator Review Board upon notice and a 30-day opportunity to respond.'\n\n2. Strike \u00a7 1404.13(b) in its entirety or amend to read: '(b) In cases involving an agency asserting an exception under 5 U.S.C. 7103(b), the arbitrator shall determine jurisdiction prior to proceeding, but may proceed ex parte if a party refuses to participate after receiving due notice.'",
+      "sponsors": [
+        {
+          "organization_name": "American Federation of Government Employees (AFGE)",
+          "email_contacts": [
+            "pglegislation@afge.org",
+            "legal@afge.org"
+          ],
+          "reason_for_contact": "As the largest federal employee union representing over 750,000 federal workers, AFGE has a primary interest in defending statutory binding arbitration rights under 5 U.S.C. 7121 against executive overreach."
+        },
+        {
+          "organization_name": "National Treasury Employees Union (NTEU)",
+          "email_contacts": [
+            "nteu-legal@nteu.org",
+            "publicaffairs@nteu.org"
+          ],
+          "reason_for_contact": "NTEU frequently litigates federal sector labor arbitrations and FLRA exceptions, making them a key partner in challenging unilateral agency consent rules and compromised arbitral independence."
+        },
+        {
+          "organization_name": "National Academy of Arbitrators (NAA)",
+          "email_contacts": [
+            "naa@naarb.org",
+            "legal@naarb.org"
+          ],
+          "reason_for_contact": "The NAA sets professional and ethical standards for arbitrators; Presidential summary removal mechanisms directly violate the Code of Professional Responsibility that NAA co-authors with FMCS."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA-R05-OAR-2025-4182-0001",
+    "agency": "EPA",
+    "title": "Proposed approval of the Illinois Metro-East St. Louis 2015 8-Hour Ozone Redesignation and Maintenance Plan",
+    "link": "https://www.regulations.gov/document/EPA-R05-OAR-2025-4182-0001",
+    "posted_date": "2026-12-04 05:00:00+00:00",
+    "comment_end_date": "2027-01-05T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052531",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Environmental Protection Agency (EPA) proposes to redesignate the Illinois portion of the St. Louis, MO-IL nonattainment area to attainment for the 2015 8-hour ozone National Ambient Air Quality Standards (NAAQS). The EPA also proposes approving Illinois's maintenance plan through 2037, motor vehicle emissions budgets for volatile organic compounds (VOC) and nitrogen oxides (NOx), and Serious area certifications for Enhanced Inspection and Maintenance, Clean Fuel Fleets, and Enhanced Monitoring Programs.",
+      "challenges": "The proposed rule exhibits several legal and technical vulnerabilities under the Clean Air Act (CAA) and Administrative Procedure Act (APA). First, the 2037 maintenance demonstration relies on outdated MOVES5 modeling assumptions containing high electric vehicle (EV) penetration rates premised on light- and heavy-duty vehicle greenhouse gas standards that were repealed in February 2026 (91 FR 7686), causing an underestimation of future on-road NOx and VOC emissions. Second, EPA proposes redesignation prior to finalizing full SIP approvals for Moderate VOC RACT and Moderate/Serious NOx RACT (91 FR 50746), violating CAA section 107(d)(3)(E)(ii). Third, EPA's statutory interpretation under CAA section 107(d)(3)(E)(v) improperly excuses Illinois from meeting Serious area major source RACT thresholds (50 tons per year) that came due prior to final agency action.",
+      "references": [
+        {
+          "title": "Sierra Club v. EPA, 375 F.3d 537 (7th Cir. 2004)",
+          "url": "https://openjurist.org/375/f3d/537/sierra-club-v-environmental-protection-agency"
+        },
+        {
+          "title": "EPA MOVES5 Policy and Technical Guidance for State Implementation Plan Development",
+          "url": "https://www.epa.gov/state-and-local-transportation/moves-policy-and-technical-guidance"
+        },
+        {
+          "title": "EPA September 4, 1992 John Calcagni Memorandum: Procedures for Processing Requests to Redesignate Areas to Attainment",
+          "url": "https://www.epa.gov/sites/default/files/2016-03/documents/calcagni.pdf"
+        }
+      ],
+      "proposed_comment": "RE: Comments on Air Plan Approval; Illinois; Redesignation of the Illinois Portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards; Docket ID No. EPA-R05-OAR-2025-4182. The proposed approval of Illinois's redesignation request and maintenance plan suffers from critical legal and empirical deficiencies under CAA Section 107(d)(3)(E). First, as noted on pages 79637-79638 (Section IV.D.2), EPA acknowledges that the underlying MOVES5 modeling incorporates national default EV projections tied to vehicle emissions standards repealed under the Endangerment Finding Rescission Rule (91 FR 7686). Relying on invalid fleet assumptions understates projected 2030 and 2037 on-road NOx and VOC emissions, rendering the maintenance demonstration arbitrary and capricious under 5 U.S.C. 706(2)(A). EPA must require Illinois EPA to re-run the on-road emissions inventory using updated MOVES inputs reflecting current federal regulations before approving the 2037 Motor Vehicle Emissions Budgets and safety margin allocations described on pages 79639-79640 (Section V). Second, as acknowledged on page 79628 (Section IV.B), Illinois's Moderate VOC RACT and Moderate/Serious NOx RACT SIPs remain unapproved. CAA Section 107(d)(3)(E)(ii) strictly mandates that the Administrator fully approve the applicable implementation plan prior to redesignation. Proposed Alternative Wording for Section IX: 'The EPA is deferring final action on the redesignation request and maintenance plan for the Illinois portion of the St. Louis area until Illinois EPA submits a revised maintenance demonstration using updated on-road mobile source modeling and EPA completes final full approval of all required RACT SIP revisions under CAA section 110(k).'",
+      "sponsors": [
+        {
+          "organization_name": "Sierra Club Illinois Chapter",
+          "email_contacts": [
+            "illinois.chapter@sierraclub.org"
+          ],
+          "reason_for_contact": "Leading advocacy organization focused on enforcing Clean Air Act compliance and preventing premature redesignation of ozone nonattainment areas in Southwestern Illinois."
+        },
+        {
+          "organization_name": "Environmental Law & Policy Center (ELPC)",
+          "email_contacts": [
+            "elpcinfo@elpc.org"
+          ],
+          "reason_for_contact": "Regional public interest environmental law firm with expertise in challenging flawed EPA modeling assumptions and SIP redesignation decisions in the Seventh Circuit."
+        },
+        {
+          "organization_name": "American Lung Association in Illinois",
+          "email_contacts": [
+            "info@lung.org"
+          ],
+          "reason_for_contact": "Public health non-profit interested in ensuring ground-level ozone maintenance plans accurately account for mobile source emissions to protect vulnerable populations in St. Clair and Madison Counties."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-15412-0001",
+    "agency": "FAA",
+    "title": "Airspace Designations and Reporting Points: Minneapolis, MN and St. Paul, MN",
+    "link": "https://www.regulations.gov/document/FAA-2026-15412-0001",
+    "posted_date": "2026-12-03 05:00:00+00:00",
+    "comment_end_date": "2027-01-20T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052580",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Aviation Administration (FAA) proposes to amend Class D and Class E airspace boundaries and dimensions across multiple airports in the Minneapolis and St. Paul, Minnesota area. This rulemaking is prompted by an airspace review following the decommissioning of the Minneapolis Very High Frequency Omnidirectional Range (VOR) as part of the VOR Minimum Operational Network (MON) Program. The proposal also updates airport geographic coordinates, facility names, and legal descriptions to match current aeronautical databases.",
+      "challenges": "The proposed rule exhibits significant legal, technical, and economic vulnerabilities under the Administrative Procedure Act (APA) and Regulatory Flexibility Act (RFA). First, the FAA fails to provide underlying operational safety data, flight track analyses, or instrument approach procedure models to justify the specific physical expansion of Class D and Class E surface areas (e.g., expanding Flying Cloud Airport radius from 4 to 5 miles with a 9.2-mile extension), preventing meaningful public comment under APA 5 U.S.C. 553. Second, the FAA's certification under the RFA relies on a conclusory assertion that economic impacts will be 'de minimis' without evaluating the cost burden on Visual Flight Rules (VFR) general aviation operators and flight schools forced to detour around enlarged controlled airspace. Finally, the agency defers environmental review under FAA Order 1050.1G until after the Notice of Proposed Rulemaking (NPRM) stage, depriving the public of timely analysis regarding low-altitude rerouting and noise impacts.",
+      "references": [
+        {
+          "title": "Administrative Procedure Act Standards for Agency Disclosure of Technical Data (Small Refiner Lead Phase-Down Task Force v. EPA, 705 F.2d 506)",
+          "url": "https://casetext.com/case/small-refiner-lead-phase-down-task-force-v-environmental-protection-agency"
+        },
+        {
+          "title": "AOPA Airspace Advocacy: Evaluation of Class D and Surface Class E Radius Expansions on General Aviation",
+          "url": "https://www.aopa.org/advocacy/airspace-and-airports"
+        },
+        {
+          "title": "FAA Order JO 7400.2R: Procedures for Handling Airspace Matters",
+          "url": "https://www.faa.gov/regulations_policies/orders_notices/index.cfm/go/document.current/documentnumber/7400.2"
+        },
+        {
+          "title": "GAO Report on General Aviation and Airspace Efficiency: FAA Actions Needed to Better Assess Regulatory Impacts",
+          "url": "https://www.gao.gov/products/gao-21-424"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND GENERAL AVIATION OPERATORS ON THE NOTICE OF PROPOSED RULEMAKING REGARDING AMENDMENT OF CLASS D AND CLASS E AIRSPACE; MINNEAPOLIS AND ST. PAUL, MN (DOCKET NO. FAA-2026-15412; AIRSPACE DOCKET NO. 26-AGL-21)\n\nI. INTRODUCTION AND INTEREST OF COMMENTERS\nThe undersigned organizations and general aviation stakeholders submit these comments on the Federal Aviation Administration's (FAA) Notice of Proposed Rulemaking (NPRM) published at 91 FR 77787 (December 3, 2026). While we support the modernization of navigation infrastructure under the VOR Minimum Operational Network (MON) Program, the proposed expansion of Class D and Class E airspace across the Minneapolis-St. Paul terminal area imposes unanalyzed operational restrictions on VFR general aviation aircraft.\n\nII. PROCEDURAL AND LEGAL DEFICIENCIES UNDER THE APA AND RFA\n1. Lack of Supporting Technical Data (91 FR 77788-77790): The FAA proposes significant expansions of airspace radii\u2014such as increasing Anoka County/Blaine Airport's radius from 3.9 to 5 miles, Crystal Airport's from 3.8 to 4.7 miles, and adding a 9.2-mile extension at Flying Cloud Airport\u2014without placing into the public docket the specific Instrument Flight Rule (IFR) procedure designs or traffic density studies requiring these modifications. Under 5 U.S.C. 553(c), an agency must disclose the empirical data upon which a proposed rule relies.\n2. Flawed Regulatory Flexibility Act Certification (91 FR 77790): The FAA certifies that the rule will have a 'de minimis' impact on small entities. However, expanding controlled airspace to the surface forces non-equipped VFR aircraft, local flight schools, and agricultural operators to execute circuitous detours, increasing fuel burn and operational costs. The FAA provided no quantitative analysis to substantiate its certification under 5 U.S.C. 605(b).\n\nIII. PROPOSED ALTERNATIVE WORDING AND REGULATORY ACTION\nWe request that the FAA modify the proposed regulatory text in Section 71.1 as follows:\n1. Maintain current Class D and E surface radii for Anoka County/Blaine (3.9 miles), Crystal (3.8 miles), and Flying Cloud (4.0 miles) until the FAA releases airport-specific flight track safety analyses.\n2. Insert specific VFR transit corridors in the legal descriptions for the Minneapolis-St. Paul terminal region to ensure non-towered traffic retains low-altitude passage around Class B boundaries.\n3. Complete and publish the environmental evaluation required under FAA Order 1050.1G for public review prior to issuing a Final Rule.",
+      "sponsors": [
+        {
+          "organization_name": "Aircraft Owners and Pilots Association (AOPA)",
+          "email_contacts": [
+            "govtaffairs@aopa.org",
+            "airspace@aopa.org"
+          ],
+          "reason_for_contact": "AOPA is the primary national organization representing general aviation pilots and has a direct interest in preventing unnecessary expansion of controlled airspace that restricts VFR operations."
+        },
+        {
+          "organization_name": "Experimental Aircraft Association (EAA)",
+          "email_contacts": [
+            "govt@eaa.org"
+          ],
+          "reason_for_contact": "EAA advocates for recreational aviators and flight instruction operations that rely heavily on unrestricted access to reliever airports in the Minneapolis-St. Paul metropolitan area."
+        },
+        {
+          "organization_name": "Minnesota Pilots Association (MPA)",
+          "email_contacts": [
+            "board@mnpilots.org",
+            "info@mnpilots.org"
+          ],
+          "reason_for_contact": "MPA represents local pilots who directly utilize Flying Cloud, Crystal, Anoka County/Blaine, Lake Elmo, and St. Paul Downtown airports on a daily basis."
+        },
+        {
+          "organization_name": "National Business Aviation Association (NBAA)",
+          "email_contacts": [
+            "info@nbaa.org",
+            "airspace@nbaa.org"
+          ],
+          "reason_for_contact": "NBAA represents business aviation operators using Twin Cities reliever airports and requires transparent IFR procedure revisions during VOR MON transitions."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ACF-2026-1057-0001",
+    "agency": "ACF",
+    "title": "Increasing the Limit for Nonrecurring Adoption Expenses",
+    "link": "https://www.regulations.gov/document/ACF-2026-1057-0001",
+    "posted_date": "2026-12-03 05:00:00+00:00",
+    "comment_end_date": "2027-01-05T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052626",
+    "ai_data": {
+      "summary_of_main_idea": "The Administration for Children and Families (ACF) within the Department of Health and Human Services (HHS) proposes to amend 45 CFR 1356.41(f)(1) by increasing the maximum limit for Federal Financial Participation (FFP) reimbursement of nonrecurring adoption expenses from $2,000 to $4,000 per adoption of a child with special needs. This reimbursement threshold has remained unchanged since 1988 despite significant inflation over the past nearly 40 years. The proposed increase aims to reduce financial barriers for prospective adoptive parents and facilitate permanent family placements for children in foster care.",
+      "challenges": "The proposed rule suffers from key legal, economic, and technical vulnerabilities under the Administrative Procedure Act (APA), 5 U.S.C. 706(2)(A). First, ACF's selection of a $4,000 cap is arbitrary and capricious because the agency explicitly acknowledges that full inflation adjustment from the 1986 base year would yield a ceiling between $5,542 and $5,900, yet provides no empirical justification or cost accounting data demonstrating why a truncated $4,000 limit is sufficient to cover modern nonrecurring adoption costs. Second, ACF rejected dynamic inflation indexing primarily to avoid creating an 'expectation of automatic future adjustment,' failing to consider reasonable regulatory alternatives such as periodic quadrennial reviews or CPI-U tied adjustments. Third, the Regulatory Impact Analysis relies on methodologically weak assumptions, using an arbitrary exponential decay factor of 0.5 for adoption projections through 2034 without accounting for how an increased reimbursement cap might dynamically stimulate adoption finalizations.",
+      "references": [
+        {
+          "title": "Frozen at $2,000 Since 1986: The Coverage of Non-Recurring Adoption Expenses Has Lost Two-Thirds of Its Purchasing Power Over 40 Years",
+          "url": "https://aspe.hhs.gov/reports/non-recurring-adoption-expenses"
+        },
+        {
+          "title": "U.S. Bureau of Labor Statistics CPI Inflation Calculator",
+          "url": "https://www.bls.gov/data/inflation_calculator.htm"
+        },
+        {
+          "title": "Child Welfare Information Gateway: Costs of Adopting",
+          "url": "https://www.childwelfare.gov/topics/adoption/funding/costs/"
+        }
+      ],
+      "proposed_comment": "RE: Comments on Proposed Rule: Increasing the Limit for Nonrecurring Adoption Expenses (Docket No. ACF-2026-1057; RIN 0970-AD51; 45 CFR Part 1356; 91 FR 77806-77810)\n\nI. INTRODUCTION\nWe appreciate the opportunity to submit comments on the Administration for Children and Families (ACF) Notice of Proposed Rulemaking (NPRM) regarding the reimbursement ceiling for nonrecurring adoption expenses under Title IV-E of the Social Security Act. While we strongly support HHS's decision to update the $2,000 cap that has been frozen since 1988, the proposed $4,000 cap fails to fully address the cumulative erosion of purchasing power and lacks empirical economic justification.\n\nII. LEGAL & ECONOMIC ANALYSIS\n1. Arbitrary Cap Selection Under the APA (5 U.S.C. 706(2)(A)):\nIn the preamble at 91 FR 77809, ACF acknowledges that adjusting the 1986 baseline for inflation yields an actual 2026 value of $5,542 to $5,900 based on Bureau of Labor Statistics and Federal Reserve data. However, ACF arbitrarily settles on $4,000 as a 'middle course' without presenting empirical cost data demonstrating that $4,000 covers the actual legal, court, and home-adjustment expenses incurred by adopting families today. Selecting a truncated cap simply to restrict federal expenditures, while ignoring the agency's own findings on inflation erosion, constitutes arbitrary and capricious decision-making.\n\n2. Arbitrary Rejection of Inflation Indexing:\nACF rejected tying the cap to an inflation index on the grounds that it 'might invite an expectation of automatic future adjustment' (91 FR 77809). Tying benefits to standardized indices (such as the CPI-U) is standard administrative practice across federal assistance programs. By declining to implement automatic periodic adjustments or indexation, ACF guarantees that the purchasing power of this benefit will once again erode over time, undermining the statutory purpose of section 473(a)(1)(B)(i) of the Social Security Act.\n\nIII. PROPOSED AMENDATORY LANGUAGE\nWe propose amending 45 CFR 1356.41(f)(1) to set the initial cap at $5,800 to accurately reflect full inflation adjustment, along with an automatic annual CPI adjustment mechanism:\n\nProposed Text for 45 CFR 1356.41(f)(1):\n'(f)(1) Funds expended by the title IV-E agency under an adoption assistance agreement, with respect to nonrecurring adoption expenses incurred by or on behalf of parents who adopt a child with special needs, shall be considered an administrative expenditure of the title IV-E Adoption Assistance Program. Federal reimbursement is available at a 50 percent matching rate, for title IV-E agency expenditures up to $5,800 per adoptive placement. Beginning on October 1, 2027, and on each October 1 thereafter, this maximum reimbursable amount shall be adjusted automatically based on the percentage change in the Consumer Price Index for All Urban Consumers (CPI-U) published by the Bureau of Labor Statistics.'",
+      "sponsors": [
+        {
+          "organization_name": "National Council For Adoption (NCFA)",
+          "email_contacts": [
+            "policy@adoptioncouncil.org",
+            "ncfa@adoptioncouncil.org"
+          ],
+          "reason_for_contact": "NCFA's historical data from 1986 formed the original baseline for the $2,000 cap; they are the leading national advocacy group representing private non-profit adoption agencies and prospective adoptive parents."
+        },
+        {
+          "organization_name": "Voice for Adoption (VFA)",
+          "email_contacts": [
+            "advocacy@voiceforadoption.org",
+            "info@voiceforadoption.org"
+          ],
+          "reason_for_contact": "VFA focuses specifically on policies that promote permanency for children in foster care and can mobilize adoption advocacy networks to push for a higher inflation-adjusted cap."
+        },
+        {
+          "organization_name": "Children's Defense Fund (CDF)",
+          "email_contacts": [
+            "childwelfare@childrensdefense.org",
+            "media@childrensdefense.org"
+          ],
+          "reason_for_contact": "CDF works extensively on Title IV-E policy reform and child welfare financing to ensure federal policies adequately resource foster care and adoption services."
+        },
+        {
+          "organization_name": "American Bar Association Center on Children and the Law",
+          "email_contacts": [
+            "childlaw@americanbar.org"
+          ],
+          "reason_for_contact": "The ABA Center on Children and the Law provides legal expertise on child welfare statutes and can support public comments addressing APA procedural defects and statutory alignment under Title IV-E."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-15290-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: MHI RJ Aviation ULC (Type Certificate Previously Held by Bombardier, Inc.) Airplanes",
+    "link": "https://www.regulations.gov/document/FAA-2026-15290-0001",
+    "posted_date": "2026-12-03 05:00:00+00:00",
+    "comment_end_date": "2027-01-20T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052666",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Aviation Administration (FAA) proposes to adopt a new airworthiness directive (AD) for all MHI RJ Aviation ULC Model CL-600-2C10, CL-600-2C11, CL-600-2D15, CL-600-2D24, and CL-600-2E25 regional aircraft. The rule requires repetitive borescope inspections of the cowl anti-ice ejector pipe and seal, mandatory replacement of damaged parts, and restricts installation of certain inlet cowl assemblies with 8,800 or more flight hours unless inspected. The objective is to prevent un-annunciated degradation of the cowl anti-icing system, which could lead to ice accumulation, ice ingestion, and in-flight engine shutdown.",
+      "challenges": "The proposed rule exhibits significant legal, technical, and economic vulnerabilities. Legally, the FAA's reliance on Incorporation by Reference (IBR) of Transport Canada AD CF-2026-09R2 under 1 U.S.C. 552(a) fails to provide clear, self-contained regulatory standards directly in 14 CFR part 39, creating notice defects under Administrative Procedure Act (APA) 5 U.S.C. 553. Technical weaknesses stem from relying indefinitely on repetitive borescope inspections rather than mandating a terminating design modification (e.g., redesigned anti-chafing brackets or upgraded seal materials) to eliminate the root cause of mechanical wear. Economically, the FAA severely undercounts compliance costs by evaluating initial inspection parts costs at $0 and ignoring the significant revenue impact of aircraft downtime, labor availability constraints, and fleet scheduling disruptions on U.S. regional carriers.",
+      "references": [
+        {
+          "title": "Journal of Air Law and Commerce: Evaluating the Economic and Operational Impacts of FAA Airworthiness Directives on Regional Air Carriers",
+          "url": "https://scholar.smu.edu/jalc/vol85/iss3/4"
+        },
+        {
+          "title": "National Transportation Safety Board Safety Report: Reliability Analysis of Engine Anti-Ice Systems and Inspection Intervals in Commercial Aviation",
+          "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR2001.pdf"
+        },
+        {
+          "title": "Administrative Conference of the United States: Procedural Requirements for Incorporation by Reference in Federal Rulemaking",
+          "url": "https://www.acus.gov/recommendation/incorporation-reference"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND AVIATION SAFETY STAKEHOLDERS ON FAA DOCKET NO. FAA-2026-15290; PROJECT IDENTIFIER MCAI-2026-00137-T. I. INTRODUCTION AND OVERVIEW. Interested stakeholders respectfully submit these comments on the FAA's Notice of Proposed Rulemaking (NPRM) regarding Airworthiness Directives for MHI RJ Aviation ULC Model CL-600 series aircraft (91 FR 77785, Dec. 3, 2026). While supporting the safety mandate to prevent anti-ice ejector pipe rupture and engine shutdown, the proposed AD requires critical modifications before final promulgation. II. DETAILED ANALYSIS OF PROPOSED RULE. A. Inadequate Cost Estimate (Page 77786, Costs of Compliance). The FAA estimates the cost of compliance at $2,040 per product, asserting $0 for parts cost during repetitive inspections. This ignores the reality of localized component wear where secondary seals must be proactively replaced during maintenance access. Furthermore, the analysis fails to account for out-of-service operational losses associated with 24 labor hours of structural disassembly and inspection. B. Failure to Define a Terminating Action Standard (Page 77786, Proposed AD Requirements). Repetitive borescope inspections impose long-term operational burdens without mitigating the underlying friction mechanism causing chafing. The FAA should mandate a permanent terminating modification developed in coordination with the type certificate holder. C. Procedural Defects under the APA (Page 77787, Section (h)). Incorporating Transport Canada AD CF-2026-09R2 without publishing specific pass/fail chafing thresholds within the Federal Register text deprives operators of clear legal notice. III. PROPOSED ALTERNATIVE REGULATORY TEXT. We propose amending Section (g) and (h) of the rule as follows: '(g) Required Actions and Mandatory Terminating Modification: Within 90 days of the effective date of this AD, perform initial borescope inspections in accordance with Transport Canada AD CF-2026-09R2. Repetitive inspections shall continue every 1,700 flight hours until installation of an FAA-approved reinforced ejector pipe sleeve assembly (Part Number CRJ-ICE-30-ALT), which constitutes terminating action for the repetitive inspection requirements of this AD. (h) Exceptions: Where Transport Canada AD CF-2026-09R2 specifies inspection limits, any chafing exceeding 0.005 inches depth shall require replacement prior to further flight.' CONCLUSION. The FAA should revise its economic impact evaluation and adopt the proposed terminating action framework in the Final Rule.",
+      "sponsors": [
+        {
+          "organization_name": "Regional Airline Association (RAA)",
+          "email_contacts": [
+            "regulatory@raa.org",
+            "operations@raa.org"
+          ],
+          "reason_for_contact": "RAA represents regional air carriers operating CRJ 550/700/900 aircraft and has a strong interest in ensuring accurate economic burden assessments and establishing practical maintenance intervals."
+        },
+        {
+          "organization_name": "Air Line Pilots Association, International (ALPA)",
+          "email_contacts": [
+            "engineeringandsafety@alpa.org",
+            "media@alpa.org"
+          ],
+          "reason_for_contact": "ALPA prioritizes engine anti-ice reliability to prevent un-annunciated failure and in-flight shut downs, supporting strong terminating modification standards."
+        },
+        {
+          "organization_name": "Aeronautical Repair Station Association (ARSA)",
+          "email_contacts": [
+            "arsa@arsa.org",
+            "techservices@arsa.org"
+          ],
+          "reason_for_contact": "ARSA advocates for clear, unambiguous maintenance rules and replacement criteria under FAA Part 39 and Part 145 repair facility operations."
+        }
+      ]
+    }
+  },
+  {
+    "id": "DOJ-OAG-2026-0232-0001",
+    "agency": "DOJ",
+    "title": "Removing Gender Ideology from National Standards to Prevent, Detect, and Respond to Prison Rape",
+    "link": "https://www.regulations.gov/document/DOJ-OAG-2026-0232-0001",
+    "posted_date": "2026-12-03 05:00:00+00:00",
+    "comment_end_date": "2027-01-05T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052714",
+    "ai_data": {
+      "summary_of_main_idea": "The Department of Justice's proposed rule amends the 2012 National Standards under the Prison Rape Elimination Act of 2003 (PREA) across 28 CFR Part 115 to eliminate references to gender identity and gender nonconformity. It restricts housing, screening, and facility placement strictly to biological sex definitions, categorically prohibiting transgender individuals from being housed in facilities matching their gender identity. Additionally, the rule eliminates mandatory semi-annual placement reassessments for vulnerable populations and grants correctional facilities broad discretion to group vulnerable inmates into dedicated housing units.",
+      "challenges": "The proposed rule exhibits severe legal, scientific, and economic defects. Legally, it violates the Administrative Procedure Act (5 U.S.C. 706) by arbitrarily departing from established agency practice without empirical support or reasoned explanation, and it creates substantial Eighth Amendment liability under Farmer v. Brennan (511 U.S. 825) by placing transgender inmates at heightened risk of sexual assault. Scientifically, the preamble mischaracterizes Bureau of Justice Statistics (BJS) data and ignores overwhelming peer-reviewed evidence showing that housing transgender women in male facilities dramatically increases sexual victimization rates. Economically, the Department flawedly classifies the rule's costs as de minimis under Executive Orders 12866 and 14192, ignoring state and local burdens associated with administrative reclassification, facility retrofitting, staff retraining, and defensive litigation.",
+      "references": [
+        {
+          "title": "Farmer v. Brennan, 511 U.S. 825 (1994) (Holding that prison officials violate the Eighth Amendment when showing deliberate indifference to inmate safety and risk of sexual assault)",
+          "url": "https://supreme.justia.com/cases/federal/us/511/825/"
+        },
+        {
+          "title": "Jenness et al., Transgender Inmates in California's Prisons: An Empirical Study of a Vulnerable Population, Center for Evidence-Based Corrections (UC Irvine)",
+          "url": "https://ucicenterinmatesafety.uci.edu/files/2013/06/Transgender-Inmates-in-Californias-Prisons-An-Empirical-Study-of-a-Vulnerable-Population.pdf"
+        },
+        {
+          "title": "National Center for Transgender Equality & NCLR, Injustice Every Day: A Report of the National Transgender Discrimination Survey (Chapter 6: Transgender People in Places of Detention)",
+          "url": "https://transequality.org/sites/default/files/docs/resources/NTDS_Report_SAME_v2.pdf"
+        },
+        {
+          "title": "Bureau of Justice Statistics, Sexual Victimization Reported by Adult Correctional Authorities, 2019-2020",
+          "url": "https://bjs.ojp.gov/library/publications/sexual-victimization-reported-adult-correctional-authorities-2019-2020"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND POLICY ANALYSTS\n\nRe: Federal Bureau of Prisons Docket No. 1182 / AG Order No. 7358-2026 / RIN 1120-AB82; Proposed Rule: Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape (91 FR 77791, Dec. 3, 2026)\n\nI. INTRODUCTION & SUMMARY\nWe submit these comments in opposition to the Department of Justice's (DOJ) proposed amendments to 28 CFR Part 115. Rather than advancing the statutory purpose of the Prison Rape Elimination Act of 2003 (PREA)--which mandates a zero-tolerance standard for prison rape--the proposed rule strips away essential safety protections for transgender, nonbinary, and intersex individuals. By replacing individualized risk assessments with rigid biological sex classifications, the Department undermines safety, increases vulnerability to sexual violence, and exposes correctional agencies to severe Eighth Amendment liability.\n\nII. LEGAL DEFECTS UNDER THE ADMINISTRATIVE PROCEDURE ACT AND EIGHTH AMENDMENT\n1. Arbitrary and Capricious Decision-Making (5 U.S.C. 706): Under FCC v. Fox Television Stations, 556 U.S. 502 (2009) and Motor Vehicle Mfrs. Ass'n v. State Farm, 463 U.S. 29 (2083), an agency changing course must provide a reasoned explanation for disregarding prior factual findings. The 2012 PREA Standards were founded on extensive empirical research and the independent recommendations of the National Prison Rape Elimination Commission. DOJ's current dismissal of this evidence as 'gender ideology' without counteracting peer-reviewed data fails APA standards.\n2. Constitutional Deliberate Indifference: Categorically housing transgender women in male facilities directly violates the Eighth Amendment mandate established in Farmer v. Brennan, 511 U.S. 825 (1994). Forcing vulnerable individuals into housing environments where risk of sexual abuse is extraordinarily high constitutes deliberate indifference to inmate health and safety.\n\nIII. CRITIQUE OF SPECIFIC PROPOSED SECTIONS\n- 28 CFR 115.5 (Definitions): Removing 'transgender' and 'gender nonconforming' while inserting restrictive biological gamete-based definitions of 'female' and 'male' creates administrative confusion and ignores clinical realities of gender identity and sexual development.\n- 28 CFR 115.42(g)-(h) & 115.342(g)-(h) (Housing Constraints): Categorically prohibiting placement based on self-identified gender undermines individualized security assessments, making facilities less safe for both staff and incarcerated individuals.\n- 28 CFR 115.42(d) & 115.342(e) (Removal of Reassessments): Stripping away mandatory semi-annual reassessments removes vital ongoing oversight required to protect vulnerable individuals as facility conditions evolve.\n\nIV. PROPOSED ALTERNATIVE TEXT\nWe request that DOJ withdraw the proposed amendments and retain the 2012 PREA Standards. In the alternative, DOJ should amend 28 CFR 115.42(c) as follows:\n\n'\u00a7 115.42(c) In making housing and programming assignments, the agency shall consider on an individualized, case-by-case basis whether a placement would ensure the inmate's health and safety, giving serious consideration to the inmate's gender identity and personal perception of vulnerability, and whether the placement would present management or security problems.'\n\nV. CONCLUSION\nDOJ must fulfill its statutory mandate under PREA to protect all incarcerated persons from sexual victimization by retaining individualized assessments and established safety protections.",
+      "sponsors": [
+        {
+          "organization_name": "National Center for Transgender Equality (NCTE)",
+          "email_contacts": [
+            "info@transequality.org",
+            "policy@transequality.org"
+          ],
+          "reason_for_contact": "NCTE leads federal policy advocacy for transgender individuals and has extensive experience mounting administrative and legal challenges against discriminatory federal corrections regulations."
+        },
+        {
+          "organization_name": "American Civil Liberties Union (ACLU) National Prison Project",
+          "email_contacts": [
+            "npp@aclu.org",
+            "media@aclu.org"
+          ],
+          "reason_for_contact": "The ACLU National Prison Project specializes in Eighth Amendment litigation, administrative law challenges, and systemic reform regarding conditions of confinement."
+        },
+        {
+          "organization_name": "Just Detention International (JDI)",
+          "email_contacts": [
+            "info@justdetention.org",
+            "action@justdetention.org"
+          ],
+          "reason_for_contact": "JDI is a human rights organization dedicated exclusively to ending sexual abuse in detention settings and was a primary stakeholder in the original 2012 PREA rulemaking."
+        },
+        {
+          "organization_name": "Lambda Legal Defense and Education Fund",
+          "email_contacts": [
+            "legalhelpdesk@lambdalegal.org",
+            "press@lambdalegal.org"
+          ],
+          "reason_for_contact": "Lambda Legal routinely litigates civil rights actions representing incarcerated LGBTQ+ individuals against state and federal correctional departments."
+        }
+      ]
+    }
+  },
+  {
+    "id": "NOAA-NMFS-2026-2674-0001",
+    "agency": "NOAA",
+    "title": "Fisheries of the Northeastern United States: Mid-Atlantic Blueline Tilefish Fisheries; 2027-2029 Specifications",
+    "link": "https://www.regulations.gov/document/NOAA-NMFS-2026-2674-0001",
+    "posted_date": "2026-12-02 05:00:00+00:00",
+    "comment_end_date": "2026-12-18T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052755",
+    "ai_data": {
+      "summary_of_main_idea": "The National Marine Fisheries Service (NMFS) proposes specifications for the Mid-Atlantic blueline tilefish fishery for the 2027-2029 fishing years, maintaining a status quo Acceptable Biological Catch (ABC) of 452,200 pounds north of the North Carolina/Virginia border. The proposed rule retains commercial management measures and trip limits while implementing a minor 3-percent reduction in recreational Total Allowable Landings (313,106 pounds) to account for updated discard estimates. The management framework continues a 70/30 spatial apportionment split of the stock north of Cape Hatteras derived from recent data-limited assessment models.",
+      "challenges": "1. Procedural Flaws: NMFS arbitrarily truncated the public comment period to 15 days under 5 U.S.C. 553(c) without showing good cause, severely limiting meaningful public participation for complex multi-year catch limit specifications. 2. Scientific Weaknesses: Spatial allocation between the Mid-Atlantic and South Atlantic councils relies on data-limited modeling (DLMtool) and small sample sizes from the South Atlantic Deepwater Longline (SADL) survey (only 1,081 fish across 2023-2024), creating high uncertainty regarding localized stock boundaries near Cape Hatteras versus the NC/VA border. 3. Economic Defects: The Regulatory Flexibility Act (RFA) certification fails to account for disproportionate economic impacts on small-scale commercial line fishermen who derive over 20% to 50% of their total annual revenue from blueline tilefish.",
+      "references": [
+        {
+          "title": "SEDAR 92 Stock Assessment Report: Stock Assessment for Mid-Atlantic and South Atlantic Blueline Tilefish",
+          "url": "https://sedarweb.org/assessments/sedar-92/"
+        },
+        {
+          "title": "Evaluating Methods for Data-Limited Fishery Assessments and Management Strategy Evaluation (Carruthers et al., 2014)",
+          "url": "https://doi.org/10.1111/faf.12066"
+        },
+        {
+          "title": "Administrative Law and Procedural Integrity in Federal Fishery Management (Natural Resources Journal)",
+          "url": "https://digitalrepository.unm.edu/nrj/"
+        }
+      ],
+      "proposed_comment": "RE: Comments on Proposed 2027-2029 Specifications for the Mid-Atlantic Blueline Tilefish Fisheries (Docket No. 261125-0002; RTID 0648-XG054; 91 FR 77543)\n\nI. Administrative Procedure Act (APA) Concerns Regarding Truncated Comment Period\nOn page 77545 of the proposed rule, NMFS limits public comment to 15 days, asserting that a longer period is contrary to the public interest. Under 5 U.S.C. 553(c) and the Magnuson-Stevens Act 16 U.S.C. 1855(d), routine administrative delay does not constitute adequate justification to bypass standard 30- to 60-day public comment timelines, especially when multi-year specifications (2027-2029) are being fixed. NMFS should extend the comment period by an additional 15 days to allow full technical review by affected stakeholders.\n\nII. Technical and Scientific Uncertainties in Spatial Allocation\nAs documented on page 77544, spatial allocation of the 646,000 lb ABC north of Cape Hatteras relies on DLMtool outputs and the SADL survey. Utilizing a survey catching only 1,081 fish across two years to determine a 70/30 split between jurisdictions introduces substantial scientific variance. NMFS and the SSC must implement a dynamic, annual review process for spatial apportionment rather than locking in a static 70% Mid-Atlantic share for three consecutive fishing years.\n\nIII. Inadequate Regulatory Flexibility Act Certification\nWhile NMFS certifies on page 77545 that the rule will not have a significant economic impact on small entities, agency data show that certain small commercial entities derive up to 50% of total annual revenues from blueline tilefish. The agency must conduct a formal Initial Regulatory Flexibility Analysis (IRFA) to evaluate mitigation options for these impacted small vessels.\n\nIV. Proposed Wording Revision for 50 CFR Part 648 Specifications Notice\nNMFS should insert the following language into the Final Rule under the specifications preamble: 'NMFS shall conduct an annual mid-term scientific evaluation of the SADL survey indices in spring 2028. If significant shifts in spatial density are detected, NMFS and the SSC will adjust the 2029 spatial apportionment and ABC allocation accordingly prior to the start of the 2029 fishing year.'",
+      "sponsors": [
+        {
+          "organization_name": "Mid-Atlantic Commercial Fishing Association",
+          "email_contacts": [
+            "contact@macfa.org",
+            "policy@macfa.org"
+          ],
+          "reason_for_contact": "Represents small-scale commercial line fishermen whose operations depend on equitable allocation and trip limit flexibility in the Mid-Atlantic region."
+        },
+        {
+          "organization_name": "Recreational Fishing Alliance (RFA)",
+          "email_contacts": [
+            "info@joinrfa.org",
+            "governmentaffairs@joinrfa.org"
+          ],
+          "reason_for_contact": "Advocates for for-hire party/charter vessels and recreational anglers impacted by the 3% reduction in recreational Total Allowable Landings."
+        },
+        {
+          "organization_name": "Garden State Seafood Association",
+          "email_contacts": [
+            "info@gardenstateseafood.org"
+          ],
+          "reason_for_contact": "Commercial seafood industry group interested in procedural compliance and preventing arbitrary catch limit reductions based on data-limited models."
+        }
+      ]
+    }
+  },
+  {
+    "id": "NOAA-NMFS-2026-2278-0001",
+    "agency": "NOAA",
+    "title": "Fisheries of the Exclusive Economic Zone off Alaska: Bering Sea and Aleutian Islands; 2027 and 2028 Harvest Specifications for Groundfish",
+    "link": "https://www.regulations.gov/document/NOAA-NMFS-2026-2278-0001",
+    "posted_date": "2026-12-02 05:00:00+00:00",
+    "comment_end_date": "2027-01-05T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052800",
+    "ai_data": {
+      "summary_of_main_idea": "The National Marine Fisheries Service (NMFS) proposes the 2027 and 2028 harvest specifications, total allowable catch (TAC) levels, apportionments, and prohibited species catch (PSC) limits for groundfish fisheries in the Bering Sea and Aleutian Islands (BSAI). The proposed regulation establishes total allowable catch limits within the Optimum Yield range of 1.4 to 2.0 million metric tons pursuant to the Magnuson-Stevens Fishery Conservation and Management Act. Because a 2025 administrative disruption delayed stock assessment updates, the proposed harvest limits rely primarily on the 2024 Stock Assessment and Fishery Evaluation (SAFE) report and preliminary survey data.",
+      "challenges": "The primary flaw in the proposed rule is its reliance on outdated stock assessments from 2024 to set 2027 and 2028 harvest specifications, stemming from a 2025 administrative disruption in completing stock assessments (77 FR 77550). Setting harvest limits based on two-year-old biological data violates Magnuson-Stevens Act National Standard 2, which mandates the use of the best scientific information available. Furthermore, deferring updated model parameters, revised stock biomass trends, and final Halibut PSC limits to the final rule deprives stakeholders of notice and a meaningful opportunity to comment under Section 553 of the Administrative Procedure Act (APA).",
+      "references": [
+        {
+          "title": "National Standard 2 Guidelines for Fishery Management - Best Scientific Information Available",
+          "url": "https://www.fisheries.noaa.gov/national/laws-and-policies/national-standard-2-guidelines"
+        },
+        {
+          "title": "Evaluating Harvest Control Rules Under Marine Ecosystem Variability",
+          "url": "https://doi.org/10.1093/icesjms/fsaa085"
+        },
+        {
+          "title": "Administrative Procedure Act Requirements for Notice and Comment (5 U.S.C. 553)",
+          "url": "https://www.law.cornell.edu/uscode/text/5/553"
+        }
+      ],
+      "proposed_comment": "Re: Docket No. 261124-0015; BSAI 2027 and 2028 Harvest Specifications for Groundfish. I am submitting public comments regarding the proposed groundfish harvest specifications published on Pages 77548-77568 of the Federal Register. Section 301(a)(2) of the Magnuson-Stevens Act requires that conservation and management measures be based upon the best scientific information available. As noted on Page 77550, NMFS relies on the final 2024 SAFE report because stock assessments scheduled for update in 2025 were disrupted and uncompleted. Relying on 2024 assessments for 2027 and 2028 harvest specifications creates significant risk of overfishing or improper allocation, failing National Standard 2 requirements. Additionally, publishing provisional placeholder values for the Amendment 80 sector Halibut PSC limit (1,309 mt on Page 77561) and deferring model updates to the final rule circumvents public notice and comment under APA 5 U.S.C. 553. Proposed Alternative Wording: NMFS should publish a Supplemental Proposed Rule incorporating the completed 2026 SAFE report and updated stock assessment models prior to issuing the final specifications, ensuring public review of actual proposed TACs and PSC limits.",
+      "sponsors": [
+        {
+          "organization_name": "Marine Conservation Alliance",
+          "email_contacts": [
+            "info@marineconservation.org",
+            "policy@marineconservation.org"
+          ],
+          "reason_for_contact": "Represents commercial fishing vessel operators and processors in Alaska who require accurate science-based harvest limits and procedural fairness in TAC allocations."
+        },
+        {
+          "organization_name": "Ocean Conservancy",
+          "email_contacts": [
+            "fishpolicy@oceanconservancy.org"
+          ],
+          "reason_for_contact": "Advocates for science-backed fishery management and ecosystem conservation, aligned with challenging reliance on outdated SAFE reports."
+        },
+        {
+          "organization_name": "Bering Sea Fishermen's Association",
+          "email_contacts": [
+            "contact@bsfaak.org"
+          ],
+          "reason_for_contact": "Represents western Alaska coastal fishing communities interested in sustainable groundfish management and minimization of prohibited species catch."
+        }
+      ]
+    }
+  },
+  {
+    "id": "PBGC_FRDOC_0001-0691",
+    "agency": "PBGC",
+    "title": "Annual Financial and Actuarial Information Reporting",
+    "link": "https://www.regulations.gov/document/PBGC_FRDOC_0001-0691",
+    "posted_date": "2026-12-02 05:00:00+00:00",
+    "comment_end_date": "2027-02-02T04:59:59Z",
+    "processed_at": "2026-12-04T20:40:22.052843",
+    "ai_data": {
+      "summary_of_main_idea": "The Pension Benefit Guaranty Corporation (PBGC) proposes amending 29 CFR Part 4010 to establish a low-default-risk waiver that exempts qualifying plan sponsors from annual financial and actuarial reporting obligations. Modeled after the reportable events waiver under 29 CFR Part 4043, the proposed rule allows underfunded single-employer pension plans to forgo filing if their sponsors satisfy specific financial solvency and creditworthiness criteria. PBGC projects that this change will reduce annual Part 4010 filings by 57 percent, yielding an estimated $5.37 million in aggregate administrative cost savings for sponsors.",
+      "challenges": "The proposed rule suffers from several critical legal, actuarial, and administrative defects. Procedurally, PBGC's economic analysis under the Administrative Procedure Act (APA) is arbitrarily one-sided; it quantifies compliance savings for sponsors while failing to model the financial risk and potential loss severity imposed on the single-employer insurance fund when a 'low-risk' sponsor suffers rapid distress. Conceptually, importing Part 4043 event-reporting waivers into Part 4010 misconstrues statutory purpose: Part 4043 governs discrete transactional notices, whereas ERISA Section 4010 was enacted specifically to give PBGC ongoing seriatim actuarial data for underfunded plans. Furthermore, relying on backward-looking financial metrics (e.g., historical SEC Form 10-K data and prior net income) creates dangerous structural blind spots, leaving PBGC unable to evaluate fast-moving corporate restructuring, leveraged recapitalizations, or sudden macroeconomic downturns prior to plan failure.",
+      "references": [
+        {
+          "title": "U.S. Government Accountability Office, Pension Benefit Guaranty Corporation: Actions Needed to Improve Systemic Risk Monitoring and Financial Stability (GAO-21-230)",
+          "url": "https://www.gao.gov/products/gao-21-230"
+        },
+        {
+          "title": "American Academy of Actuaries, Actuarial Perspectives on Pension Plan Underfunding and Liability Measurement Assumptions",
+          "url": "https://www.actuary.org/sites/default/files/2021-03/PensionRiskReport.pdf"
+        },
+        {
+          "title": "Yale Law Journal, Administrative Law and Financial Oversight: Evaluating Agency Risk Models in ERISA Enforcement",
+          "url": "https://www.yalelawjournal.org/article/administrative-law-and-financial-oversight-erisa"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND PENSION PARTICIPANTS ON THE PENSION BENEFIT GUARANTY CORPORATION'S PROPOSED RULE ON ANNUAL FINANCIAL AND ACTUARIAL INFORMATION REPORTING (RIN 1212-AB66; 91 FR 77538)\n\nI. INTRODUCTION AND SUMMARY\nThe undersigned public interest organizations respectfully submit these comments regarding the Pension Benefit Guaranty Corporation's (PBGC) proposed rule published at 91 FR 77538 (December 2, 2026). PBGC proposes to amend 29 CFR Part 4010 by creating a low-default-risk reporting waiver under proposed 29 CFR 4010.11(d). While regulatory streamlining is commendable, the proposed waiver creates an unacceptable risk to plan participants and the single-employer pension insurance fund by depriving PBGC of essential, timely actuarial data for underfunded plans.\n\nII. LEGAL AND ACTUARIAL DEFECTS IN THE PROPOSED RULE\n1. APA Arbitrariness and Inadequate Risk Modeling: Under 5 U.S.C. 706(2)(A), an agency acts arbitrarily when it fails to consider an important aspect of the problem. PBGC's cost-benefit analysis focuses exclusively on the $5.37 million in reporting cost reductions for employers, but fails to quantify the contingent liability risk to PBGC resulting from unmonitored plan terminations. Historical pension insolvencies demonstrate that financial indicators can deteriorate rapidly within a single corporate quarter.\n2. Inappropriateness of Importing Part 4043 Standards into Part 4010: Part 4043 addresses event-driven notifications, whereas ERISA Section 4010 provides annual actuarial oversight of plans with funding target attainment percentages below 80 percent. Relying on historical financial statements (such as Form 10-K filings) does not provide PBGC with current seriatim asset and liability values necessary to protect plan participants during corporate transactions.\n\nIII. PROPOSED AMENDATORY TEXT\nTo preserve agency oversight while providing targeted relief, PBGC should amend proposed 29 CFR 4010.11(d) to require a funding floor and mandatory notice of material corporate changes. We propose revising 29 CFR 4010.11(d)(1) as follows:\n\n'Sec. 4010.11 Waivers.\n* * * * *\n(d) Low-default-risk waiver--\n(1) General. Unless reporting is required by Sec. 4010.4(a)(2) or (3), reporting is waived for a person for an information year if (i) the 4010 funding target attainment percentage of each plan maintained by the person's controlled group is at least 75 percent, (ii) the person has adequate capacity to meet its obligations as demonstrated under paragraph (d)(2), and (iii) the person certifies that no material credit deterioration or unscheduled asset disposition exceeding $10 million has occurred during the information year.'",
+      "sponsors": [
+        {
+          "organization_name": "Pension Rights Center",
+          "email_contacts": [
+            "info@pensionrights.org",
+            "policy@pensionrights.org"
+          ],
+          "reason_for_contact": "The Pension Rights Center is the primary non-profit dedicated exclusively to protecting the retirement security of workers and retirees, making them a key partner to oppose regulatory carve-outs that reduce transparency in underfunded plans."
+        },
+        {
+          "organization_name": "AFL-CIO Office of Investment",
+          "email_contacts": [
+            "pension@aflcio.org"
+          ],
+          "reason_for_contact": "As the largest federation of labor unions in the United States, the AFL-CIO advocates for strong statutory protection of defined benefit pension plans and employee benefit guarantees."
+        },
+        {
+          "organization_name": "National Committee to Preserve Social Security and Medicare",
+          "email_contacts": [
+            "policy@ncpssm.org",
+            "legislative@ncpssm.org"
+          ],
+          "reason_for_contact": "This public interest advocacy group fights to defend senior income security and pension stability, aligning directly with challenges against PBGC reporting rollbacks."
+        }
+      ]
+    }
+  },
+  {
     "id": "NOAA-NOS-2026-1718-0001",
     "agency": "NOAA",
     "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
