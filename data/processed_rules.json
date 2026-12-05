@@ -1,5 +1,57 @@
 [
   {
+    "id": "EPA-R09-OAR-2025-2928-0001",
+    "agency": "EPA",
+    "title": "Air Quality State Implementation Plans; Approvals and Promulgations: California; Mojave Desert Air Quality Management District; Graphic Arts and Paper, Film, Foil, and Fabric Coatings",
+    "link": "https://www.regulations.gov/document/EPA-R09-OAR-2025-2928-0001",
+    "posted_date": "2026-12-04 05:00:00+00:00",
+    "comment_end_date": "2027-01-05T04:59:59Z",
+    "processed_at": "2026-12-05T19:59:23.180423",
+    "ai_data": {
+      "summary_of_main_idea": "The Environmental Protection Agency (EPA) proposes to approve revisions to Mojave Desert Air Quality Management District (MDAQMD) Rule 1117 into the California State Implementation Plan (SIP) under Clean Air Act (CAA) section 110. The updated rule regulates volatile organic compound (VOC) emissions from graphic arts, digital printing, and paper, film, foil, or fabric coating operations to align with EPA Control Techniques Guidelines. Additionally, the action corrects the Code of Federal Regulations (CFR) by removing obsolete South Coast Air Quality Management District rules previously applicable to Riverside County.",
+      "challenges": "The proposed rule suffers from significant CAA Section 110(l) anti-backsliding and enforceability defects. First, relaxing recordkeeping requirements from daily to monthly logs reduces the ability of regulators to enforce short-term peak VOC limits in a designated Severe-15 ozone nonattainment area. Second, the EPA relies on unverified district claims that net emission impacts are neutral, despite introducing new exemptions (such as the 110 gallons per year cleaning material exemption, UV screen printing exemptions, and heatset web width exemptions) and higher VOC subcategory limits for fountain solutions. Third, the failure to evaluate this rule concurrently with the District's RACT SIP creates a compliance gap under CAA section 182(b)(2).",
+      "references": [
+        {
+          "title": "EPA Region IX Guidance Document for Correcting Common VOC and Other Rule Deficiencies (The Little Bluebook)",
+          "url": "https://www.epa.gov/sites/default/files/2016-02/documents/littlebluebook.pdf"
+        },
+        {
+          "title": "Sierra Club v. EPA, 353 F.3d 977 (D.C. Cir. 2004) - Enforceability of Continuous Compliance and Recordkeeping under the Clean Air Act",
+          "url": "https://casetext.com/case/sierra-club-v-epa-49"
+        },
+        {
+          "title": "EPA Control Techniques Guidelines for Flexible Package Printing (EPA-453/R-06-003)",
+          "url": "https://nepis.epa.gov/Exe/ZyPDF.cgi?Dockey=P100NFMK.txt"
+        }
+      ],
+      "proposed_comment": "RE: Docket ID No. EPA-R09-OAR-2025-2928; Comments on Proposed Approval of California SIP Revisions for MDAQMD Rule 1117.  I. INTRODUCTION AND SUMMARY: The EPA proposes to fully approve MDAQMD Rule 1117 (Graphic Arts and Paper, Film, Foil, and Fabric Coatings) into the California SIP. While alignment with federal Control Techniques Guidelines (CTGs) and increasing flexographic add-on control efficiency from 60% to 80% are positive steps, the rule introduces unquantified relaxation of compliance mechanisms that violate CAA section 110(l).  II. LEGAL AND TECHNICAL DEFECTS UNDER CAA SECTION 110(l): Under CAA section 110(l), 42 U.S.C. section 7410(l), the EPA cannot approve a SIP revision if it would interfere with attainment or reasonable further progress toward the 8-hour ozone NAAQS. MDAQMD is classified as a Severe-15 nonattainment area for the 2015 ozone standard (40 CFR 81.305).  A. Relaxed Recordkeeping Requirements Interfere with Enforceability: As noted on page 79606, column 3, MDAQMD revised recordkeeping requirements from daily to monthly records. Ground-level ozone formation is driven by daily maximum VOC concentration peaks. Shifting to monthly aggregate recordkeeping obscures daily emissions spikes, rendering emission limits practically unenforceable on a continuous basis as mandated by CAA section 302(k) and 40 CFR part 51 subpart K.  B. Unsubstantiated Neutral Emission Impact: The EPA acknowledges on page 79607, footnote 14, that the net emission effect relies on MDAQMD's assertion of neutrality. However, the rule creates broad new exemptions, including a 110 gallon per year cleaning material exemption, exemptions for UV screen printing, and higher VOC limits for fountain solution subcategories. The EPA has failed to present quantitative modeling demonstrating that increased efficiency in add-on controls fully offsets these newly introduced exemptions.  III. PROPOSED ALTERNATIVE REGULATORY TEXT: The EPA should issue a conditional approval or partial disapproval requiring MDAQMD to retain daily recordkeeping for sources operating without continuous add-on control technology. Suggested text for MDAQMD Rule 1117 Section (E): 'Recordkeeping: Records of daily usage of inks, coatings, adhesives, fountain solutions, and solvent cleaning materials shall be maintained on a daily basis for facilities without add-on control systems, and on a monthly basis for facilities operating continuous add-on emission controls with certified capture efficiency.'  IV. CONCLUSION: EPA Region IX must require a robust Section 110(l) anti-backsliding demonstration and restore daily recordkeeping provisions before granting final approval.",
+      "sponsors": [
+        {
+          "organization_name": "Sierra Club California",
+          "email_contacts": [
+            "info@sierraclub.org",
+            "advocate@sierraclubca.org"
+          ],
+          "reason_for_contact": "Advocates for stringent air pollution controls and anti-backsliding enforcement in California nonattainment regions."
+        },
+        {
+          "organization_name": "Coalition for Clean Air",
+          "email_contacts": [
+            "info@ccair.org"
+          ],
+          "reason_for_contact": "Focuses on statewide ozone compliance and ensuring state implementation plans meet CAA enforceability criteria."
+        },
+        {
+          "organization_name": "Environmental Defense Fund",
+          "email_contacts": [
+            "members@edf.org"
+          ],
+          "reason_for_contact": "Engages in legal and technical challenges against administrative rule relaxations that degrade air quality."
+        }
+      ]
+    }
+  },
+  {
     "id": "EPA_FRDOC_0001-33323",
     "agency": "EPA",
     "title": "Air Quality State Implementation Plans; Approvals and Promulgations: California; Mojave Desert Air Quality Management District; Graphic Arts and Paper, Film, Foil, and Fabric Coatings",
