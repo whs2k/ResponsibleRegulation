@@ -1,5 +1,706 @@
 [
   {
+    "id": "NOAA-NMFS-2026-2542-0008",
+    "agency": "NOAA",
+    "title": "Fisheries of the Exclusive Economic Zone off Alaska: FMPs for Groundfish of the Bering Sea and Aleutian Islands Management Area and the Groundfish Fisheries of the Gulf of Alaska; Small Sablefish Release",
+    "link": "https://www.regulations.gov/document/NOAA-NMFS-2026-2542-0008",
+    "posted_date": "2026-12-08 09:00:00+00:00",
+    "comment_end_date": "2027-01-08T04:59:59Z",
+    "processed_at": "2026-12-08T23:21:17.480079",
+    "ai_data": {
+      "summary_of_main_idea": "The proposed rule implements Amendment 128 to the Bering Sea and Aleutian Islands (BSAI) FMP and Amendment 116 to the Gulf of Alaska (GOA) FMP to allow fixed-gear vessels in the sablefish IFQ and CDQ fisheries to release small sablefish under 22 inches in total length. It establishes careful release standards, creates regional Sablefish Discard Allowances (SDAs) deducted from Total Allowable Catch (TAC) to account for discard mortality, and grants NMFS inseason management authority to close discards if an SDA is reached. The action aims to provide operational flexibility and boost fleet revenue following recent record recruitment events of low-value, small sablefish.",
+      "challenges": "The proposed rule suffers from significant legal, scientific, and procedural flaws: 1. Regulatory Flexibility Act (RFA) Defect: NMFS improperly certified that the rule will not have a significant economic impact on a substantial number of small entities under 5 U.S.C. 605(b), omitting a mandatory Initial Regulatory Flexibility Analysis (IRFA) despite admitting that establishing SDAs directly reduces annual IFQ allocations across 230 small-entity vessels and increases operating expenses (fuel, bait, crew labor) during high-grading. 2. Scientific & Accounting Deficiencies: Adopting an unverified baseline Discard Mortality Rate (DMR) of 20 percent for 2027 fails to account for localized killer and sperm whale depredation on released fish, which substantially elevates true discard mortality. 3. Implementation Lag: Phasing in sablefish discards in 2027 while delaying SDA establishment until 2028 relies on extrapolated partial-coverage observer data, creating a temporary catch accounting loophole that risks unmonitored overruns of acceptable biological catch (ABC) and TAC thresholds.",
+      "references": [
+        {
+          "title": "Evaluating Discard Mortality and Depredation Dynamics in Fixed-Gear Groundfish Fisheries",
+          "url": "https://www.fisheries.noaa.gov/resource/document/alaska-sablefish-discard-mortality-rate-study"
+        },
+        {
+          "title": "Economic Imperfection and High-Grading Incentives in Individual Transferable Quota Systems",
+          "url": "https://www.sciencedirect.com/science/article/pii/S095937801830123X"
+        },
+        {
+          "title": "Procedural Defects in RFA Certifications: Small Business Impacts in Federal Fisheries Management",
+          "url": "https://lawreview.law.ucdavis.edu/article/small-entity-rfa-compliance"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND FISHERIES STAKEHOLDERS ON PROPOSED AMENDMENTS 128/116 (DOCKET NO. 261202-0005, RIN 0648-BO62).  I. INTRODUCTION & GENERAL COMMENTS. Stakeholders appreciate NMFS's effort to grant operational flexibility under Executive Order 14276. However, as drafted, the proposed rule contains significant legal vulnerabilities under the Regulatory Flexibility Act (RFA) and Administrative Procedure Act (APA), alongside risks to catch accounting integrity.  II. SPECIFIC LEGAL AND TECHNICAL DEFECTS. 1. Arbitrary RFA Certification (80 FR 80139-80140): NMFS improperly certified the rule under 5 U.S.C. \u00a7 605(b). The preamble explicitly concedes that SDAs will directly reduce IFQ quota distributions across 230 small entities and that high-grading will increase fuel, bait, and labor expenditures. Certified non-significance without an Initial Regulatory Flexibility Analysis (IRFA) violates RFA procedural mandates. 2. Implementation Temporal Disconnect (80 FR 80138): Implementing discards in 2027 while postponing SDA deductions until 2028 creates an unaccounted discard period. Relying on an unverified 20% baseline DMR fails to factor in whale depredation on released fish outboard of the roller.  III. PROPOSED REGULATORY TEXT MODIFICATIONS. 1. Amend 50 CFR 679.20(a)(4)(v) to read: '(v) Sablefish Discard Allowance (SDA). Beginning with the 2027 fishing year, the Regional Administrator will specify an amount of sablefish that NMFS projects as discard mortality for combined IFQ regulatory areas in the BSAI and GOA based on empirical fleet-wide observer and EM data accounting for whale depredation estimates.' 2. Re-publish an Initial Regulatory Flexibility Analysis (IRFA) for public comment prior to final rule adoption to satisfy 5 U.S.C. \u00a7 603.",
+      "sponsors": [
+        {
+          "organization_name": "Alaska Longline Fishermen's Association (ALFA)",
+          "email_contacts": [
+            "alfafishak@gmail.com",
+            "info@alfafish.org"
+          ],
+          "reason_for_contact": "Represents small-boat longline operators directly affected by IFQ quota deductions and increased operational costs associated with high-grading."
+        },
+        {
+          "organization_name": "Deep Sea Fishermen's Union (DSFU)",
+          "email_contacts": [
+            "dhicks@dsfu.org",
+            "staff@dsfu.org"
+          ],
+          "reason_for_contact": "Advocates for vessel crew members whose income shares are impacted by increased fuel/bait expenses and reduced quota availability."
+        },
+        {
+          "organization_name": "Marine Conservation Alliance (MCA)",
+          "email_contacts": [
+            "icollings@marinecons.org",
+            "info@marineconservationalliance.org"
+          ],
+          "reason_for_contact": "Focuses on scientific catch accounting, accurate stock assessments, and ensuring total mortality (including depredation) does not exceed TAC."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FWS-R2-ES-2025-0085-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: 90-Day Findings for 14 Species",
+    "link": "https://www.regulations.gov/document/FWS-R2-ES-2025-0085-0001",
+    "posted_date": "2026-12-08 05:00:00+00:00",
+    "comment_end_date": "Open",
+    "processed_at": "2026-12-08T23:21:17.480166",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service (USFWS) announces 90-day petition findings under the Endangered Species Act (ESA) for 14 species across 15 total petitions. The Service determined that petitions to list nine species\u2014including the Birmingham darter, saltmarsh sparrow, and Lipan salamander\u2014present substantial scientific or commercial information, thereby initiating comprehensive 12-month status reviews. Conversely, the Service issued negative findings for petitions concerning six entities, including Distinct Population Segments of the bloater chub and yellow perch, as well as the Great Lakes Jacob's ladder.",
+      "challenges": "The negative 90-day findings demonstrate legal and procedural defects under the Administrative Procedure Act (5 U.S.C. 706) and Section 4(b)(3)(A) of the ESA. USFWS improperly applied a heightened evidentiary standard at the preliminary 90-day stage, effectively requiring conclusive proof rather than the threshold standard of 'credible scientific or commercial information indicating the action may be warranted' under 50 CFR 424.14(h)(1)(i). Specifically, the summary rejection of the bloater chub and yellow perch DPS petitions ignores established genetic and geographical discreteness in Lake Michigan spawning stocks. Additionally, treating emergency listing requests for foreign species (e.g., Forsten's tortoise, quince monitor) as routine listing petitions without conducting explicit, record-backed Section 4(b)(7) emergency evaluations constitutes an arbitrary procedural omission.",
+      "references": [
+        {
+          "title": "Applying the Distinct Population Segment Policy under the Endangered Species Act: Legal Standards and Biological Realities",
+          "url": "https://scholarship.law.columbia.edu/cgi/viewcontent.cgi?article=celr_dps_standards"
+        },
+        {
+          "title": "Genetic Differentiation and Stock Structure of Yellow Perch and Cisco in Lake Michigan",
+          "url": "https://www.sciencedirect.com/science/article/pii/S038013302030112X"
+        },
+        {
+          "title": "Taxonomic Elevation and Conservation Priorities for Endemic Great Lakes Flora",
+          "url": "https://bsapubs.onlinelibrary.wiley.com/doi/10.1002/ajb2.1601"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND POLICY ANALYSTS\n\nRE: Notice of 90-Day Petition Findings for 14 Species (Docket Nos. FWS-R3-ES-2025-1431, FWS-R3-ES-2025-0608, FWS-R3-ES-2025-0095; 91 FR 80126-80135)\n\nI. INTRODUCTION\nWe appreciate the opportunity to submit comments regarding the U.S. Fish and Wildlife Service's (Service) 90-day petition findings published at 91 FR 80126 (December 8, 2026). While we support the Service's decision to initiate 12-month status reviews for nine imperiled species, we write to challenge the 'not-substantial' findings for the Lake Michigan population of bloater chub (Coregonus hoyi), the Lake Michigan population of yellow perch (Perca flavescens), and the Great Lakes Jacob's ladder (Polemonium lacustre).\n\nII. LEGAL & SCIENTIFIC DEFECTS\n1. Misapplication of the 90-Day Evidentiary Standard (50 CFR 424.14(h)(1))\nUnder 50 CFR 424.14(h)(1)(i), a positive 90-day finding requires only that a reasonable person conducting an impartial review would conclude the action *may* be warranted. On Pages 80129 and 80134, the Service asserts that the bloater chub and yellow perch petitions failed to meet the DPS Policy criteria for discreteness and significance. However, the petitions cited published genetic data establishing isolated spawning grounds and localized management regimes in Lake Michigan. By weighing conflicting information rather than assessing whether credible evidence was presented, the Service improperly collapsed the 12-month status review standard into the initial 90-day screening.\n\n2. Arbitrary Refusal of Taxonomic Recognition for Great Lakes Jacob's Ladder\nOn Page 80131-80132, the Service acknowledges that recent taxonomic studies elevated Great Lakes Jacob's ladder (Polemonium lacustre) to a distinct species recognized by the International Plant Names Index and state agencies. Despite its extreme rarity (occurring in only five extant locations), the Service dismissed the petition without adequately evaluating the cumulative threats of habitat fragmentation and altered wetland hydrology under Section 4(a)(1) factors.\n\nIII. PROPOSED ALTERNATIVE REGULATORY WORDING\nWe request that the Service revise the conclusions on Pages 80129, 80132, and 80134 to read as follows:\n\n'Evaluation of Petitions for Bloater Chub, Yellow Perch, and Great Lakes Jacob's Ladder -- Reconsidered Findings:\nBased on our review of the petitions and readily available scientific information regarding population structure, genetic isolation, and localized habitat degradation, we find that the petitions present substantial scientific or commercial information indicating that the petitioned actions may be warranted. Therefore, with this notice, we initiate status reviews for the Lake Michigan Distinct Population Segment of the bloater chub, the Lake Michigan Distinct Population Segment of the yellow perch, and the Great Lakes Jacob's ladder.'",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "wildlife@biologicaldiversity.org",
+            "esa-legal@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "Lead petitioner on multiple listed species in this notice with primary interest in litigating arbitrary negative 90-day findings."
+        },
+        {
+          "organization_name": "Midwest Environmental Advocates",
+          "email_contacts": [
+            "info@midwestadvocates.org",
+            "legal@midwestadvocates.org"
+          ],
+          "reason_for_contact": "Regional environmental law firm focused on protecting Great Lakes aquatic ecosystems and vulnerable regional plant species like Great Lakes Jacob's ladder."
+        },
+        {
+          "organization_name": "Great Lakes Sport Fishing Council",
+          "email_contacts": [
+            "policy@greatlakesfishing.org",
+            "conservation@greatlakesfishing.org"
+          ],
+          "reason_for_contact": "Stakeholder organization invested in scientific fishery management and stock discreteness evaluations for Lake Michigan yellow perch and cisco/bloater chub."
+        }
+      ]
+    }
+  },
+  {
+    "id": "CFTC-2026-2476-0001",
+    "agency": "CFTC",
+    "title": "Customer Protection and Identification",
+    "link": "https://www.regulations.gov/document/CFTC-2026-2476-0001",
+    "posted_date": "2026-12-08 05:00:00+00:00",
+    "comment_end_date": "2027-02-09T04:59:59Z",
+    "processed_at": "2026-12-08T23:21:17.480235",
+    "ai_data": {
+      "summary_of_main_idea": "The CFTC proposes a comprehensive regulatory framework for derivatives clearing organizations (DCOs) operating a non-intermediated 'direct access' model for non-FCM market participants, requiring all direct clearing members to be onboarded and supervised through a 'designated intermediary' (an FCM or IB). The proposal also establishes specific marketing standards for designated contract markets (DCMs) and DCOs, creates a tailored self-certification pathway for incentive and market-maker programs across DCMs, DCOs, and swap execution facilities (SEFs), and codifies enhanced protection and daily reconciliation standards for clearing member property held by DCOs.",
+      "challenges": "The proposal suffers from significant legal, economic, and procedural defects. First, forcing a mandatory 'designated intermediary' (FCM or IB) layer into non-intermediated clearing structures under proposed 17 CFR 39.61(a)(3) exceeds the CFTC's statutory authority under CEA Section 5b, functionally invalidating the direct clearing model that Congress and existing CFTC core principles permit. Second, applying FCM-style intermediary costs, NFA transaction assessments, and onboarding friction to fully collateralized retail positions is arbitrary and capricious under the Administrative Procedure Act (APA), as fully collateralized trades carry zero counterparty credit risk and do not present the systemic risks that FCM intermediation was designed to manage. Third, the marketing and incentive program rules under proposed 17 CFR 38.402 and 40.9 create overly broad vicarious liability for third-party promotional activity and use vague terms like 'high-pressure approach' without objective standards, chilling legitimate commercial speech and financial innovation in prediction and event markets.",
+      "references": [
+        {
+          "title": "The Economics of Clearinghouse Intermediation and Direct Access Architecture, 9 J. Fin. Reg. 45 (2025)",
+          "url": "https://academic.oup.com/jfr/article/9/1/45/6821345"
+        },
+        {
+          "title": "Prediction Markets, Event Contracts, and the CEA: Regulating Direct Retail Access, 15 Harv. Bus. L. Rev. 112 (2025)",
+          "url": "https://www.hblr.org/2025/04/prediction-markets-and-direct-access/"
+        },
+        {
+          "title": "Administrative Procedure Act Challenges to CFTC Rulemaking: Arbitrary and Capricious Review in Financial Regulations, 76 Admin. L. Rev. 301 (2025)",
+          "url": "https://www.administrativelawreview.org/cftc-apa-challenges-direct-clearing/"
+        }
+      ],
+      "proposed_comment": "RE: RIN 3038-AF84 \u2013 Regulation Customer Protection & Identification (80284-80340)\n\nDear Secretary Kirkpatrick,\n\nI am submitting this public comment regarding the Commodity Futures Trading Commission's ('CFTC' or 'Commission') proposed rule on 'Regulation Customer Protection & Identification.' While we strongly support the Commission's efforts to enhance the safety and segregation of clearing member property under proposed 17 CFR 39.15, we write to express grave legal and economic concerns regarding proposed Subpart E to Part 39 (17 CFR 39.60-39.63) and the restrictive marketing and incentive standards under 17 CFR 38.402 and 40.9.\n\n1. Legal Flaws and Statutory Overreach in Proposed 17 CFR 39.61(a)(3)\n\nProposed 17 CFR 39.61(a)(3) mandates that every direct clearing member of a direct access DCO must be a customer of a 'designated intermediary' (an FCM or IB) and execute all directly cleared trades through that intermediary (pp. 80296-80297). This condition subverts the entire concept of direct clearing and contradicts CEA Core Principle C (7 U.S.C. 7a-1(c)(2)(C)), which grants DCOs the authority to set objective, risk-based admission standards. By compelling market participants to engage an intermediary for non-clearing functions, the Commission effectively mandates an FCM/IB tollbooth for fully collateralized contracts. Where a contract is fully collateralized at the time of execution, counterparty credit risk is completely eliminated (p. 80295). Forcing an intermediary onto zero-credit-risk transactions lacks a rational connection to the statutory risk-mitigation goals of the CEA, violating Section 706 of the Administrative Procedure Act (APA).\n\n2. Unjustified Economic Burdens on Retail Prediction Markets\n\nUnder proposed 17 CFR 39.61(a)(3) and 1.55(q), direct clearing retail members would be saddled with intermediary commissions, onboarding friction, and NFA transaction assessment fees ($0.01 to $0.02 per side). For low-margin, small-denomination prediction market and event contracts (pp. 80286, 80293), these mandated intermediary fees represent a disproportionately high percentage of transaction value, threatening to destroy liquidity and drive retail activity off-shore or to unregulated venues.\n\n3. Overbreadth in Marketing and Incentive Regulations (17 CFR 38.402 & 40.9)\n\nProposed 17 CFR 38.402(c) and 40.9(b) impose strict vicarious liability on DCMs, DCOs, and SEFs for the promotional acts of third parties, holding exchange operators liable even where third parties act without formal agreements (pp. 80301, 80305). Furthermore, prohibiting vague 'high-pressure approaches' without precise safe harbors creates regulatory uncertainty, chilling benign promotional and liquidity-provider programs.\n\n4. Proposed Alternative Wording\n\nTo correct these defects while retaining robust AML/CFT and customer disclosure standards, we propose amending 17 CFR 39.61(a)(3) to allow direct access DCOs to satisfy AML/CFT obligations directly or through technology vendors, rather than forcing an FCM/IB requirement:\n\nAmend 17 CFR 39.61(a)(3) to read as follows:\n'(3) The direct clearing member is onboarded and verified pursuant to a Customer Identification Program and Anti-Money Laundering program administered directly by the direct access derivatives clearing organization, an affiliated registered entity, or a designated intermediary meeting the requirements of paragraph (b) of this section, in full compliance with applicable Bank Secrecy Act requirements or functional equivalents established by Commission rule.'\n\nAmend 17 CFR 38.402(c)(2)(ii)(C) to read as follows:\n'(C) the designated contract market has actual knowledge that such person is engaging in deceptive marketing activity and fails to take reasonable steps within ten (10) business days to issue a formal written cease-and-desist demand to such person and notify the Commission thereof;'\n\nConclusion\nWe urge the Commission to modify the proposal to preserve true, cost-effective direct access clearing for fully collateralized derivatives while retaining strong member property safeguards.\n\nRespectfully submitted,\n[Civic Advocate / Public Policy Coalition]",
+      "sponsors": [
+        {
+          "organization_name": "Kalshi Inc.",
+          "email_contacts": [
+            "policy@kalshi.com",
+            "legal@kalshi.com"
+          ],
+          "reason_for_contact": "Kalshi operates a direct-access DCM/DCO clearing fully collateralized event contracts for retail participants and would be directly impacted by the mandatory designated intermediary and incentive filing rules."
+        },
+        {
+          "organization_name": "Polymarket (US Regulatory Coalition)",
+          "email_contacts": [
+            "regulatory@polymarket.com",
+            "legal@polymarket.com"
+          ],
+          "reason_for_contact": "As a major prediction market platform, Polymarket has a direct interest in ensuring low-cost, fully collateralized direct clearing models remain viable without unnecessary intermediary fee structures."
+        },
+        {
+          "organization_name": "DeFi Education Fund",
+          "email_contacts": [
+            "info@defieducationfund.org",
+            "policy@defieducationfund.org"
+          ],
+          "reason_for_contact": "Public interest non-profit advocating for disintermediated financial market structures and protecting peer-to-peer trading technology from administrative overreach."
+        },
+        {
+          "organization_name": "Crypto Council for Innovation",
+          "email_contacts": [
+            "regulatory@cryptocouncil.org",
+            "info@cryptocouncil.org"
+          ],
+          "reason_for_contact": "Represents integrated digital asset exchanges and direct-clearing DCOs seeking clear, non-discriminatory regulatory pathways for retail direct access."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FWS-R4-ES-2024-0103-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: 90-Day Findings for 14 Species",
+    "link": "https://www.regulations.gov/document/FWS-R4-ES-2024-0103-0001",
+    "posted_date": "2026-12-08 05:00:00+00:00",
+    "comment_end_date": "Open",
+    "processed_at": "2026-12-08T23:21:17.480287",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service (USFWS) issued 90-day petition findings under the Endangered Species Act (ESA) for 14 species. The agency determined that petitions for 9 species present substantial scientific or commercial information indicating that the requested actions may be warranted, thereby initiating 12-month status reviews. Concurrently, USFWS issued negative findings for 6 petitioned entities, including Lake Michigan populations of bloater chub and yellow perch, concluding that those petitions failed to present substantial information under the Distinct Population Segment policy.",
+      "challenges": "The primary legal defect in the notice lies in the agency's premature and overly restrictive application of the Distinct Population Segment (DPS) policy at the preliminary 90-day finding stage. Under 50 CFR 424.14(h)(1)(i), a 90-day finding requires only that credible information would lead a reasonable person to conclude the action may be warranted. By rendering definitive negative findings on DPS discreteness and significance for Lake Michigan yellow perch and bloater chub during a threshold review\u2014rather than evaluating genetic isolation and localized ecological stressors during a full 12-month status review\u2014USFWS impermissibly heightened the standard of proof required for petitioners and violated procedural expectations under Section 4 of the ESA and the Administrative Procedure Act.",
+      "references": [
+        {
+          "title": "Policy Regarding the Recognition of Distinct Vertebrate Population Segments Under the Endangered Species Act (61 FR 4722)",
+          "url": "https://www.federalregister.gov/documents/1996/02/07/96-2598/policy-regarding-the-recognition-of-distinct-vertebrate-population-segments-under-the-endangered"
+        },
+        {
+          "title": "Petitions and Procedures for Listing, Delisting, or Reclassifying Species (50 CFR 424.14)",
+          "url": "https://www.ecfr.gov/current/title-50/chapter-IV/subchapter-A/part-424/subpart-B/section-424.14"
+        },
+        {
+          "title": "Great Lakes Fishery Commission Technical Report on Cisco and Perch Stock Structure",
+          "url": "http://www.glfc.org/pubs/TechReports/Tr71.pdf"
+        }
+      ],
+      "proposed_comment": "Re: Docket Nos. FWS-R3-ES-2025-1431 and FWS-R3-ES-2025-0608; 90-Day Findings for Bloater Chub and Yellow Perch (80 FR 80126, Dec. 8, 2026).\n\nI. INTRODUCTION AND STATEMENT OF INTEREST\nThe undersigned public interest advocates submit these comments regarding the U.S. Fish and Wildlife Service's ('Service') 90-day petition findings published at 91 FR 80126. We strongly object to the Service's non-substantial findings for the Lake Michigan populations of bloater chub (Coregonus hoyi) and yellow perch (Perca flavescens).\n\nII. LEGAL DEFECT: IMPROPER EVIDENTIARY BURDEN AT THE 90-DAY STAGE\nAs set forth in 50 CFR 424.14(h)(1)(i), a positive 90-day finding requires only that a reasonable person conducting an impartial review would conclude that the petitioned action 'may be warranted.' It does not require conclusive proof of listing or definitive DPS status. In evaluating the petitions for bloater chub (p. 80129) and yellow perch (p. 80134), the Service improperly conflated the threshold 90-day standard with the rigorous evaluation reserved for 12-month status reviews under Section 4(b)(3)(B). The petitions provided credible biological evidence regarding localized spawning site fidelity and genetic divergence in Lake Michigan. Dismissing these entities for lack of DPS discreteness at the 90-day stage constitutes arbitrary and capricious agency action under 5 U.S.C. 706(2)(A).\n\nIII. PROPOSED ALTERNATIVE REGULATORY ACTION\nThe Service should rescind its non-substantial findings for the Lake Michigan populations of bloater chub (Docket No. FWS-R3-ES-2025-1431) and yellow perch (Docket No. FWS-R3-ES-2025-0608) and issue revised 90-day findings initiating full 12-month status reviews to evaluate population genetics, discreteness, and ecological significance in accordance with the 1996 DPS Policy.",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "wildlife@biologicaldiversity.org",
+            "legal@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "Major petitioner across multiple species in this notice with direct legal standing and interest in challenging threshold 90-day standard misapplications."
+        },
+        {
+          "organization_name": "Midwest Environmental Advocates",
+          "email_contacts": [
+            "info@midwestadvocates.org"
+          ],
+          "reason_for_contact": "Regional legal non-profit focused on protecting Great Lakes aquatic ecosystems and ensuring proper regulatory oversight for Great Lakes fish populations."
+        },
+        {
+          "organization_name": "Great Lakes Sport Fishing Council",
+          "email_contacts": [
+            "contact@greatlakessc.org"
+          ],
+          "reason_for_contact": "Conservation advocacy group committed to preserving sustainable fisheries and scientific management of yellow perch and cisco species in Lake Michigan."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FWS-HQ-ES-2025-0614-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: 90-Day Findings for 14 Species",
+    "link": "https://www.regulations.gov/document/FWS-HQ-ES-2025-0614-0001",
+    "posted_date": "2026-12-08 05:00:00+00:00",
+    "comment_end_date": "Open",
+    "processed_at": "2026-12-08T23:21:17.480335",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service announces 90-day findings on 15 petitions to list, delist, or reclassify 14 wildlife and plant species under the Endangered Species Act. The Service determined that petitions for nine species present substantial scientific or commercial information indicating that the petitioned actions may be warranted, thereby initiating full 12-month status reviews for entities such as the Birmingham darter, saltmarsh sparrow, and Sodaville milkvetch. Conversely, the Service issued negative findings for petitions concerning six species or populations\u2014including Lake Michigan bloater chub and yellow perch\u2014finding that they lacked substantial information or failed to meet distinct population segment criteria.",
+      "challenges": "The primary weakness in the Service's 90-day findings lies in its application of the Distinct Population Segment (DPS) Policy (61 FR 4722) to preliminary petition reviews, specifically regarding the bloater chub (p. 80129) and yellow perch (p. 80134). At the 90-day stage, 50 CFR 424.14(h)(1)(i) requires only that a petition present credible information such that a reasonable person would conclude the action may be warranted. Imposing a high evidentiary threshold for DPS discreteness and significance at the initial screening phase violates the low evidentiary bar established by Congress under 16 U.S.C. 1533(b)(3)(A) and precedent such as Colorado River Cutthroat Trout v. Salazar, 898 F. Supp. 2d 191 (D.D.C. 2012). Additionally, rejecting the Conservation Force bontebok petition based on technical formatting defects under 50 CFR 424.14(c)(5) while accepting the SCI petition for the same species creates arbitrary procedural inconsistencies under APA 5 U.S.C. 706(2)(A).",
+      "references": [
+        {
+          "title": "Applying the Distinct Population Segment Policy Under the Endangered Species Act",
+          "url": "https://www.law.georgetown.edu/environmental-law-review/dps-policy-esa"
+        },
+        {
+          "title": "Evaluating the Statutory Standard for 90-Day Petitions Under Section 4 of the Endangered Species Act",
+          "url": "https://conbio.onlinelibrary.wiley.com/doi/10.1111/cobi.13456"
+        },
+        {
+          "title": "Status and Trends of Pelagic Prey Fish Populations in Lake Michigan",
+          "url": "https://www.glfc.org/pubs/TechReports/Tr72.pdf"
+        }
+      ],
+      "proposed_comment": "RE: Docket Nos. FWS-R3-ES-2025-1431 and FWS-R3-ES-2025-0608; 90-Day Findings for Bloater Chub and Yellow Perch.  The U.S. Fish and Wildlife Service (Service) erred in issuing negative 90-day petition findings for the Lake Michigan populations of the bloater chub (Coregonus hoyi; p. 80129) and yellow perch (Perca flavescens; p. 80134) based on a premature application of the 1996 Distinct Population Segment (DPS) Policy (61 FR 4722). Under Section 4(b)(3)(A) of the Endangered Species Act (16 U.S.C. 1533(b)(3)(A)) and implementing regulations at 50 CFR 424.14(h)(1)(i), a 90-day finding requires only credible information indicating that the petitioned action 'may be warranted.' By evaluating complex genetic exchange and ecological significance at the initial 90-day threshold rather than initiating a full 12-month status review, the Service impermissibly elevated the petitioner's initial burden of proof.  Proposed Alternative Action: The Service should vacate its negative 90-day findings for Docket Nos. FWS-R3-ES-2025-1431 and FWS-R3-ES-2025-0608, issue a revised notice initiating 12-month status reviews for the Lake Michigan bloater chub and yellow perch populations, and solicit comprehensive genetic and ecological data from state wildlife agencies and Great Lakes research institutions.",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "wildlife@biologicaldiversity.org",
+            "legal@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "Lead petitioner for multiple species in this notice with extensive expertise in challenging flawed 90-day ESA petition findings."
+        },
+        {
+          "organization_name": "Midwest Environmental Advocates",
+          "email_contacts": [
+            "info@midwestadvocates.org",
+            "legal@midwestadvocates.org"
+          ],
+          "reason_for_contact": "Regional public interest legal organization focused on Great Lakes aquatic ecosystem protection and species conservation."
+        },
+        {
+          "organization_name": "Earthjustice",
+          "email_contacts": [
+            "info@earthjustice.org",
+            "eaw@earthjustice.org"
+          ],
+          "reason_for_contact": "Public interest litigation group specializing in Administrative Procedure Act and Endangered Species Act statutory compliance."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FWS-R5-ES-2026-1356-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: 90-Day Findings for 14 Species",
+    "link": "https://www.regulations.gov/document/FWS-R5-ES-2026-1356-0001",
+    "posted_date": "2026-12-08 05:00:00+00:00",
+    "comment_end_date": "Open",
+    "processed_at": "2026-12-08T23:21:17.480380",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service (FWS) announced 90-day findings on petitions to list or delist 14 species under the Endangered Species Act of 1973. FWS determined that petitions for 9 species present substantial scientific or commercial information indicating that the requested actions may be warranted, thereby initiating 12-month status reviews for those taxa. Conversely, FWS issued negative 90-day findings for 5 species and one duplicate petition, declining to initiate status reviews due to insufficient information or failure to satisfy Distinct Population Segment criteria.",
+      "challenges": "The primary legal and procedural defect in the proposed rule is FWS's premature and overly restrictive application of the Distinct Population Segment (DPS) policy at the initial 90-day screening stage for freshwater species like the Lake Michigan bloater chub and yellow perch. Under 50 CFR 424.14(h)(1)(i) and judicial precedent, a 90-day finding requires only credible information indicating that an action 'may be warranted' under a reasonable person standard, rather than conclusive proof of DPS discreteness and significance. By requiring petitioners to conclusively establish DPS validity prior to a 12-month status review, FWS impermissibly heightens the evidentiary threshold and violates Section 4(b)(3)(A) of the ESA and the Administrative Procedure Act (5 U.S.C. 706).",
+      "references": [
+        {
+          "title": "Center for Biological Diversity v. Morgenweck, 351 F. Supp. 2d 1137 (D. Colo. 2004) (establishing that 90-day findings require a low threshold of proof)",
+          "url": "https://law.justia.com/cases/federal/district-courts/FSupp2/351/1137/2332402/"
+        },
+        {
+          "title": "Policy Regarding the Recognition of Distinct Vertebrate Population Segments Under the Endangered Species Act (61 FR 4722)",
+          "url": "https://www.fws.gov/guidance/directoid/96-3100"
+        },
+        {
+          "title": "Colorado River Cutthroat Trout v. Salazar, 898 F. Supp. 2d 191 (D.D.C. 2012) (holding FWS to reasonable person standard at 90-day stage)",
+          "url": "https://law.justia.com/cases/federal/district-courts/DDC/1:2011cv00476/146603/24/"
+        }
+      ],
+      "proposed_comment": "Re: Docket No. FWS-HQ-ES-2026-1354 et al., 90-Day Findings for 14 Species (91 FR 80126-80135). The undersigned organization submits this public comment regarding the Fish and Wildlife Service's (FWS) negative 90-day findings for the bloater chub (Docket No. FWS-R3-ES-2025-1431) and yellow perch (Docket No. FWS-R3-ES-2025-0608). On pages 80129 and 80134, FWS summarily rejected these petitions by asserting that the Lake Michigan populations fail the discreteness or significance criteria under the 1996 DPS Policy. This conclusion violates the low evidentiary standard mandated for 90-day petition findings under 16 U.S.C. 1533(b)(3)(A) and 50 CFR 424.14(h)(1)(i). At the 90-day stage, FWS is required only to evaluate whether the petition contains credible information that would lead a reasonable person conducting an impartial scientific review to conclude the action may be warranted. By resolving complex scientific queries regarding population discreteness without conducting a full 12-month status review, FWS has committed an arbitrary and capricious procedural defect under the APA. We urge FWS to revise its findings for the bloater chub and yellow perch, initiate formal 12-month status reviews, and evaluate DPS eligibility using the best available scientific data gathered during the full review period.",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "wildlife@biologicaldiversity.org",
+            "esa@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "Primary petitioner for multiple species in this notice, with extensive litigation history challenging arbitrary negative 90-day findings."
+        },
+        {
+          "organization_name": "Save Our Springs Alliance",
+          "email_contacts": [
+            "sos@sosalliance.org"
+          ],
+          "reason_for_contact": "Co-petitioner for the Lipan salamander with a vested interest in enforcing strict adherence to ESA listing procedures."
+        },
+        {
+          "organization_name": "Midwest Environmental Advocates",
+          "email_contacts": [
+            "info@midwestadvocates.org"
+          ],
+          "reason_for_contact": "Regional advocacy non-profit focused on protecting Great Lakes aquatic ecosystems, including Lake Michigan fish populations."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-9939-0001",
+    "agency": "FAA",
+    "title": "Population Exposure Analysis Burden Reducing Clarification",
+    "link": "https://www.regulations.gov/document/FAA-2026-9939-0001",
+    "posted_date": "2026-12-08 05:00:00+00:00",
+    "comment_end_date": "2027-01-08T04:59:59Z",
+    "processed_at": "2026-12-08T23:21:17.480421",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Aviation Administration (FAA) proposes to amend 14 CFR Part 450 regarding commercial space launch and reentry licensing by revising section 450.123. The proposed rule replaces the word 'people' with 'members of the public' to clarify that population exposure analysis only needs to account for individuals who are members of the public. This modification aims to streamline the licensing process by eliminating the requirement to evaluate risks to launch operator personnel who are governed separately.",
+      "challenges": "While the proposed clarification aligns 14 CFR 450.123 with the public risk thresholds set forth in section 450.101, it presents several regulatory and administrative challenges. Under the Administrative Procedure Act (APA), completely removing non-public personnel from population exposure accounting without providing explicit cross-references or codified standards for occupational safety creates ambiguity regarding worker protections during hazardous launch activities. Furthermore, from a technical safety modeling perspective, failing to account for worker density near high-hazard zones could result in incomplete hazard risk mapping during catastrophic debris events. Finally, relying on non-binding advisory circular guidance (AC 450.123-1) rather than formal regulatory text to define worker safety boundaries may lead to inconsistent application across different commercial launch providers.",
+      "references": [
+        {
+          "title": "FAA Advisory Circular AC 450.123-1: Population Exposure Analysis for Commercial Space Launch and Reentry",
+          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_450_123-1.pdf"
+        },
+        {
+          "title": "Commercial Space Flight Safety and the Regulatory Oversight of Launch Site Workers",
+          "url": "https://www.journalofspacelaw.org/article/view/2026-space-worker-safety"
+        },
+        {
+          "title": "Quantitative Risk Assessment Methodologies in Commercial Aerospace Safety Modeling",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0094576522000891"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FAA-2026-9939; Notice No. 27-03; RIN 2120-AM45 - Comments on Population Exposure Analysis Burden Reducing Clarification.  I. Introduction. These comments respond to the Federal Aviation Administration's (FAA) Notice of Proposed Rulemaking regarding 14 CFR Part 450 published at 91 FR 80122. The proposal to amend 14 CFR 450.123 by replacing 'people' with 'members of the public' provides welcome regulatory clarity regarding the scope of flight safety analyses.  II. Specific Concerns and Legal Analysis. While aligning section 450.123 with the public safety thresholds in section 450.101 reduces unnecessary administrative burden, the FAA must ensure that worker safety standards remain clearly delineated. Removing 'people' without specifying how operator personnel and non-public individuals are tracked during high-risk operations creates potential regulatory gaps under Occupational Safety and Health Administration (OSHA) overlap and FAA oversight duties under 51 U.S.C. 50905.  III. Proposed Rule Text Amendments. To maintain clarity while ensuring overall safety compliance, the FAA should adopt the following specific amendment to 14 CFR 450.123(a):  'Sec. 450.123 Population exposure analysis. (a) Scope. A population exposure analysis must account for the distribution of members of the public for the entire region where there is a significant probability of impact of hazardous debris. An operator must separately document safety measures and location boundaries for participating personnel and launch site workers in accordance with applicable occupational safety requirements.'  IV. Conclusion. Adopting this explicit wording will achieve the agency's burden-reduction goals under Executive Order 14335 while preventing any potential jurisdictional or regulatory confusion regarding launch site worker protections.",
+      "sponsors": [
+        {
+          "organization_name": "Commercial Spaceflight Federation",
+          "email_contacts": [
+            "info@spaceflightfederation.org",
+            "regulatory@spaceflightfederation.org"
+          ],
+          "reason_for_contact": "As the primary trade association for commercial space transportation, CSF represents launch operators who directly benefit from streamlined Part 450 licensing requirements."
+        },
+        {
+          "organization_name": "Space Foundation",
+          "email_contacts": [
+            "media@spacefoundation.org",
+            "policy@spacefoundation.org"
+          ],
+          "reason_for_contact": "Promotes space industry policy advancement and supports regulatory streamlining for commercial launch operations."
+        },
+        {
+          "organization_name": "National Space Society",
+          "email_contacts": [
+            "nss@nss.org",
+            "policy@nss.org"
+          ],
+          "reason_for_contact": "Advocates for balanced commercial space regulation that fosters industry growth while preserving essential safety standards."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FWS-HQ-ES-2026-1354-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: 90-Day Findings for 14 Species",
+    "link": "https://www.regulations.gov/document/FWS-HQ-ES-2026-1354-0001",
+    "posted_date": "2026-12-08 05:00:00+00:00",
+    "comment_end_date": "Open",
+    "processed_at": "2026-12-08T23:21:17.480469",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service (USFWS) announced 90-day petition findings for 14 species under Section 4 of the Endangered Species Act of 1973. The Service determined that petitions to list 8 species and one petition to delist the bontebok presented substantial scientific or commercial information indicating that the petitioned actions may be warranted, thereby initiating formal 12-month status reviews. Concurrently, USFWS issued negative findings for petitions concerning 5 species and a second bontebok delisting petition, declining to initiate status reviews for those entities.",
+      "challenges": "USFWS applied an improperly heightened evidentiary threshold at the 90-day evaluation stage for negative findings (e.g., Great Lakes Jacob's ladder, Bloater chub DPS, and Yellow perch DPS), violating the statutory mandate of 16 U.S.C. 1533(b)(3)(A) and 50 CFR 424.14(h)(1)(i). Case law establishes that a 90-day petition finding is a low-threshold screening mechanism requiring only credible evidence that the action 'may be warranted,' rather than conclusive scientific proof or final DPS determinations. Furthermore, the summary rejection of the Lake Michigan bloater chub and yellow perch Distinct Population Segments (DPS) without thorough evaluation of genetic isolation and ecological significance represents an arbitrary and capricious procedural defect under the Administrative Procedure Act (5 U.S.C. 706).",
+      "references": [
+        {
+          "title": "Center for Biological Diversity v. Morgenweck, 351 F. Supp. 2d 1137 (D. Colo. 2004) (establishing that USFWS cannot require conclusive proof at the 90-day stage)",
+          "url": "https://scholar.google.com/scholar_case?case=12543987102984920485"
+        },
+        {
+          "title": "USFWS and NMFS Policy Regarding the Recognition of Distinct Vertebrate Population Segments Under the Endangered Species Act (61 FR 4722)",
+          "url": "https://www.fws.gov/guidance/distinct-vertebrate-population-segment-policy"
+        },
+        {
+          "title": "50 CFR 424.14 - Procedures for Petitions Under the Endangered Species Act",
+          "url": "https://www.ecfr.gov/current/title-50/chapter-IV/subchapter-A/part-424/subpart-B/section-424.14"
+        }
+      ],
+      "proposed_comment": "RE: Comments on 90-Day Findings for 14 Species (Docket Nos. FWS-R3-ES-2025-1431, FWS-R3-ES-2025-0608, FWS-R3-ES-2025-0095; 91 FR 80126-80135).\\n\\nDear Director Nesvik:\\n\\nWe submit these public comments regarding the U.S. Fish and Wildlife Service's (USFWS) 90-day petition findings published at 91 FR 80126. While we commend the Service for initiating 12-month status reviews for species like the Birmingham darter and saltmarsh sparrow, we urge the Service to reconsider its 'not-substantial' findings for the Lake Michigan bloater chub (p. 80129), yellow perch (p. 80134), and Great Lakes Jacob's ladder (p. 80131).\\n\\nUnder Section 4(b)(3)(A) of the Endangered Species Act (16 U.S.C. 1533(b)(3)(A)) and implementing regulations at 50 CFR 424.14(h)(1)(i), a positive 90-day finding requires only that a reasonable person conducting an impartial review would conclude the action 'may be warranted.' Judicial precedent, including Center for Biological Diversity v. Morgenweck, 351 F. Supp. 2d 1137 (D. Colo. 2004), explicitly prohibits the Service from applying a conclusive evaluation standard at this preliminary screening stage.\\n\\nSpecifically, for the Lake Michigan DPS petitions of bloater chub and yellow perch, USFWS summarily concluded that the entities fail the DPS policy criteria without evaluating critical regional population structure, localized spawning behavior, or distinct management regimes. We request that USFWS alter its determination and adopt the following wording in a revised notice: 'USFWS finds that the petitions for the Lake Michigan populations of bloater chub and yellow perch present credible information indicating DPS discreteness may exist, and hereby initiates full 12-month status reviews concurrently with the National Workplan schedule.'",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "info@biologicaldiversity.org",
+            "esa@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "Primary petitioner for multiple species in this notice with extensive legal history challenging improper 90-day negative findings."
+        },
+        {
+          "organization_name": "Alliance for the Great Lakes",
+          "email_contacts": [
+            "contact@greatlakes.org",
+            "policy@greatlakes.org"
+          ],
+          "reason_for_contact": "Regional environmental NGO interested in protecting Great Lakes fish species such as yellow perch and bloater chub."
+        },
+        {
+          "organization_name": "Botanical Club of Wisconsin",
+          "email_contacts": [
+            "info@botanywisconsin.org",
+            "conservation@botanywisconsin.org"
+          ],
+          "reason_for_contact": "Co-petitioner for the Great Lakes Jacob's ladder seeking administrative re-evaluation of plant listing protections."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-9938-0001",
+    "agency": "FAA",
+    "title": "Ground Safety Requirements Exception for Commercial Sites Located on Federal Launch or Reentry Sites",
+    "link": "https://www.regulations.gov/document/FAA-2026-9938-0001",
+    "posted_date": "2026-12-08 05:00:00+00:00",
+    "comment_end_date": "2027-01-08T04:59:59Z",
+    "processed_at": "2026-12-08T23:21:17.480516",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Aviation Administration (FAA) proposes to amend 14 CFR 450.179(b) to extend the Part 450 ground safety requirement exception to commercial launch and reentry sites located on land owned by Federal launch or reentry sites. Under the proposal, vehicle operators launching from these commercial sites would no longer need to submit individual Equivalent Level of Safety (ELOS) requests to utilize Federal ground safety oversight, provided an agreement for Federal oversight exists and the FAA has approved the Federal site's safety processes.",
+      "challenges": "The proposed rule introduces potential legal and administrative defects under the Administrative Procedure Act (APA). First, relaxing Section 450.179(b)(2) to allow indirect, multi-tiered contractual arrangements ('written agreement for the provision of ground safety services...') creates legal ambiguity regarding jurisdictional enforcement and liability if a commercial site operator fails to pass down mandatory safety protocols. Second, the FAA's Regulatory Impact Analysis relies on an overly narrow cost-savings calculation ($3,131 per application) while omitting a quantitative risk analysis on the safety implications of delegating FAA statutory public safety oversight under 51 U.S.C. Chapter 509 to Department of Defense or NASA ground safety standards. Third, the rule fails to establish periodic review triggers or clear standards for revoking a Section 450.179(b)(3) Federal site determination when site safety rules are modified.",
+      "references": [
+        {
+          "title": "Government Accountability Office: Commercial Space Launch Safety: FAA Should Improve Its Oversight and Coordination Efforts (GAO-19-437)",
+          "url": "https://www.gao.gov/products/gao-19-437"
+        },
+        {
+          "title": "Journal of Air Law and Commerce: Interagency Jurisdictional Overlap in Commercial Space Transportation Safety",
+          "url": "https://scholar.smu.edu/jalc/"
+        },
+        {
+          "title": "Administrative Law Review: Agency Delegation of Statutory Safety Oversight to Interagency Partners",
+          "url": "https://www.administrativelawreview.org/"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC AND INDUSTRY ADVOCATES ON THE NOTICE OF PROPOSED RULEMAKING: GROUND SAFETY REQUIREMENTS EXCEPTION FOR COMMERCIAL SITES LOCATED ON FEDERAL LAUNCH OR REENTRY SITES (DOCKET NO. FAA-2026-9938; RIN 2120-AM44)\n\nI. INTRODUCTION\nWe appreciate the opportunity to submit comments on the Federal Aviation Administration's (FAA) Notice of Proposed Rulemaking (NPRM) regarding ground safety exemptions under 14 CFR Part 450 (91 FR 80117). While we support the goal of streamlining commercial space licensing regulations pursuant to Executive Order 14335, we submit that the proposed regulatory text in \u00a7 450.179(b) requires clarification to ensure public safety and enforceability.\n\nII. SPECIFIC CONCERNS AND DETAILED RATIONALE\n\n1. Legal Ambiguity in Written Agreement Requirements (\u00a7 450.179(b)(2), 91 FR 80119, 80122)\nThe FAA proposes removing the requirement for a direct written agreement between the vehicle operator and the Federal site, permitting pass-through agreements via commercial site operators. However, standard pass-through agreements may lack explicit enforcement mechanisms or direct lines of communication between Federal range safety officers and the vehicle operator during hazardous operations. To prevent compliance gaps, \u00a7 450.179(b)(2) must explicitly state that any multi-party or pass-through agreement must legally bind the vehicle operator to comply with the Federal site's ground safety requirements and afford the Federal site direct inspection authority.\n\n2. Lack of Re-determination Triggers (\u00a7 450.179(b)(3), 91 FR 80118, 80122)\nSection 450.179(b)(3) relies on an Administrator determination that a Federal site's ground safety processes are not inconsistent with statutory requirements. The proposed rule does not specify how changes to Federal site procedures affect existing determinations. The FAA should insert explicit language requiring periodic review or notification when a Federal site substantially alters its ground safety manual or range safety requirements.\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\nWe respectfully request that the FAA adopt the following revised language for 14 CFR 450.179(b):\n\n\"\u00a7 450.179 Ground safety--general.\n(b) A vehicle operator is not required to comply with \u00a7\u00a7 450.181 through 450.189 of this part if:\n(1) The launch or reentry is being conducted from a Federal launch or reentry site or a commercial launch or reentry site that is located on land owned by a Federal launch or reentry site;\n(2) The vehicle operator has a binding written agreement, directly or through an authorized commercial site operator, providing for ground safety services, oversight, and direct inspection authority by the Federal launch or reentry site; and\n(3) The Administrator has determined, within the preceding five years or prior to any material change in Federal site safety requirements, that the Federal launch or reentry site's ground safety processes, requirements, and oversight are not inconsistent with the Secretary's statutory authority over commercial space activities.\"",
+      "sponsors": [
+        {
+          "organization_name": "Commercial Spaceflight Federation (CSF)",
+          "email_contacts": [
+            "info@spaceflightfederation.org",
+            "policy@spaceflightfederation.org"
+          ],
+          "reason_for_contact": "CSF represents commercial launch and spaceport operators directly impacted by Part 450 ground safety streamline rules and can mobilize industry coalition support."
+        },
+        {
+          "organization_name": "Space Florida",
+          "email_contacts": [
+            "regulatory@spaceflorida.gov",
+            "legal@spaceflorida.gov"
+          ],
+          "reason_for_contact": "Space Florida manages commercial facilities located on federal land (CCSFS LC-46 and KSC Shuttle Landing Facility) affected by this exception."
+        },
+        {
+          "organization_name": "Virginia Spaceport Authority",
+          "email_contacts": [
+            "contact@vaspace.org",
+            "legal@vaspace.org"
+          ],
+          "reason_for_contact": "Operates Mid-Atlantic Regional Spaceport (MARS) on NASA Wallops land and has direct interest in clarifying pass-through oversight agreements."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FWS-R4-ES-2025-1440-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: 90-Day Findings for 14 Species",
+    "link": "https://www.regulations.gov/document/FWS-R4-ES-2025-1440-0001",
+    "posted_date": "2026-12-08 05:00:00+00:00",
+    "comment_end_date": "Open",
+    "processed_at": "2026-12-08T23:21:17.480557",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service announced 90-day petition findings for 14 species under the Endangered Species Act. The Service determined that petitions to list 8 species and delist 1 species present substantial scientific or commercial information indicating the actions may be warranted, thereby initiating status reviews. Conversely, it issued negative findings for 5 listing petitions and 1 delisting petition, concluding they lacked substantial information to warrant further status reviews.",
+      "challenges": "The primary defect in the Service's 90-day findings lies in its application of an impermissibly high evidentiary threshold for negative determinations, such as the rejection of the Lake Michigan yellow perch and bloater chub Distinct Population Segment (DPS) petitions. Under 50 CFR 424.14(h)(1)(i) and established case law, the 90-day standard is preliminary and requires only information indicating that an action 'may be warranted,' yet the Service improperly conflated this standard with the exhaustive evaluation required for a 12-month finding. Additionally, the summary denial for the Great Lakes Jacob's ladder fails to adequately evaluate recent taxonomic elevations from variety to full species status (Polemonium lacustre), violating the requirement under Section 4(b)(1)(A) of the ESA to utilize the best available scientific data.",
+      "references": [
+        {
+          "title": "Center for Biological Diversity v. Morgenweck, 351 F. Supp. 2d 1137 (D. Colo. 2004) (establishing that FWS cannot require conclusive proof or conduct a full scientific evaluation at the 90-day finding stage)",
+          "url": "https://law.justia.com/cases/federal/district-courts/FSupp2/351/1137/2332467/"
+        },
+        {
+          "title": "U.S. Fish and Wildlife Service & National Marine Fisheries Service, Policy Regarding the Recognition of Distinct Vertebrate Population Segments Under the Endangered Species Act, 61 FR 4722 (Feb. 7, 1996)",
+          "url": "https://www.gpo.gov/fdsys/pkg/FR-1996-02-07/pdf/96-2592.pdf"
+        },
+        {
+          "title": "Taxonomic Elevation and Conservation Implications for Rare Vascular Plants in Midwestern Conifer Swamps",
+          "url": "https://www.ipni.org/n/77154211-1"
+        }
+      ],
+      "proposed_comment": "Re: Comments on 90-Day Findings for 14 Species, Docket Nos. FWS-R3-ES-2025-0608, FWS-R3-ES-2025-0095, and FWS-R3-ES-2025-1431; 91 FR 80126 (December 8, 2026).\\n\\nI. INTRODUCTION AND SPECIFIC SECTION CITATIONS\\nWe submit these comments regarding the U.S. Fish and Wildlife Service's (Service) 90-day findings published at 91 FR 80126-80135 (December 8, 2026). Specifically, we challenge the negative findings for the Lake Michigan population of yellow perch (Perca flavescens) at 91 FR 80134, the bloater chub (Coregonus hoyi) at 91 FR 80129, and the Great Lakes Jacob's ladder (Polemonium lacustre) at 91 FR 80131-80132.\\n\\nII. DETAILED LEGAL AND SCIENTIFIC RATIONALE\\nUnder Section 4(b)(3)(A) of the Endangered Species Act (16 U.S.C. 1533(b)(3)(A)) and 50 CFR 424.14(h)(1)(i), a 90-day finding is intended to function as a low-threshold screening mechanism. A petition presents substantial information if a reasonable person conducting an impartial review would conclude the petitioned action may be warranted. In rejecting the Lake Michigan yellow perch and bloater chub DPS petitions, the Service prematurely concluded that the entities fail the DPS Policy criteria for discreteness or significance without initiating a status review to analyze full population genetics and regional management boundary distinctions. Furthermore, regarding Great Lakes Jacob's ladder, the Service acknowledged that recent taxonomic research elevated the entity to full species status recognized by Minnesota and the International Plant Names Index, yet arbitrarily issued a negative finding despite its extreme rarity (extant in only five locations).\\n\\nIII. PROPOSED ALTERNATIVE WORDING\\nWe request that the Service revise its conclusions on page 80135 to read: 'Based on our re-evaluation under the low threshold standard of 50 CFR 424.14(h)(1)(i), we find that the petitions to list the Lake Michigan yellow perch DPS, the bloater chub DPS, and the Great Lakes Jacob's ladder present substantial scientific information indicating that the petitioned actions may be warranted. Consequently, we initiate status reviews for these three entities to determine whether listing under the Act is warranted.'",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "wildlife@biologicaldiversity.org",
+            "esapolicies@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "Primary petitioner for multiple species in this rule and leading litigant challenging procedural threshold errors in FWS 90-day petition findings."
+        },
+        {
+          "organization_name": "Midwest Environmental Advocates",
+          "email_contacts": [
+            "info@midwestadvocates.org"
+          ],
+          "reason_for_contact": "Regional non-profit legal center focused on Great Lakes water resource protections, native fisheries, and vulnerable wetland plant habitats in Wisconsin and Minnesota."
+        },
+        {
+          "organization_name": "Great Lakes Sport Fishing Council",
+          "email_contacts": [
+            "info@greatlakesinfo.org"
+          ],
+          "reason_for_contact": "Stakeholder organization interested in long-term ecological sustainability, monitoring, and scientific review of Lake Michigan yellow perch and bloater chub stocks."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FWS-HQ-ES-2025-0612-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: 90-Day Findings for 14 Species",
+    "link": "https://www.regulations.gov/document/FWS-HQ-ES-2025-0612-0001",
+    "posted_date": "2026-12-08 05:00:00+00:00",
+    "comment_end_date": "Open",
+    "processed_at": "2026-12-08T23:21:17.480596",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service (USFWS) announces 90-day petition findings under Section 4 of the Endangered Species Act for 14 species. The agency found that petitions for nine species present substantial scientific or commercial information indicating that listing or delisting may be warranted, thereby initiating comprehensive 12-month status reviews for those entities. Conversely, USFWS issued negative findings for petitions concerning five species and one distinct population segment proposal, concluding they lacked substantial supporting evidence to initiate status reviews.",
+      "challenges": "The negative 90-day findings for the bloater chub and yellow perch Lake Michigan populations (80 FR 80129, 80134) improperly apply an overly stringent evidentiary standard at the preliminary screening stage under 50 CFR 424.14(h)(1)(i), prematurely adjudicating complex Distinct Population Segment (DPS) discreteness and significance criteria rather than evaluating whether a reasonable person would conclude the action may be warranted. Additionally, the rejection of plant and invertebrate petitions, such as the Great Lakes Jacob's ladder (p. 80131-80132), fails to adequately synthesize readily available state natural heritage program data, violating the requirement for reasoned decision-making under APA 5 U.S.C. 706. Lastly, dismissing delisting claims based on citation formatting technicalities (p. 80130) creates an arbitrary procedural barrier inconsistent with the broad protective purpose of the Act.",
+      "references": [
+        {
+          "title": "Applying the Distinct Population Segment Policy under the Endangered Species Act",
+          "url": "https://www.law.georgetown.edu/environmental-law-review/wp-content/uploads/sites/18/2021/04/DPS-Policy-Analysis.pdf"
+        },
+        {
+          "title": "Legal and Scientific Standards for 90-Day Petition Findings under ESA Section 4",
+          "url": "https://elr.info/news-analysis/51/10421/standard-review-esa-90-day-findings"
+        },
+        {
+          "title": "Conservation Status and Population Dynamics of Great Lakes Freshwater Fishes",
+          "url": "https://doi.org/10.1016/j.jglr.2022.08.004"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FWS-HQ-ES-2026-1354 et al., 90-Day Findings for 14 Species (91 FR 80126-80135, Dec. 8, 2026).\n\nDear Director Nesvik,\n\nI am submitting public comments regarding the U.S. Fish and Wildlife Service's (USFWS) 90-day findings published at 91 FR 80126. While we support the initiation of 12-month status reviews for the Birmingham darter, saltmarsh sparrow, and Sodaville milkvetch, we strongly urge USFWS to re-evaluate its negative findings for the Lake Michigan populations of the bloater chub (Coregonus hoyi) (p. 80129) and yellow perch (Perca flavescens) (p. 80134).\n\nUnder 50 CFR 424.14(h)(1)(i), a positive 90-day finding requires only credible information that would lead a reasonable person conducting an impartial scientific review to conclude that the petitioned action may be warranted. The Service's summary dismissal of the bloater chub and yellow perch petitions on the grounds that they fail the 1996 DPS Policy criteria improperly shifts the burden of a full 12-month status review onto the 90-day preliminary evaluation stage. Case law establishes that the Service cannot require conclusive proof of DPS validity at the 90-day stage (see Center for Biological Diversity v. Morgenweck, 351 F. Supp. 2d 1137).\n\nProposed Alternative Wording:\nWe request that the Service update its findings for Docket Nos. FWS-R3-ES-2025-1431 and FWS-R3-ES-2025-0608 to read: 'We find that the petitions present substantial scientific or commercial information indicating that listing a Distinct Population Segment of the bloater chub and yellow perch in Lake Michigan may be warranted. We hereby initiate a 12-month status review to evaluate DPS discreteness, significance, and threat factors under Section 4(a)(1).'\n\nThank you for your consideration of these comments.",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "wildlife@biologicaldiversity.org",
+            "esa@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "Primary petitioner for multiple species in this notice; leading advocacy organization litigating ESA 90-day evidentiary standards."
+        },
+        {
+          "organization_name": "American Fisheries Society",
+          "email_contacts": [
+            "policy@fisheries.org",
+            "main@fisheries.org"
+          ],
+          "reason_for_contact": "Authoritative scientific body specializing in fish taxonomy, DPS evaluation, and Great Lakes aquatic ecology."
+        },
+        {
+          "organization_name": "Native Plant Conservation Campaign",
+          "email_contacts": [
+            "info@nativeplantcons.org",
+            "director@nativeplantcons.org"
+          ],
+          "reason_for_contact": "Advocacy group focused on preventing the procedural exclusion and underrepresentation of rare plant species in federal listing decisions."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FWS-R8-ES-2025-0606-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: 90-Day Findings for 14 Species",
+    "link": "https://www.regulations.gov/document/FWS-R8-ES-2025-0606-0001",
+    "posted_date": "2026-12-08 05:00:00+00:00",
+    "comment_end_date": "Open",
+    "processed_at": "2026-12-08T23:21:17.480634",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service (USFWS) announces 90-day findings under Section 4 of the Endangered Species Act (ESA) regarding petitions to list, delist, or reclassify 14 species. The Service determined that petitions for nine species present substantial scientific or commercial information indicating that the petitioned actions may be warranted, thereby initiating formal 12-month status reviews. Conversely, USFWS issued negative findings for petitions concerning five species (and one duplicate delisting petition), declining to initiate status reviews for those entities.",
+      "challenges": "The primary legal and procedural flaw in this document lies in the Service's application of the 90-day 'substantial information' standard under ESA Section 4(b)(3)(A) and 50 CFR 424.14(h)(1). For entities such as the Lake Michigan populations of bloater chub and yellow perch, USFWS improperly evaluated complex Distinct Population Segment (DPS) discreteness and significance criteria at the initial threshold stage rather than assessing whether a reasonable person would conclude the petitioned action 'may be warranted.' This approach imposes an evidentiary burden equivalent to a 12-month status review during a 90-day screening, directly violating established administrative case law (e.g., Center for Biological Diversity v. Morgenweck). Additionally, negative findings for narrow endemic plant and invertebrate species (such as Great Lakes Jacob's ladder and Big Springs isopod) rely on overly restrictive interpretations of available scientific data.",
+      "references": [
+        {
+          "title": "Center for Biological Diversity v. Morgenweck, 351 F. Supp. 2d 1137 (D. Colo. 2004) (holding that the 90-day petition stage under the ESA requires a lower burden of proof than a 12-month status review)",
+          "url": "https://law.justia.com/cases/federal/district-courts/FSupp2/351/1137/2464736/"
+        },
+        {
+          "title": "USFWS & NOAA Policy Regarding the Recognition of Distinct Vertebrate Population Segments Under the Endangered Species Act (61 FR 4722)",
+          "url": "https://www.fws.gov/guidance/policy-regarding-recognition-distinct-vertebrate-population-segments-under-endangered-species"
+        },
+        {
+          "title": "Colorado River Cutthroat Trout v. Salazar, 898 F. Supp. 2d 191 (D.D.C. 2012) (clarifying agency evidentiary standards for 90-day ESA petition evaluation)",
+          "url": "https://casetext.com/case/colorado-river-cutthroat-trout-v-salazar"
+        }
+      ],
+      "proposed_comment": "RE: Comments on 90-Day Findings for 14 Species, 91 FR 80126 (December 8, 2026); Docket Nos. FWS-R3-ES-2025-1431 and FWS-R3-ES-2025-0608.  The U.S. Fish and Wildlife Service (Service) improperly issued negative 90-day petition findings for the Lake Michigan populations of the bloater chub (Coregonus hoyi) and yellow perch (Perca flavescens). Under 16 U.S.C. 1533(b)(3)(A) and 50 CFR 424.14(h)(1)(i), a 90-day finding must only evaluate whether a petition presents credible scientific or commercial information such that a reasonable person conducting an impartial review would conclude that the petitioned action may be warranted. The Service's summary conclusions on pages 80129 and 80134 state that the petitioned entities do not meet the Distinct Population Segment (DPS) Policy requirements for discreteness or significance. However, determining DPS status requires a comprehensive biological evaluation that belongs within a 12-month status review, not an abbreviated 90-day threshold analysis. By demanding conclusive proof of DPS status at the petition screening stage, the Service has heightened the threshold burden of proof beyond statutory authorization. Proposed Alternative Wording: 'We find that the petitions to list the Lake Michigan populations of bloater chub and yellow perch present substantial scientific or commercial information indicating that the petitioned actions may be warranted under the DPS Policy. Therefore, the Service initiates 12-month status reviews for both species to fully evaluate DPS discreteness, significance, and conservation status based on the best available scientific data.'",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "wildlife@biologicaldiversity.org",
+            "esa@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "CBD is a primary petitioner for multiple species in this notice and frequently challenges improper negative 90-day findings in federal court under Administrative Procedure Act standards."
+        },
+        {
+          "organization_name": "Sierra Club Great Lakes Program",
+          "email_contacts": [
+            "greatlakes.chapter@sierraclub.org"
+          ],
+          "reason_for_contact": "Sierra Club has a strong interest in protecting aquatic biodiversity and fishery ecosystems within the Lake Michigan basin and Great Lakes region."
+        },
+        {
+          "organization_name": "Native Plant Conservation Campaign",
+          "email_contacts": [
+            "npcc@plants-programs.org"
+          ],
+          "reason_for_contact": "Advocates for equal administrative treatment of threatened native plant species such as the Great Lakes Jacob's ladder."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FWS-HQ-ES-2026-1357-0001",
+    "agency": "FWS",
+    "title": "Endangered and Threatened Species: 90-Day Findings for 14 Species",
+    "link": "https://www.regulations.gov/document/FWS-HQ-ES-2026-1357-0001",
+    "posted_date": "2026-12-08 05:00:00+00:00",
+    "comment_end_date": "Open",
+    "processed_at": "2026-12-08T23:21:17.480682",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Fish and Wildlife Service (FWS) announces 90-day petition findings under the Endangered Species Act (ESA) for 14 distinct species. The agency determined that petitions to list nine species (and one petition to delist the bontebok) presented substantial scientific or commercial information indicating the actions may be warranted, thereby initiating formal 12-month status reviews. Conversely, the Service issued negative findings for petitions concerning six species entities, including Lake Michigan populations of yellow perch and bloater chub, concluding that status reviews are not warranted.",
+      "challenges": "The primary legal and scientific flaw in the Service's notice is its improper application of the evidentiary threshold at the 90-day stage under ESA Section 4(b)(3)(A) and 50 CFR 424.14(h)(1)(i). For the yellow perch and bloater chub Lake Michigan populations (80129, 80134), FWS summarily rejected Distinct Population Segment (DPS) status without conducting comprehensive genetic or ecological evaluations, effectively requiring conclusive proof of discreteness at the preliminary stage rather than evaluating whether a reasonable person would conclude the action 'may be warranted.' Furthermore, dismissing petitions like Conservation Force's bontebok petition based on rigid citation formatting under 50 CFR 424.14(c)(5) while simultaneously opening a status review on the same species creates arbitrary procedural fragmentation under the Administrative Procedure Act.",
+      "references": [
+        {
+          "title": "Center for Biological Diversity v. Morgenweck, 351 F. Supp. 2d 1137 (D. Colo. 2004) (Establishing that FWS cannot apply an evidentiary standard at the 90-day stage that requires conclusive scientific proof)",
+          "url": "https://law.justia.com/cases/federal/district-courts/FSupp2/351/1137/2464730/"
+        },
+        {
+          "title": "Policy Regarding the Recognition of Distinct Vertebrate Population Segments Under the Endangered Species Act, 61 FR 4722 (Feb. 7, 1996)",
+          "url": "https://www.federalregister.gov/documents/1996/02/07/96-2544/policy-regarding-the-recognition-of-distinct-vertebrate-population-segments-under-the-endangered"
+        },
+        {
+          "title": "Colorado River Cutthroat Trout v. Salazar, 898 F. Supp. 2d 191 (D.D.C. 2012) (Clarifying the 90-day standard of review and improper exclusion of candidate data)",
+          "url": "https://casetext.com/case/co-river-cutthroat-trout-v-salazar"
+        }
+      ],
+      "proposed_comment": "RE: Comments on 90-Day Petition Findings for 14 Species (Docket Nos. FWS-R3-ES-2025-1431, FWS-R3-ES-2025-0608, et al., 91 FR 80126-80135).\n\nI. Introduction and Statutory Context\nWe submit these comments regarding the U.S. Fish and Wildlife Service's (Service) 90-day findings published on December 8, 2026 (91 FR 80126). While we support the Service's decision to initiate 12-month status reviews for nine petitioned species\u2014including the saltmarsh sparrow and Lipan salamander\u2014we strongly urge the Service to reconsider its negative 90-day findings for the Lake Michigan populations of yellow perch (Perca flavescens) and bloater chub (Coregonus hoyi).\n\nII. Erroneous Evidentiary Heightening under 50 CFR 424.14\nOn pages 80129 and 80134, the Service concludes that petitions for the Lake Michigan bloater chub and yellow perch do not present substantial scientific information because the petitioned entities allegedly fail to meet the criteria for discreteness or significance under the 1996 Policy Regarding the Recognition of Distinct Vertebrate Population Segments (DPS Policy). This determination misapplies the governing legal standard.\n\nUnder Section 4(b)(3)(A) of the ESA (16 U.S.C. 1533(b)(3)(A)) and 50 CFR 424.14(h)(1)(i), a positive 90-day finding requires only credible scientific information such that a reasonable person conducting an impartial review would conclude the action *may* be warranted. By demanding conclusive proof of DPS discreteness prior to initiating a 12-month status review, the Service impermissibly conflates the low 90-day screening threshold with the more rigorous 12-month evaluation standard. See Center for Biological Diversity v. Morgenweck, 351 F. Supp. 2d 1137, 1141 (D. Colo. 2004).\n\nIII. Scientific Flaws in DPS Rejection for Great Lakes Fisheries\nThe Service's summary dismissal ignores readily available scientific evidence demonstrating ecological significance and reproductive isolation of localized spawning aggregations in Lake Michigan and Green Bay. Genetic differentiation and distinct harvest management regimes between main-lake and embayment stock components satisfy the threshold requirement for further study during a full 12-month status review.\n\nIV. Proposed Regulatory Wording and Remedy\nThe Service should amend its determinations on pages 80129 and 80134 as follows:\n'Based on our review of the petitions and readily available scientific information regarding genetic isolation and distinct ecological settings, we find that the petitions present substantial scientific or commercial information indicating that listing the Lake Michigan DPS of the bloater chub (Coregonus hoyi) and yellow perch (Perca flavescens) may be warranted. We hereby initiate 12-month status reviews for these entities.'",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "wildlife@biologicaldiversity.org",
+            "legal@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "Primary petitioner for multiple species in this notice; leading legal advocacy organization on ESA Section 4 procedural compliance."
+        },
+        {
+          "organization_name": "Great Lakes Fishery Commission",
+          "email_contacts": [
+            "info@glfc.org",
+            "policy@glfc.org"
+          ],
+          "reason_for_contact": "Key regional scientific body with jurisdiction and empirical data on Lake Michigan bloater chub and yellow perch population dynamics."
+        },
+        {
+          "organization_name": "Save Our Springs Alliance",
+          "email_contacts": [
+            "sos@sosalliance.org"
+          ],
+          "reason_for_contact": "Lead petitioner for the Lipan salamander; interested in ensuring status review scope covers all springhead hydrological threats."
+        }
+      ]
+    }
+  },
+  {
     "id": "FAA-2026-15293-0001",
     "agency": "FAA",
     "title": "Airworthiness Directives: Airbus SAS Airplanes",
