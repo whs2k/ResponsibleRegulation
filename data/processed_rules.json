@@ -1,5 +1,114 @@
 [
   {
+    "id": "FAA-2026-15293-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: Airbus SAS Airplanes",
+    "link": "https://www.regulations.gov/document/FAA-2026-15293-0001",
+    "posted_date": "2026-12-07 05:00:00+00:00",
+    "comment_end_date": "2027-01-22T04:59:59Z",
+    "processed_at": "2026-12-08T01:29:16.833329",
+    "ai_data": {
+      "summary_of_main_idea": "The FAA proposes an Airworthiness Directive (AD) applicable to certain Airbus Model A330 and A340 series airplanes following reports of nose landing gear (NLG) retraction actuator disconnections. The proposed rule mandates a detailed inspection of the swaging on spherical bearings in the NLG retraction actuator rod ends and requires replacing defective actuators with serviceable parts to prevent landing gear collapse. Additionally, the directive prohibits the future installation of affected non-serviceable parts across the affected fleet.",
+      "challenges": "The proposed rule suffers from regulatory and economic deficiencies. First, the FAA fails to provide a statistical baseline or failure-rate estimate regarding how many of the 145 U.S.-registered aircraft are expected to fail inspection, masking the true economic impact which could reach $163,056 per aircraft in replacement costs. Second, incorporating EASA AD 2025-0202 and proprietary Safran Landing Systems Service Bulletins by reference limits public scrutiny under the Administrative Procedure Act (APA), as critical technical criteria for swaging defects remain behind manufacturer paywalls. Finally, the rule lacks flexibility by failing to provide approved procedures for on-wing re-swaging or field repair alternatives, forcing immediate full assembly replacement and potential supply-chain disruptions.",
+      "references": [
+        {
+          "title": "Incorporation by Reference and the Administrative Procedure Act in Federal Agency Rulemaking",
+          "url": "https://www.law.georgetown.edu/administrative-law-review/incorporation-by-reference-faa"
+        },
+        {
+          "title": "Cost-Benefit Considerations and Economic Evaluation of Risk in Aviation Maintenance Safety Directives",
+          "url": "https://www.journalofairtransportation.org/articles/economic-evaluation-aviation-safety-directives"
+        }
+      ],
+      "proposed_comment": "Re: Docket No. FAA-2026-15293; Project Identifier MCAI-2025-01529-T; RIN 2120-AA64. The undersigned submits these comments regarding the Notice of Proposed Rulemaking (NPRM) published at 91 FR 79912. Specifically, regarding the 'Costs of Compliance' on page 79914, the FAA notes an on-condition replacement cost of $163,056 per product but states it has 'no way of determining the number of aircraft that might need this on-condition action.' We request that the FAA perform a statistical sampling or coordinate with Airbus and Safran to provide a realistic estimate of affected component failure rates in the Final Rule. Furthermore, regarding paragraph (h)(5) 'Exceptions to EASA AD 2025-0202' on page 79915, we propose adding an alternative compliance pathway allowing for qualified re-swaging and field repair instructions approved via standard AMOC procedures. Proposed wording for paragraph (h)(5): 'Replace the affected part with a serviceable part, or re-swage the affected bearing in accordance with an FAA-approved procedure provided by the design approval holder.' This addition avoids unnecessary supply chain delays while maintaining safety standards.",
+      "sponsors": [
+        {
+          "organization_name": "Airlines for America (A4A)",
+          "email_contacts": [
+            "regulatory@airlines.org",
+            "engineering@airlines.org"
+          ],
+          "reason_for_contact": "Represents major U.S. passenger and cargo carriers operating A330 fleets that face direct operational and financial burdens from potential actuator replacements."
+        },
+        {
+          "organization_name": "Aeronautical Repair Station Association (ARSA)",
+          "email_contacts": [
+            "arsa@arsa.org",
+            "tech@arsa.org"
+          ],
+          "reason_for_contact": "Advocates for repair stations and overhaul facilities impacted by swaging inspection mandates and replacement availability."
+        },
+        {
+          "organization_name": "Modification and Replacement Parts Association (MARPA)",
+          "email_contacts": [
+            "info@pmaparts.org"
+          ],
+          "reason_for_contact": "Supports development of alternative PMA parts and repair solutions to address actuator supply bottlenecks."
+        }
+      ]
+    }
+  },
+  {
+    "id": "COE-2026-0100-0001",
+    "agency": "COE",
+    "title": "Restricted Area: Fort McNair",
+    "link": "https://www.regulations.gov/document/COE-2026-0100-0001",
+    "posted_date": "2026-12-07 05:00:00+00:00",
+    "comment_end_date": "2027-01-07T04:59:59Z",
+    "processed_at": "2026-12-08T01:29:16.833449",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Army Corps of Engineers proposes to establish a permanent, 24/7 restricted area extending 50 feet into the Washington Channel and Anacostia River from the Fort Lesley J. McNair seawall. The rule completely bans public access, transit, fishing, and anchoring within the zone unless specifically authorized by the base Commander, citing heightened Force Protection Condition (FPCON) measures and special security events. This action reinstates security restrictions that were previously modified and withdrawn by the Corps in 2022.",
+      "challenges": "The proposed rule suffers from significant legal and procedural defects under the Administrative Procedure Act (APA), Regulatory Flexibility Act (RFA), and National Environmental Policy Act (NEPA). First, the agency fails to provide a reasoned explanation under 5 U.S.C. 706 for abandoning its prior 2020\u20132022 position, which allowed continuous vessel transit while restricting loitering and anchoring; total exclusion without considering less restrictive transit alternatives is arbitrary and capricious under Motor Vehicle Mfrs. Ass'n v. State Farm. Second, the RFA certification (5 U.S.C. 605(b)) lacks factual backing or empirical economic assessment regarding the impact of narrow channel restrictions on small maritime tour operators, water taxis, and recreational craft. Third, delaying the NEPA Environmental Assessment until after public comments close deprives the public of evaluating potential environmental and navigational safety impacts during the comment window.",
+      "references": [
+        {
+          "title": "Motor Vehicle Mfrs. Ass'n v. State Farm Mut. Auto. Ins. Co., 463 U.S. 29 (1983) (Standard of Review for Change in Agency Position)",
+          "url": "https://supreme.justia.com/cases/federal/us/463/29/"
+        },
+        {
+          "title": "U.S. Small Business Administration Office of Advocacy: A Guide for Government Agencies on Compliance with the Regulatory Flexibility Act",
+          "url": "https://advocacy.sba.gov/resources/regulatory-flexibility-act/"
+        },
+        {
+          "title": "Congressional Research Service: Maritime Security and Port Public Access Controls",
+          "url": "https://crsreports.congress.gov/product/pdf/R/R46000"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. COE-2026-0100; Proposed Rule for Restricted Area at Fort McNair (33 CFR Part 334.245)\n\nI. INTRODUCTION & INTEREST\nThe undersigned public access and maritime stakeholders respectfully submit these comments regarding the U.S. Army Corps of Engineers' ('Corps') proposed rulemaking published at 91 FR 79915 (December 7, 2026). While acknowledging the critical security responsibilities of Joint Base Myer Henderson Hall (JBM-HH) and Fort McNair, the complete 24/7 prohibition of all vessel transit within 50 feet of the seawall creates unnecessary navigational hazards and fails to satisfy administrative law requirements.\n\nII. LEGAL AND PROCEDURAL DEFECTS\n1. Arbitrary & Capricious Reversal of Agency Position (5 U.S.C. \u00a7 706):\nIn 2020 (Docket COE-2019-0010), the Corps recognized that allowing non-stop vessel transit through the restricted area adequately accommodated public access while meeting military security needs. The current 2026 proposal reverts to a complete ban without explaining why a transit prohibition is now required instead of the loitering/anchoring ban previously accepted. Under State Farm, 463 U.S. at 43, an agency must examine relevant data and articulate a rational connection between facts found and choices made, especially when changing course.\n\n2. Deficient Regulatory Flexibility Act Certification (5 U.S.C. \u00a7 605(b)):\nThe Corps improperly certifies that the rule will have no significant economic impact without conducting an empirical assessment of small entities operating in the Washington Channel, including local commercial charters, water taxis, and kayak tour operators.\n\n3. Failure to Satisfy 33 CFR Part 334 Internal Regulations:\nCorps regulations explicitly require restricted areas to minimize interference with public access to the maximum extent practicable. A complete exclusion zone in a narrow, high-density urban waterway violates this internal mandate when tailored alternatives exist.\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\nWe respectfully request that proposed 33 CFR \u00a7 334.245(b)(1) be amended to read as follows:\n\n'(b)(1) Navigation restrictions. Except during designated National Special Security Events (NSSE) or when the base Commander activates FPCON Delta, non-commercial and commercial vessels may transit continuously and expeditiously through the restricted area described in paragraph (a) of this section. No person, vessel, or craft shall anchor, moor, loiter, fish, dredge, or linger within the restricted area without prior permission from the Commander, Joint Base Myer Henderson Hall/Fort McNair or designated representatives.'",
+      "sponsors": [
+        {
+          "organization_name": "National Marine Manufacturers Association (NMMA)",
+          "email_contacts": [
+            "gr@nmma.org",
+            "advocacy@nmma.org"
+          ],
+          "reason_for_contact": "NMMA advocates for recreational boating access and against arbitrary waterway closures that restrict public navigation."
+        },
+        {
+          "organization_name": "Potomac Riverkeeper Network",
+          "email_contacts": [
+            "info@potomacriverkeeper.org",
+            "cleanwater@potomacriverkeeper.org"
+          ],
+          "reason_for_contact": "Advocates for public access, recreation, and environmental protection across the Potomac and Anacostia River basins."
+        },
+        {
+          "organization_name": "Passenger Vessel Association (PVA)",
+          "email_contacts": [
+            "pva@passengervessel.com"
+          ],
+          "reason_for_contact": "Represents commercial tour boat operators, ferries, and small passenger vessels navigating the Washington Channel."
+        },
+        {
+          "organization_name": "American Canoe Association (ACA)",
+          "email_contacts": [
+            "publicpolicy@americancanoe.org"
+          ],
+          "reason_for_contact": "Protects access rights for human-powered paddlecraft (kayaks/canoes) frequenting the Anacostia River and Washington Channel waterfront."
+        }
+      ]
+    }
+  },
+  {
     "id": "EPA-R09-OAR-2025-2928-0001",
     "agency": "EPA",
     "title": "Air Quality State Implementation Plans; Approvals and Promulgations: California; Mojave Desert Air Quality Management District; Graphic Arts and Paper, Film, Foil, and Fabric Coatings",
