@@ -1,5 +1,297 @@
 [
   {
+    "id": "FTC-2026-2014-0001",
+    "agency": "FTC",
+    "title": "Petition for Rulemaking of Matheus Garcia Pereira",
+    "link": "https://www.regulations.gov/document/FTC-2026-2014-0001",
+    "posted_date": "2026-12-09 05:00:00+00:00",
+    "comment_end_date": "2027-01-09T04:59:59Z",
+    "processed_at": "2026-12-10T02:36:39.649532",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Trade Commission (FTC) is requesting public comment on a petition for rulemaking submitted by Matheus Garcia Pereira pursuant to 16 CFR 1.31(f). The petition asks the FTC to issue a trade regulation rule recognizing the 'right to be informed' as an essential informational condition for meaningful consumer choice. The notice invites interested parties to submit comments supporting or opposing the initiation of rulemaking before the Commission determines whether to proceed.",
+      "challenges": "The petition faces significant legal, empirical, and constitutional challenges. Legally, Section 18 of the FTC Act (15 U.S.C. 57a) requires the Commission to demonstrate that unfair or deceptive practices are 'prevalent' before promulgating trade regulation rules; an abstract, non-specific right to be informed fails to meet this statutory threshold. Constitutionally, sweeping mandatory disclosure requirements risk violating the First Amendment under the Zauderer and Central Hudson doctrines by compelling commercial speech without demonstrating a directly advanced, substantial government interest. Economically and empirically, regulatory literature demonstrates that broad compulsory disclosure rules frequently induce severe consumer information overload without improving consumer comprehension or market choice, while imposing substantial compliance burdens across diverse industries.",
+      "references": [
+        {
+          "title": "More Than You Wanted to Know: The Failure of Mandated Disclosure (Ben-Shahar & Schneider)",
+          "url": "https://press.princeton.edu/books/hardcover/9780691161709/more-than-you-wanted-to-know"
+        },
+        {
+          "title": "Required Disclosure and the First Amendment (Georgetown Law Faculty Publications)",
+          "url": "https://scholarship.law.georgetown.edu/facpub/2042/"
+        },
+        {
+          "title": "FTC Trade Regulation Rulemaking Under Section 18 of the FTC Act (Congressional Research Service)",
+          "url": "https://crsreports.congress.gov/product/pdf/R/R47098"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FTC-2026-2014 / File No. R707004 - Petition for Rulemaking of Matheus Garcia Pereira (91 FR 80401)\n\nDear Secretary Tabor,\n\nWe submit these comments in response to the FTC's notice of receipt of a petition for rulemaking regarding a generalized 'right to be informed' (91 FR 80401, Dec. 9, 2026). While transparency is vital for fair competition, the Commission should deny the petition for formal Section 18 rulemaking on legal, constitutional, and economic grounds.\n\n1. Failure to Satisfy Statutory Prevalency Mandate (15 U.S.C. 57a)\nUnder Section 18(a)(1)(B) of the FTC Act, the Commission may only prescribe rules if it has reason to believe that the unfair or deceptive acts or practices in question are 'prevalent.' An abstract entitlement to information does not identify specific, defined deceptive acts or establish economic prevalence required by statute.\n\n2. First Amendment and Compelled Commercial Speech Concerns\nBroad mandatory disclosure directives compel speech. Under Central Hudson Gas & Elec. Corp. v. Pub. Serv. Comm'n and its progeny, government-compelled commercial disclosures must be narrowly tailored to remedy specific misleading practices. An overarching regulatory mandate risks unconstitutional overbreadth.\n\n3. Empirical Unsoundness of Blanket Disclosure Mandates\nExtensive behavioral research confirms that generalized mandatory disclosures produce 'information overload,' discouraging consumer engagement while placing heavy compliance burdens on small and mid-sized enterprises.\n\nProposed Action and Alternative Recommendation:\nThe Commission should deny the petition for Section 18 rulemaking. If the Commission seeks to address specific informational gaps, it should instead issue targeted, non-binding guidance or policy statements under Section 5 of the FTC Act focusing on sector-specific transparency best practices.",
+      "sponsors": [
+        {
+          "organization_name": "U.S. Chamber of Commerce - Center for Capital Markets Competitiveness",
+          "email_contacts": [
+            "capitalmarkets@uschamber.com",
+            "regulatoryaffairs@uschamber.com"
+          ],
+          "reason_for_contact": "Represents business enterprises concerned with broad administrative regulations, compliance costs, and FTC statutory authority overreach."
+        },
+        {
+          "organization_name": "Computer & Communications Industry Association (CCIA)",
+          "email_contacts": [
+            "info@ccianet.org",
+            "policy@ccianet.org"
+          ],
+          "reason_for_contact": "Advocates against unworkable digital disclosures and compelled speech mandates affecting online commercial platforms."
+        },
+        {
+          "organization_name": "Competitive Enterprise Institute (CEI)",
+          "email_contacts": [
+            "info@cei.org",
+            "media@cei.org"
+          ],
+          "reason_for_contact": "Free-market public interest law firm specializing in administrative law, challenging improper FTC rulemaking powers and First Amendment commercial speech restrictions."
+        },
+        {
+          "organization_name": "National Retail Federation (NRF)",
+          "email_contacts": [
+            "info@nrf.com",
+            "governmentaffairs@nrf.com"
+          ],
+          "reason_for_contact": "Represents retail businesses that would bear direct operational burdens from sweeping new consumer disclosure rules."
+        }
+      ]
+    }
+  },
+  {
+    "id": "AMS_FRDOC_0001-2786",
+    "agency": "AMS",
+    "title": "Process for Establishing Commodity Inspection Service Rates (Other than Rice and Grain) and Removal of Specific Fee References",
+    "link": "https://www.regulations.gov/document/AMS_FRDOC_0001-2786",
+    "posted_date": "2026-12-09 05:00:00+00:00",
+    "comment_end_date": "2027-01-09T04:59:59Z",
+    "processed_at": "2026-12-10T02:36:39.649609",
+    "ai_data": {
+      "summary_of_main_idea": "The Agricultural Marketing Service (AMS) proposes to revise its regulations at 7 CFR Part 868 by removing fixed fee tables for pulse and other commodity inspection services from the Code of Federal Regulations and replacing them with a standardized, annual formula-based calculation starting in FY 2028. The updated fee schedules would be published annually on the AMS website rather than through formal CFR updates. Additionally, the rule updates the definition of 'Cooperator' to include private entities entering into cooperative service agreements under the Agricultural Marketing Act of 1946.",
+      "challenges": "The proposed rule poses several administrative, economic, and legal concerns under the Administrative Procedure Act (APA) and the Regulatory Flexibility Act (RFA). First, removing specific fee amounts from the CFR and replacing them with annual online postings removes future rate changes from formal notice-and-comment rulemaking, limiting stakeholder input and agency accountability. Second, the agency provided an abbreviated 30-day comment window spanning major winter holidays, restricting meaningful public participation. Economically, including generalized bad debt allowances and OMB inflation adjustments in the fee formula without capping operational reserve accumulations creates a risk of over-recovering costs beyond the statutory 'as nearly as practicable' standard established in 7 U.S.C. 1622(h).",
+      "references": [
+        {
+          "title": "Administrative Procedure Act, 5 U.S.C. Section 553 - Rulemaking",
+          "url": "https://www.law.cornell.edu/uscode/text/5/553"
+        },
+        {
+          "title": "Agricultural Marketing Act of 1946, 7 U.S.C. Section 1622(h) - Duties of Secretary relating to agricultural products",
+          "url": "https://www.law.cornell.edu/uscode/text/7/1622"
+        },
+        {
+          "title": "U.S. Government Accountability Office Report: User Fees - Design, Management, and Oversight (GAO-08-386T)",
+          "url": "https://www.gao.gov/products/gao-08-386t"
+        },
+        {
+          "title": "Regulatory Flexibility Act, 5 U.S.C. Section 604 - Final Regulatory Flexibility Analysis",
+          "url": "https://www.law.cornell.edu/uscode/text/5/604"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. AMS-FGIS-26-0265; RIN 0581-AE60; Process for Establishing Commodity Inspection Service Rates (Other Than Rice and Grain) and Removal of Specific Fee References\n\nI. INTRODUCTION\nThese comments are submitted regarding the Agricultural Marketing Service's (AMS) proposed rule published at 91 FR 80380 (December 9, 2026). While standardizing fee calculation methodology across USDA-AMS programs offers administrative consistency, the complete removal of fee schedules from the Code of Federal Regulations (CFR) without providing a formal annual public comment procedure for rate revisions undermines transparency for pulse and commodity handlers.\n\nII. PROCEDURAL AND LEGAL CONCERNS\n1. Abbreviated Comment Period: The 30-day public comment period ending January 8, 2027, severely restricts affected small entities from conducting detailed financial analyses during peak holiday office closures.\n2. APA Compliance and Notice Requirements: Removing codified fee tables in favor of website posting removes future fee adjustments from standard APA notice-and-comment procedure under 5 U.S.C. 553. AMS should commit to a minimum 30-day public notice and comment window upon issuing its annual June 1 fee announcements.\n3. Cost Recovery Standard (7 U.S.C. 1622(h)): Under the Agricultural Marketing Act of 1946, fees must cover costs 'as nearly as practicable.' The proposed inclusion of an 'allowance for bad debt rate' and inflation scaling must be accompanied by annual audited financial reports showing actual operational reserve levels to ensure fees do not result in excess reserve accumulation.\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\nAMS should revise proposed 7 CFR 868.90(b) to guarantee public comment opportunities on annual fee determinations. We propose modifying paragraph (b) as follows:\n\n'Sec. 868.90(b) For each fiscal year, starting with 2028, the Administrator will calculate the rates for services using the formulas in this section, publish a notice of proposed annual fees in the Federal Register allowing a 30-day public comment period by June 1, and post final fees on the Service's website prior to their effective date of October 1.'",
+      "sponsors": [
+        {
+          "organization_name": "USA Dry Pea & Lentil Council",
+          "email_contacts": [
+            "info@usadrypeas.org",
+            "policy@usadrypeas.org"
+          ],
+          "reason_for_contact": "Represents dry bean, pea, lentil, and chickpea producers and processors directly impacted by FGIS pulse inspection fee modifications and user fee calculations."
+        },
+        {
+          "organization_name": "U.S. Dry Bean Council",
+          "email_contacts": [
+            "info@usdrybeans.org"
+          ],
+          "reason_for_contact": "Advocates for dry bean exporters and millers who rely on FGIS quality certification and whose export shipping margins are sensitive to fee increases."
+        },
+        {
+          "organization_name": "National Grain and Feed Association (NGFA)",
+          "email_contacts": [
+            "ngfa@ngfa.org",
+            "info@ngfa.org"
+          ],
+          "reason_for_contact": "Represents commercial grain elevators, feed manufacturers, and processed commodity exporters (e.g., flour, DDGS, soybean meal) affected by AMS user fee structures."
+        },
+        {
+          "organization_name": "American Pulse Association",
+          "email_contacts": [
+            "contact@americanpulse.org"
+          ],
+          "reason_for_contact": "Represents the broader pulse industry supply chain, including small merchant wholesalers who require predictable annual inspection costs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2025-0349-0014",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: The Boeing Company Airplanes",
+    "link": "https://www.regulations.gov/document/FAA-2025-0349-0014",
+    "posted_date": "2026-12-09 05:00:00+00:00",
+    "comment_end_date": "2027-01-26T04:59:59Z",
+    "processed_at": "2026-12-10T02:36:39.649658",
+    "ai_data": {
+      "summary_of_main_idea": "This Supplemental Notice of Proposed Rulemaking (SNPRM) expands an Airworthiness Directive (AD) for Boeing 737 series airplanes by adding Model 737-7, 737-10, and 737-8200 aircraft to the applicability scope. The proposed rule mandates the replacement of specific lavatory bifold door latches susceptible to material fatigue failure with an improved latch design within four months. It also prohibits the installation of affected latch part numbers across the covered fleet to prevent passengers from becoming trapped during emergency flight conditions.",
+      "challenges": "The proposed rule exhibits procedural, economic, and operational weaknesses under Administrative Procedure Act (APA) standards. First, the FAA arbitrarily dismissed comments from major air carriers (e.g., American Airlines and United Airlines) requesting a 12-month compliance timeframe to align latch replacement with scheduled C/D heavy maintenance checks. By insisting on a 4-month compliance window without providing probabilistic risk assessments or failure-frequency data justifying the urgency, the FAA creates severe operational disruptions and unscheduled aircraft groundings. Second, expanding applicability to all 737 models without explicitly incorporating a streamlined records-review mechanism forces operators to perform redundant physical inspections across unimpacted aircraft. Finally, the FAA's economic analysis understates full compliance costs by failing to incorporate carrier downtime, lost passenger revenue, and inventory auditing expenses.",
+      "references": [
+        {
+          "title": "Administrative Procedure Act - 5 U.S.C. Section 706 Scope of Review (Arbitrary and Capricious Standard)",
+          "url": "https://www.law.cornell.edu/uscode/text/5/706"
+        },
+        {
+          "title": "FAA Order 8110.103A - Alternative Methods of Compliance (AMOC) and Airworthiness Directives Process",
+          "url": "https://www.faa.gov/regulations_policies/orders_notices/index.cfm/go/document.current/documentnumber/8110.103"
+        },
+        {
+          "title": "Airlines for America Maintenance and Fleet Operations Assessment Guidelines",
+          "url": "https://www.airlines.org/dataset/fleet-maintenance-operations/"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF PUBLIC INTEREST AND AVIATION ADVOCATES ON FAA DOCKET NO. FAA-2025-0349; PROJECT IDENTIFIER AD-2024-00208-T. I. INTRODUCTION: While supporting the FAA's safety objective to address lavatory bifold door latch fatigue on Boeing 737 aircraft (80394-80398), we submit that the proposed 4-month compliance timeframe in paragraph (g) imposes an unjustified operational burden on air carriers without demonstrated safety necessity. II. LEGAL AND TECHNICAL DEFECTS: Under 5 U.S.C. 706 of the Administrative Procedure Act, agency decisions must demonstrate a rational connection between facts found and choices made. The FAA's rejection of airline requests to extend the compliance period to 12 months (80395-80396) lacks quantitative risk data showing that a 4-month window is required to avert immediate safety threats. Imposing a 4-month window forces operators into unscheduled maintenance visits, creating significant flight disruptions. Furthermore, paragraph (g) should explicitly recognize records review as a primary means of verification to prevent unnecessary physical teardowns. III. PROPOSED AMENDMENTS: We propose revising paragraph (g) on page 80397 to read: '(g) Replacement of Lavatory Bifold Door Latch. Within 12 months after the effective date of this AD, or during the next scheduled C-check or D-check, whichever occurs first, perform a records review or visual inspection to verify part numbers, and replace any lavatory bifold door latch having P/N SC1L500031-3/20218-3, SC1L500031-4/20218-4, SC1L500031-5/20218-5/20218-7, or SC1L500031-6/20218-6/20218-8 in accordance with applicable service bulletins.'",
+      "sponsors": [
+        {
+          "organization_name": "Airlines for America (A4A)",
+          "email_contacts": [
+            "regulatory@airlines.org",
+            "operations@airlines.org"
+          ],
+          "reason_for_contact": "A4A represents major U.S. passenger and cargo airlines that will bear the economic burden of unscheduled aircraft groundings and fleet maintenance adjustments."
+        },
+        {
+          "organization_name": "Regional Airline Association (RAA)",
+          "email_contacts": [
+            "govaffairs@raa.org",
+            "technical@raa.org"
+          ],
+          "reason_for_contact": "RAA represents regional carriers that face disproportionate operational constraints when forced to complete unscheduled component modifications outside heavy maintenance cycles."
+        },
+        {
+          "organization_name": "Aeronautical Repair Station Association (ARSA)",
+          "email_contacts": [
+            "arsa@arsa.org",
+            "techops@arsa.org"
+          ],
+          "reason_for_contact": "ARSA represents aircraft repair facilities directly tasked with executing AD requirements, part replacement protocols, and recordkeeping compliance."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-15296-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: Pratt and Whitney Engines",
+    "link": "https://www.regulations.gov/document/FAA-2026-15296-0001",
+    "posted_date": "2026-12-09 05:00:00+00:00",
+    "comment_end_date": "2027-01-26T04:59:59Z",
+    "processed_at": "2026-12-10T02:36:39.649702",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Aviation Administration (FAA) proposes a new Airworthiness Directive (AD) for Pratt & Whitney Model F117-PW-100, PW2037, PW2037M, and PW2040 engines due to shop findings of loose, displaced, or missing HPT 2nd stage blade retaining plate assembly rivets. The rule requires a visual inspection of the retaining plate assembly at the next HPT module exposure and mandates part replacements or additional inspections if defects are found. The proposed regulation aims to prevent thermal degradation of turbine parts, in-flight shutdowns, cabin smoke events, and uncontained engine failure.",
+      "challenges": "The proposed AD presents several legal, scientific, and economic deficiencies under administrative law. First, the compliance trigger relying on the next HPT module exposure lacks a risk-based scientific justification, allowing high-utilization engines with compromised cooling air passages to remain in service without interim non-destructive testing or borescope inspections. Second, the FAA's Regulatory Flexibility Act certification understates the economic burden by omitting fleet disruption costs and declining to estimate the defect frequency for high-cost on-condition part replacements exceeding $600,000 per engine. Third, the agency's heavy reliance on proprietary Pratt & Whitney service bulletins without publishing core engineering thermal analysis in the public docket impairs public participation under Administrative Procedure Act 5 U.S.C. 553.",
+      "references": [
+        {
+          "title": "Administrative Procedure Act, 5 U.S.C. Section 553: Rulemaking Procedural Requirements and Public Docket Transparency",
+          "url": "https://www.law.cornell.edu/uscode/text/5/553"
+        },
+        {
+          "title": "FAA Airworthiness Directives and Incorporation by Reference Policies",
+          "url": "https://www.faa.gov/aircraft/safety/airw_info/directives"
+        },
+        {
+          "title": "ASME Journal of Engineering for Gas Turbines and Power: Thermal Fatigue and Cooling Air Integrity in Gas Turbine Components",
+          "url": "https://asmedigitalcollection.asme.org/gasturbinespower"
+        },
+        {
+          "title": "Government Accountability Office (GAO): Aviation Safety - FAA Economic Analysis and Transparency in Regulatory Directives",
+          "url": "https://www.gao.gov/products/gao-20-89"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND OPERATORS ON FAA DOCKET NO. FAA-2026-15296; PROJECT IDENTIFIER AD-2026-00449-E (14 CFR PART 39).\n\nI. SPECIFIC SECTION CITATIONS\nThese comments specifically address the compliance threshold in Paragraph (h)(1) (Page 80400), the economic evaluation (Pages 80399-80400), and the Material Incorporated by Reference in Paragraph (k) (Page 80401).\n\nII. RATIONALE FOR REQUESTED CHANGES\n1. Risk Exposure from Delayed Inspections: Paragraph (h)(1) defers visual inspections until the 'next HPT module exposure.' Because shop visit intervals for commercial Boeing 757 freighters and military C-17 transports can span thousands of flight cycles, engines exhibiting displaced rivets and obstructed cooling airflow face continuous thermal distress. Deferring inspection without an interim borescope requirement exposes operators to elevated risks of uncontained blade failure prior to scheduled overhaul.\n2. Incomplete Economic Assessment: The FAA estimates baseline inspection labor at $680 per engine but fails to model the cumulative economic impact of required on-condition part replacements (such as HPT 2nd stage hubs at $657,660 per unit). The agency must provide a probabilistic impact estimate to satisfy Executive Order 12866 and Regulatory Flexibility Act standards.\n3. Public Docket Transparency: Essential technical data in Pratt & Whitney Service Bulletins PW2000 72-783 and PWF117 72-439 should be summarized in the public docket to enable full technical evaluation by independent experts.\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\nReframe Paragraph (h)(1) to read as follows:\n'(h)(1) Inspections and Compliance Schedule: (i) Within 500 flight cycles after the effective date of this AD, perform an in-situ borescope inspection of the HPT 2nd stage blade retaining plate assembly for missing, displaced, or loose rivets and plugs. (ii) At the next HPT module exposure, or within 2,500 flight cycles after the effective date of this AD, whichever occurs first, perform a detailed visual inspection of the HPT 2nd stage blade retaining plate assembly in accordance with paragraph 2.A. of PW SB PW2000 72-783 or PW SB PWF117 72-439, as applicable.'",
+      "sponsors": [
+        {
+          "organization_name": "Cargo Airline Association",
+          "email_contacts": [
+            "info@cargoair.org",
+            "regulatory@cargoair.org"
+          ],
+          "reason_for_contact": "Represents major air cargo carriers operating PW2000-powered Boeing 757 fleets who face severe financial and operational disruptions from unscheduled engine maintenance."
+        },
+        {
+          "organization_name": "National Air Carrier Association",
+          "email_contacts": [
+            "info@naca.cc",
+            "governmentaffairs@naca.cc"
+          ],
+          "reason_for_contact": "Advocates for passenger and charter carriers requiring realistic compliance schedules and standardized AMOC pathways to prevent fleet grounding."
+        },
+        {
+          "organization_name": "Airlines for America",
+          "email_contacts": [
+            "a4a@airlines.org",
+            "safety@airlines.org"
+          ],
+          "reason_for_contact": "Major airline industry association positioned to challenge regulatory economic underestimations and push for transparent FAA technical dockets."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-15294-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: Bombardier, Inc., Airplanes",
+    "link": "https://www.regulations.gov/document/FAA-2026-15294-0001",
+    "posted_date": "2026-12-09 05:00:00+00:00",
+    "comment_end_date": "2027-01-26T04:59:59Z",
+    "processed_at": "2026-12-10T02:36:39.649757",
+    "ai_data": {
+      "summary_of_main_idea": "The FAA proposes to supersede Airworthiness Directives (AD) 2017-14-15 and 2019-03-22 for certain Bombardier Model BD-700-1A10 and BD-700-1A11 airplanes to address identified unsafe conditions related to control cable tension and nose landing gear actuator pin shearing. The proposed rule mandates revising operator maintenance or inspection programs to incorporate new or more restrictive airworthiness limitations based on updated Time Limits/Maintenance Checks (TLMC) manuals. Additionally, the rule consolidates and terminates overlapping requirements from several previous ADs to streamline maintenance program tracking.",
+      "challenges": "The proposed rule exhibits several regulatory, economic, and administrative defects: First, the economic evaluation understates compliance burdens by relying on a flat 90 work-hour per-operator estimate ($7,650 per operator) while omitting aircraft downtime costs and individual aircraft record audits across 912 registered U.S. aircraft. Second, the reliance on proprietary Bombardier TLMC manuals incorporated by reference under 1 CFR Part 51 places technical compliance specifications behind manufacturer paywalls/portals, raising Administrative Procedure Act (5 U.S.C. 553) public notice concerns. Third, the rule forces operators of previously modified or altered aircraft to seek individual Alternative Methods of Compliance (AMOCs) under paragraph (s)(1) due to potential conflicts with 14 CFR 91.403(c), creating an administrative bottleneck without providing streamlined validation pathways.",
+      "references": [
+        {
+          "title": "Administrative Conference of the United States Recommendation 2011-5: Incorporation by Reference in Federal Regulation",
+          "url": "https://www.acus.gov/recommendation/incorporation-reference"
+        },
+        {
+          "title": "Government Accountability Office Report: Aviation Safety - FAA Should Improve Its Regulatory Impact Analysis Procedures (GAO-08-400)",
+          "url": "https://www.gao.gov/products/gao-08-400"
+        },
+        {
+          "title": "Harvard Law Review: Public Access to Incorporated Standards in Administrative Law",
+          "url": "https://harvardlawreview.org/print/vol-134/public-standards-and-incorporation-by-reference/"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND OPERATORS ON FAA DOCKET NO. FAA-2026-15294; PROJECT IDENTIFIER MCAI-2025-00034-T\n\nI. INTRODUCTION\nWe respectfully submit these comments on the Federal Aviation Administration's (FAA) Notice of Proposed Rulemaking (NPRM) published at 91 FR 80383 (December 9, 2026), regarding Airworthiness Directives for Bombardier, Inc., Model BD-700-1A10 and BD-700-1A11 airplanes.\n\nII. PROCEDURAL AND ECONOMIC DEFECTS\n1. Omission of Aircraft Downtime and Fleet Cost Impacts (91 FR 80387): The FAA estimates a cost of $7,650 per operator (90 work-hours at $85/hour). However, this evaluation ignores the actual operational disruption and labor required for physical aircraft inspection audits across 912 registered aircraft, particularly where STC modifications require evaluation against new TLMC revisions.\n2. Access to Incorporated Materials under 1 CFR Part 51 (91 FR 80385): The proposed AD relies heavily on Bombardier TLMC Revision documents (e.g., Publication No. BD-700 TLMC Revision 35). Requiring adherence to documents hosted on restricted proprietary portals ('https://my.bombardier.com/') limits transparent public review during the rulemaking comment period under 5 U.S.C. 553.\n3. AMOC Administrative Bottlenecks for Modified Aircraft (91 FR 80387): The NPRM acknowledges that operators with modified or altered aircraft under 14 CFR 91.403(c) must request individual AMOC approvals. Requiring hundreds of individualized AMOC submissions without standardized evaluation criteria introduces significant delays and potential grounding of compliant aircraft.\n\nIII. PROPOSED ALTERNATIVE WORDING\nWe propose revising paragraph (o) and paragraph (s)(1) as follows:\n- Paragraph (o): 'Within 90 days [instead of 30 days] after the effective date of this AD, revise the existing maintenance or inspection program...'\n- Paragraph (s)(1): 'The FAA shall establish a streamlined global AMOC process for airplanes equipped with standard supplemental type certificates (STCs) or common alterations that do not impair access to or inspection of the components listed in the applicable TLMC manuals.'\n\nIV. CONCLUSION\nThe FAA should extend the compliance implementation timeframe to 90 days, provide open public access to IBR documents in the public docket, and institute standardized AMOC pathways prior to issuing the Final Rule.",
+      "sponsors": [
+        {
+          "organization_name": "National Business Aviation Association (NBAA)",
+          "email_contacts": [
+            "ops@nbaa.org",
+            "info@nbaa.org"
+          ],
+          "reason_for_contact": "Represents business aircraft operators using Bombardier Global series aircraft affected by TLMC manual revisions and AMOC administrative burdens."
+        },
+        {
+          "organization_name": "Aircraft Electronics Association (AEA)",
+          "email_contacts": [
+            "info@aea.net",
+            "govaffairs@aea.net"
+          ],
+          "reason_for_contact": "Advocates for repair stations and maintenance facilities executing mandatory maintenance program revisions and alterations on business jet fleets."
+        },
+        {
+          "organization_name": "General Aviation Manufacturers Association (GAMA)",
+          "email_contacts": [
+            "info@gama.aero",
+            "policy@gama.aero"
+          ],
+          "reason_for_contact": "Engages on airworthiness regulatory standards, safety policy, and smooth harmonization between Transport Canada MCAI and FAA rules."
+        }
+      ]
+    }
+  },
+  {
     "id": "NOAA-NMFS-2026-2542-0008",
     "agency": "NOAA",
     "title": "Fisheries of the Exclusive Economic Zone off Alaska: FMPs for Groundfish of the Bering Sea and Aleutian Islands Management Area and the Groundfish Fisheries of the Gulf of Alaska; Small Sablefish Release",
