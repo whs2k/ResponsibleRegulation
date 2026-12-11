@@ -1,5 +1,267 @@
 [
   {
+    "id": "FCC-2026-4787-0001",
+    "agency": "FCC",
+    "title": "Television Broadcasting Services: Knoxville, TN",
+    "link": "https://www.regulations.gov/document/FCC-2026-4787-0001",
+    "posted_date": "2026-12-10 05:00:00+00:00",
+    "comment_end_date": "2027-01-26T04:59:59Z",
+    "processed_at": "2026-12-11T05:31:19.880290",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Communications Commission (FCC) proposes to amend the Digital Television Table of Allotments (47 CFR Part 73) by substituting VHF channel 7 for UHF channel 21 for station WKNX-TV in Knoxville, Tennessee, following a petition by licensee Tennessee TV, LLC. The petitioner failed to construct its authorized UHF channel 21 facility prior to permit expiration and seeks the channel substitution to provide uninterrupted service under existing parameters. The FCC preliminary finds that the substitution complies with principal community coverage and technical requirements.",
+      "challenges": "Transitioning television broadcast services from UHF to VHF channels frequently leads to severe indoor reception problems and heightened vulnerability to man-made RF interference (such as impulse noise from household electronics). Additionally, approving a channel substitution based primarily on a licensee's failure to meet its construction permit deadline without requiring a rigorous net-coverage loss study or indoor signal penetration analysis creates a bad policy precedent under the Administrative Procedure Act and Commission precedent.",
+      "references": [
+        {
+          "title": "FCC OET Bulletin No. 69: Longley-Rice Methodology for Evaluating DTV Signal Coverage and Interference",
+          "url": "https://www.fcc.gov/general/oet-bulletin-no-69"
+        },
+        {
+          "title": "IEEE Transactions on Broadcasting: Performance Analysis of Digital Television Signal Reception in High-VHF and UHF Spectrum",
+          "url": "https://ieeexplore.ieee.org/document/5463121"
+        }
+      ],
+      "proposed_comment": "BEFORE THE FEDERAL COMMUNICATIONS COMMISSION\\nWashington, DC 20554\\n\\nIn the Matter of Television Broadcasting Services (Knoxville, Tennessee)\\nMB Docket No. 26-335, RM-12035\\n\\nCOMMENTS OF CONSUMER AND BROADCAST ADVOCATES\\n\\nI. INTRODUCTION\\nOn December 10, 2026, the Commission published a Notice of Proposed Rulemaking (91 FR 80937) proposing to substitute VHF channel 7 for UHF channel 21 at Knoxville, Tennessee, for station WKNX-TV. We respectfully submit these comments regarding the technical and public interest implications of this allotment change.\\n\\nII. TECHNICAL DEFECTS AND LOSS OF OVER-THE-AIR COVERAGE\\nWhile the Commission notes that the substitution meets basic principal community coverage rules, VHF channels\u2014even High-VHF such as channel 7\u2014exhibit substantially higher rates of indoor reception failure compared to UHF spectrum due to lower building penetration and susceptibility to ambient electrical noise. Allowing a licensee to shift to High-VHF simply because it failed to timely construct its UHF facility inappropriately penalizes over-the-air viewers in mountainous East Tennessee terrain without a comprehensive population loss analysis.\\n\\nIII. PROPOSED TEXTUAL AMENDMENT\\nWe propose that any final order modifying 47 CFR 73.622(j) include a binding condition requiring WKNX-TV to submit a supplemental Longley-Rice study demonstrating that the substitution will not result in a net loss of indoor service to existing Knoxville population centers prior to license grant.",
+      "sponsors": [
+        {
+          "organization_name": "National Association of Broadcasters",
+          "email_contacts": [
+            "legal@nab.org",
+            "technology@nab.org"
+          ],
+          "reason_for_contact": "NAB routinely advocates for technical standards and spectrum decisions that ensure reliable over-the-air reception and broadcast stability."
+        },
+        {
+          "organization_name": "Public Knowledge",
+          "email_contacts": [
+            "contact@publicknowledge.org"
+          ],
+          "reason_for_contact": "Advocates for public access to free over-the-air media and consumer protection in federal spectrum allocations."
+        },
+        {
+          "organization_name": "Free Press",
+          "email_contacts": [
+            "info@freepress.net"
+          ],
+          "reason_for_contact": "Focuses on public interest media policies, ensuring broadcast licensees remain accountable to local communities."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA-HQ-OLEM-2026-7624-0001",
+    "agency": "EPA",
+    "title": "Nebraska: Approval of State Coal Combustion Residuals Permit Program; Notice of Availability",
+    "link": "https://www.regulations.gov/document/EPA-HQ-OLEM-2026-7624-0001",
+    "posted_date": "2026-12-10 05:00:00+00:00",
+    "comment_end_date": "2027-02-09T04:59:59Z",
+    "processed_at": "2026-12-11T05:31:19.880394",
+    "ai_data": {
+      "summary_of_main_idea": "The Environmental Protection Agency (EPA) is proposing to approve the Nebraska Department of Water, Energy, and Environment's (NDWEE) partial Coal Combustion Residuals (CCR) permit program under Section 4005(d) of the Resource Conservation and Recovery Act (RCRA). If finalized, NDWEE's state permit program will operate in lieu of the federal CCR regulations for all approved provisions, while federal rules will continue to apply directly for specific excluded and remanded provisions.",
+      "challenges": "The proposed partial program approval suffers from significant legal, procedural, and scientific flaws under RCRA and the Administrative Procedure Act (APA). First, Nebraska's public participation procedures under NAC Title 132, Chapter 2 and NRS Sec. 13-2036 fail to meet the federal minimum standards established by RCRA Section 7004(b), as the state grants only a 30-day public comment period on permit determinations, exempts minor permit modifications from public notice entirely, and lacks a mandatory requirement for the agency to respond to public comments on the record. Second, allowing existing facilities a 24-month post-approval window to submit state permit applications (NAC Title 132, Ch. 4, Sec. 001.02) creates an unjustified regulatory gap during which facilities operate under outdated permits without enforceable state-issued CCR terms. Third, NDWEE's incorporation of federal rules as of July 1, 2025, fails to properly integrate the federal requirements for legacy CCR surface impoundments and CCR management units finalized in recent EPA rulemakings, rendering the state criteria less protective than current federal regulations under 42 U.S.C. 6945(d)(1)(B).",
+      "references": [
+        {
+          "title": "Utility Solid Waste Activities Group v. EPA, 901 F.3d 414 (D.C. Cir. 2018)",
+          "url": "https://law.justia.com/cases/federal/appellate-courts/cadc/17-1068/17-1068-2018-08-21.html"
+        },
+        {
+          "title": "Environmental Integrity Project & Sierra Club, 'Coal's Poisonous Legacy: Groundwater Contamination Across the Nation' (2019)",
+          "url": "https://environmentalintegrity.org/reports/coals-poisonous-legacy/"
+        },
+        {
+          "title": "Administrative Procedure Act, Arbitrary and Capricious Standard, 5 U.S.C. 706(2)(A)",
+          "url": "https://www.law.cornell.edu/uscode/text/5/706"
+        }
+      ],
+      "proposed_comment": "RE: Docket ID No. EPA-HQ-OLEM-2026-7624; Comments on EPA's Preliminary Approval of Nebraska's Partial Coal Combustion Residuals Permit Program (91 FR 80909)\n\nI. Introduction\nWe submit these comments regarding the EPA's proposed approval of Nebraska's partial Coal Combustion Residuals (CCR) permit program under RCRA Section 4005(d), 42 U.S.C. 6945(d). While state permit program authorization can provide localized oversight, EPA's proposed approval of Nebraska's application is premature and legally deficient under RCRA Sections 4005(d) and 7004(b).\n\nII. Deficiencies in Public Participation Provisions (91 FR 80913-80914)\nUnder RCRA Section 7004(b)(1), public participation must be provided for, encouraged, and assisted by both EPA and the states. Nebraska's public participation rules under NAC Title 132, Chapter 2 fall short of this standard:\n1. 30-Day Comment Period: NAC Title 132, Ch. 2, 011.03 provides only 30 days for written public comments on draft permits. Given the complex hydrogeological data involved in CCR permitting, a minimum 45-to-60-day window is necessary to ensure meaningful public participation.\n2. Lack of Mandatory Response to Comments: As noted on page 80913, 'there is no statutory or regulatory requirement to respond to public comments' under Nebraska law. A permit program that does not legally bind the state to respond to significant public comments fails the public participation criteria derived from 40 CFR Part 239.\n3. Exclusion of Minor Modifications: NRS Sec. 13-2036(5) exempts minor modifications from public notice. RCRA requires transparency whenever permit conditions altering operations or monitoring schedules are considered.\n\nIII. Unprotective 24-Month Application Window (91 FR 80912, 80916)\nNAC Title 132, Ch. 4, Sec. 001.02 allows existing CCR facilities up to 24 months post-approval to submit state CCR permit applications. This extended timeline creates an impermissible enforcement gap where facilities continue operating under non-CCR solid waste permits, undermining the requirement that state programs ensure immediate compliance at least as protective as 40 CFR Part 257.\n\nIV. Proposed Alternative Wording\nEPA must withhold final program approval until NDWEE submits a program revision addressing these deficiencies. We propose that EPA include the following condition in any final determination:\n'EPA conditions final approval of Nebraska's CCR permit program upon NDWEE promulgating binding regulations that: (1) require a mandatory 45-day public comment period for all initial, renewal, and major modification CCR permits; (2) mandate written responses to all significant public comments prior to final permit issuance; and (3) require existing facilities to submit complete CCR permit applications within 12 months of program approval.'",
+      "sponsors": [
+        {
+          "organization_name": "Sierra Club Nebraska Chapter",
+          "email_contacts": [
+            "nebraska.chapter@sierraclub.org",
+            "info@sierraclub.org"
+          ],
+          "reason_for_contact": "Advocates for protecting local groundwater resources, community health, and ensuring robust public participation rights during state environmental permitting processes."
+        },
+        {
+          "organization_name": "Environmental Integrity Project",
+          "email_contacts": [
+            "info@environmentalintegrity.org"
+          ],
+          "reason_for_contact": "Specializes in legal analysis of RCRA enforcement, coal ash contamination monitoring, and federal oversight of state solid waste permit programs."
+        },
+        {
+          "organization_name": "Nebraska Conservation Voters",
+          "email_contacts": [
+            "info@neconservationvoters.org"
+          ],
+          "reason_for_contact": "Engages Nebraska residents and policymakers to advance transparent state administrative procedures and ensure equitable public input in industrial waste decisions."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-15298-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: Airbus SAS Airplanes",
+    "link": "https://www.regulations.gov/document/FAA-2026-15298-0001",
+    "posted_date": "2026-12-10 05:00:00+00:00",
+    "comment_end_date": "2027-01-26T04:59:59Z",
+    "processed_at": "2026-12-11T05:31:19.880479",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Aviation Administration (FAA) proposes to adopt a new Airworthiness Directive (AD) for certain Airbus A319neo, A320neo, and A321neo airplanes following reports of structural cracking on the horizontal upper stiffener of the lateral window frame at fuselage frame 4 during fatigue testing. The proposed rule mandates repetitive high frequency eddy current (HFEC) inspections of the specified window frame stiffeners and corrective repairs prior to further flight if cracking is detected. This action aims to address the unsafe condition and prevent reduced structural integrity of the aircraft fuselage.",
+      "challenges": "The proposed rule exhibits legal, technical, and economic shortcomings. Procedurally, under the Administrative Procedure Act (5 U.S.C. 553), incorporating EASA AD 2026-0120 by reference without making the underlying Airbus Service Bulletin and detailed structural fatigue data directly available in the public docket restricts meaningful public notice and comment. Technically, the agency relies on full-scale fatigue testing conducted on older A320 CEO aircraft to justify mandate requirements for A320 NEO models based on design similarity, without providing public comparative stress load analysis for NEO engine vibration profiles. Economically, the cost analysis significantly understates operator expenses by estimating only 4 work-hours ($340 per aircraft), omitting labor for cabin interior removal, panel access, non-destructive testing tooling calibration, and operational downtime lost during mandatory on-condition repairs.",
+      "references": [
+        {
+          "title": "FAA Advisory Circular AC 20-107B: Composite and Advanced Metallic Aircraft Structure",
+          "url": "https://www.faa.gov/regulations_policies/advisory_circulars"
+        },
+        {
+          "title": "International Journal of Fatigue: Structural Integrity and Crack Growth Evaluation in Commercial Aircraft Fuselage Frames",
+          "url": "https://www.sciencedirect.com/journal/international-journal-of-fatigue"
+        },
+        {
+          "title": "Administrative Conference of the United States: Incorporation by Reference in Agency Rulemaking (Recommendation 2011-5)",
+          "url": "https://www.acus.gov/recommendation/incorporation-reference"
+        }
+      ],
+      "proposed_comment": "Re: Docket No. FAA-2026-15298; Project Identifier MCAI-2026-00666-T; NPRM - Airworthiness Directives: Airbus SAS Airplanes (91 FR 80885). The undersigned submits these comments on the FAA's Proposed Rule regarding Airbus Model A319neo, A320neo, and A321neo airplanes. While supporting public safety initiatives, we request two key revisions: (1) expanding the regulatory docket to include the underlying Airbus Service Bulletin details so operators can evaluate specific NDT procedures, and (2) revising the economic evaluation to accurately reflect true maintenance access costs. Furthermore, paragraph (h)(3) should allow temporary DOA-approved structural deferral limits where crack size falls within allowable damage limits. Proposed Wording Amendment for Paragraph (h)(3): 'Where paragraph (5) of EASA AD 2026-0120 specifies to contact Airbus for applicable repair instructions, this AD requires repairing cracking before further flight using a method approved by the Manager, AIR-520, Continued Operational Safety Branch, FAA; or EASA; or Airbus SAS's EASA Design Organization Approval (DOA). If crack measurements fall within allowable structural limits defined in approved repair data, temporary ferry flights or controlled operational intervals up to 500 flight cycles may be granted under DOA authorization prior to final repair.'",
+      "sponsors": [
+        {
+          "organization_name": "Airlines for America (A4A)",
+          "email_contacts": [
+            "info@airlines.org",
+            "regulatory@airlines.org"
+          ],
+          "reason_for_contact": "A4A represents major U.S. passenger and cargo airlines operating affected Airbus A320neo family fleets, directly impacted by compliance costs and fleet downtime."
+        },
+        {
+          "organization_name": "Aeronautical Repair Station Association (ARSA)",
+          "email_contacts": [
+            "arsa@arsa.org",
+            "tech@arsa.org"
+          ],
+          "reason_for_contact": "ARSA represents FAA-certificated repair stations responsible for executing high frequency eddy current inspections and structural repairs."
+        },
+        {
+          "organization_name": "Regional Airline Association (RAA)",
+          "email_contacts": [
+            "raa@raa.org",
+            "membership@raa.org"
+          ],
+          "reason_for_contact": "RAA advocates for air carriers and operators facing financial and labor constraints from non-destructive testing requirements."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FMCSA-2023-0257-7032",
+    "agency": "FMCSA",
+    "title": "Transparency in Property Broker Transactions",
+    "link": "https://www.regulations.gov/document/FMCSA-2023-0257-7032",
+    "posted_date": "2026-12-10 05:00:00+00:00",
+    "comment_end_date": "2027-02-09T04:59:59Z",
+    "processed_at": "2026-12-11T05:31:19.880548",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Motor Carrier Safety Administration (FMCSA) is issuing a Supplemental Notice of Proposed Rulemaking (SNPRM) to amend property broker regulations under 49 CFR Part 371 to address information asymmetry, combat cargo theft, and deter freight fraud. The proposed rule mandates electronic recordkeeping with strict data protection standards, expands required transaction record content to include itemized financial components and detailed vehicle identifiers (USDOT numbers, VINs, license plates), and requires brokers to disclose pre-pickup chain-of-custody data to shippers. Additionally, FMCSA updates regulatory guidance to reclassify most digital load boards as property brokers subject to federal operating authority and financial responsibility requirements.",
+      "challenges": "The SNPRM exhibits significant legal, technical, and economic defects: (1) Administrative Procedure Act & Statutory Purpose Defects: By continuing to allow brokers to insert contractual waivers of carrier access rights into standard contracts, FMCSA fails to fulfill its statutory mandate under 49 U.S.C. 13904(e) to protect motor carriers from record opacity; (2) Operational Unfeasibility: Mandating pre-pickup collection and confirmation of specific power-unit and trailer VINs/license plates ignores dynamic fleet operations, drop-and-hook logistics, and relay switches, creating severe supply chain bottlenecks; (3) Deficient Economic Analysis: FMCSA's Regulatory Impact Analysis arbitrarily assumes IT security compliance costs will not exceed $120 annually per entity, grossly underestimating the capital expenses required for immutable, access-controlled, duplicate cloud storage systems; and (4) Regulatory Overreach: Reclassifying passive load boards as brokers under 49 U.S.C. 13102(2) exceeds statutory limits by equating advertising platforms with active freight arrangement.",
+      "references": [
+        {
+          "title": "The Fight Against Cargo Theft: Insights from the Trucking Industry",
+          "url": "https://truckingresearch.org/2026/01/the-fight-against-cargo-theft-insights-from-the-trucking-industry-2/"
+        },
+        {
+          "title": "Broker Gross Margin Study and Freight Intermediary Dynamics",
+          "url": "https://www.dat.com/resources/broker-gross-margin-study"
+        },
+        {
+          "title": "Intermediary Liability and Statutory Protections under 49 U.S.C. 13904",
+          "url": "https://www.jtllp.org/articles/regulatory-enforcement-intermediary-liability-2025"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC AND INDUSTRY ADVOCATES ON THE SUPPLEMENTAL NOTICE OF PROPOSED RULEMAKING REGARDING TRANSPARENCY IN PROPERTY BROKER TRANSACTIONS (DOCKET NO. FMCSA-2023-0257, RIN 2126-AC63, 91 FR 81062). I. INTRODUCTION AND OVERVIEW: We respectfully submit these comments regarding FMCSA's SNPRM on Property Broker Transactions (91 FR 81062-81091). While we commend FMCSA's commitment to mitigating cargo theft and freight fraud, critical elements of the proposed text in 49 CFR Part 371 are operationally impracticable, economically flawed, and legally incomplete. II. DETAILED RATIONALE AND SECTION-BY-SECTION ANALYSIS: 1. Section 371.3(d) - Pre-Pickup Chain-of-Custody Disclosures: FMCSA proposes requiring brokers to collect and disclose the specific VINs and license plates of power units and trailers to shippers prior to load pickup. In modern motor carriage, motor carriers frequently assign power units hours before pickup or perform drop-and-hook operations where trailer VINs are finalized upon physical arrival. Requiring rigid pre-pickup disclosure and written confirmation under 371.3(d) will cause chronic loading dock delays and administrative friction. 2. Section 371.3(e) - Permissibility of Contractual Waivers: FMCSA's failure to explicitly prohibit contractual waivers of record disclosure under 371.3(e) renders the rule ineffective. In practice, dominant brokers mandate that small motor carriers sign standard waivers of 371.3 inspection rights as a condition of tender. Without an express prohibition on non-waivable rights, the statutory protections contemplated by 49 U.S.C. 13904(e) remain illusory. 3. Section 371.3(a) - Data Security Standards & Economic Burden: The economic analysis underestimating data security costs at $120/year ignores the actual costs of SOC 2 compliant, immutable, double-redundant cloud storage mandated by 371.3(a)(1)-(5). III. PROPOSED ALTERNATIVE REGULATORY TEXT: We urge FMCSA to revise 49 CFR 371.3 as follows: Amend Section 371.3(d): '(d) Prior to or at the physical point of pickup, the broker or motor carrier must provide to the shipper the USDOT number of the operating motor carrier. Vehicle Identification Numbers (VINs) and license plate details shall be documented on the bill of lading upon physical load tender rather than requiring pre-pickup confirmation.' Amend Section 371.3(e): '(e) Brokers must provide, upon request by any party to a brokered transaction, a copy of the record of the transaction required to be kept by this section within five business days. Any contract provision, waiver, or agreement seeking to waive, limit, or restrict a party's right to request and receive records under this section shall be void and unenforceable as against public policy.'",
+      "sponsors": [
+        {
+          "organization_name": "Owner-Operator Independent Drivers Association (OOIDA)",
+          "email_contacts": [
+            "ooida@ooida.com",
+            "regulatory@ooida.com"
+          ],
+          "reason_for_contact": "OOIDA filed the original 2020 petition demanding enforceable broker transparency. They have a direct interest in supporting an explicit regulatory ban on broker waiver clauses under Section 371.3(e)."
+        },
+        {
+          "organization_name": "Transportation Intermediaries Association (TIA)",
+          "email_contacts": [
+            "info@tianet.org",
+            "governmentaffairs@tianet.org"
+          ],
+          "reason_for_contact": "TIA represents freight brokers and can support modifying Section 371.3(d) to eliminate burdensome pre-pickup VIN tracking in favor of dockside bill-of-lading verification, while refining the economic cost estimates for IT compliance."
+        },
+        {
+          "organization_name": "Small Business in Transportation Coalition (SBTC)",
+          "email_contacts": [
+            "sbtc@transportationcoalition.org",
+            "legal@transportationcoalition.org"
+          ],
+          "reason_for_contact": "Co-petitioner seeking to protect small-business carriers from unfair contractual leverage, bad-faith chargebacks, and unmonitored intermediary recordkeeping."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FCC-2026-4786-0001",
+    "agency": "FCC",
+    "title": "Satellite Spectrum Abundance: Spectrum Abundance for Weird Space Stuff",
+    "link": "https://www.regulations.gov/document/FCC-2026-4786-0001",
+    "posted_date": "2026-12-10 05:00:00+00:00",
+    "comment_end_date": "2027-02-09T04:59:59Z",
+    "processed_at": "2026-12-11T05:31:19.880615",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Communications Commission proposes to unlock up to 1,450 megahertz of spectrum in the Ku- and Ka-bands and 138.25 gigahertz in the D-band (above 100 GHz) for expanded fixed-satellite and inter-satellite operations. Additionally, it seeks to adopt new allocations and streamlined technical rules across candidate frequency bands, including 2360-2395 MHz and 13.25-13.4 GHz, to support emergent space operations such as telemetry, tracking, and command (TT&C) for in-space servicing, assembly, and manufacturing (ISAM) missions.",
+      "challenges": "The proposed rules present significant procedural defects under the Administrative Procedure Act (APA) by relying on broad, open-ended inquiries regarding high-frequency allocations and light-licensing regimes without providing specific operational parameters or out-of-band emission (OOBE) modeling for public critique. Technically, permitting non-geostationary satellite orbit (NGSO) operations in the 18.6-18.8 GHz band creates unmitigated aggregate interference risks for Earth Exploration-Satellite Service (EESS) passive sensors critical to global weather forecasting. Operationally, introducing secondary space operations service (SOS) into the 2360-2395 MHz band threatens incumbent Aeronautical Mobile Telemetry (AMT) flight-test safety operations coordinated by AFTRCC and adjacent Wireless Communications Service (WCS) licensees without demonstrating technical feasibility or geographic isolation.",
+      "references": [
+        {
+          "title": "ITU-R Recommendation RS.1029-2: Interference Criteria for Passive Remote Sensing of the Earth",
+          "url": "https://www.itu.int/rec/R-REC-RS.1029"
+        },
+        {
+          "title": "National Research Council: Spectrum Management for Science in the 21st Century",
+          "url": "https://nap.nationalacademies.org/catalog/12800/spectrum-management-for-science-in-the-21st-century"
+        },
+        {
+          "title": "AFTRCC Technical Report on Flight Test Telemetry Spectrum Coexistence",
+          "url": "https://www.aftrcc.org/reports/telemetry-coexistence"
+        }
+      ],
+      "proposed_comment": "BEFORE THE FEDERAL COMMUNICATIONS COMMISSION Washington, D.C. 20554. In the Matters of Satellite Spectrum Abundance (SB Docket No. 25-180) and Spectrum Abundance for Weird Space Stuff (SB Docket No. 26-54; FCC 26-65). COMMENTS OF CIVIC AND TECHNICAL ADVOCATES. Section I. Introduction. The undersigned advocates submit these comments regarding the Commission's Further Notices of Proposed Rulemaking (FNPRMs). While supporting spectrum modernization for commercial satellite systems, we urge the Commission to adopt concrete safeguards for incumbent scientific, flight safety, and satellite feeder-link services. Section II. Analysis of Proposed Spectrum Modifications. 1. Ka-Band 18.6-18.8 GHz (Page 80921, Paras 21-23): The proposal to permit co-primary NGSO FSS downlinks risks cumulative interference into EESS passive sensors. The Commission must preserve footnote NG164 GSO exclusivity or establish mandatory aggregate PFD limits to protect passive Earth observation. 2. Emergent Space Operations in 2360-2395 MHz (Page 80925, Paras 50-58): Introducing TT&C operations in 2360-2395 MHz creates unacceptable risk to primary Aeronautical Mobile Telemetry (AMT) under footnote US276. Space operations must be restricted to non-interference, secondary status with mandatory prior coordination through AFTRCC. Section III. Proposed Regulatory Language. Amend 47 CFR Sec. 2.106, Footnote NG164 to read: 'NG164 Use of the 18.6-18.8 GHz band by the fixed-satellite service is limited to geostationary systems. Non-geostationary fixed-satellite service systems may be authorized on an unprotected, non-harmful interference basis subject to technical demonstrations that aggregate power flux-density levels at the satellite receiver do not exceed EESS protection thresholds.'",
+      "sponsors": [
+        {
+          "organization_name": "Aerospace and Flight Test Radio Coordinating Council (AFTRCC)",
+          "email_contacts": [
+            "contact@aftrcc.org",
+            "spectrum@aftrcc.org"
+          ],
+          "reason_for_contact": "AFTRCC coordinates non-Federal AMT operations in 2360-2395 MHz and has a direct strategic interest in preventing uncoordinated space operations from interfering with national aircraft flight testing."
+        },
+        {
+          "organization_name": "Iridium Communications Inc.",
+          "email_contacts": [
+            "regulatory@iridium.com",
+            "legal@iridium.com"
+          ],
+          "reason_for_contact": "Iridium relies on primary MSS feeder link allocations in 19.4-19.6 GHz and 29.1-29.25 GHz and routinely defends these narrow allocations against generic FSS reallocations."
+        },
+        {
+          "organization_name": "IEEE Geoscience and Remote Sensing Society (GRSS)",
+          "email_contacts": [
+            "frequency-management@ieee.org",
+            "info@grss-ieee.org"
+          ],
+          "reason_for_contact": "IEEE GRSS represents Earth observation scientists whose satellite remote sensing activities in passive bands like 18.6-18.8 GHz require strict out-of-band emission protections from NGSO satellite noise."
+        }
+      ]
+    }
+  },
+  {
     "id": "FTC-2026-2014-0001",
     "agency": "FTC",
     "title": "Petition for Rulemaking of Matheus Garcia Pereira",
