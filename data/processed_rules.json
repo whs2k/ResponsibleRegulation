@@ -1,5 +1,282 @@
 [
   {
+    "id": "FCC-2026-4819-0001",
+    "agency": "FCC",
+    "title": "Eliminating Accessibility Barriers",
+    "link": "https://www.regulations.gov/document/FCC-2026-4819-0001",
+    "posted_date": "2026-12-11 05:00:00+00:00",
+    "comment_end_date": "2027-02-10T04:59:59Z",
+    "processed_at": "2026-12-12T05:22:11.964248",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Communications Commission (FCC) proposes to modernize its communications accessibility rules under 47 CFR Parts 6, 7, and 14 to ensure they are technology-neutral, reflect current marketplace realities, and facilitate innovation. The NPRM proposes streamlining legacy requirements by removing redundant definitions, deleting non-mandatory product design and training provisions to relocate them as informal website guidance, and soliciting public input on emerging accessibility barriers including multi-factor authentication (MFA), interoperability, and feature locking on multipurpose devices.",
+      "challenges": "The proposed rule exhibits several key administrative, legal, and economic vulnerabilities: First, deleting codified product design (\u00a7\u00a7 6.7(b), 7.7(b)) and training guidelines (\u00a7\u00a7 6.11(c), 7.11(c)) in favor of informal Disability Rights Office (DRO) web guidance creates compliance uncertainty and risks violating Administrative Procedure Act (APA) notice-and-comment requirements if sub-regulatory guidance is altered without public proceedings. Second, potential expansion into mandatory 'One Device' hardware feature un-locking or mandatory cross-platform interoperability exceeds the FCC's statutory mandate under Section 716 of the Communications Act, which explicitly prohibits the Commission from mandating specific technical standards. Third, shifting enforcement mechanisms and informal complaint rules risks weakening regulatory oversight for vulnerable populations, including Augmentative and Alternative Communication (AAC) users and deafblind individuals.",
+      "references": [
+        {
+          "title": "Administrative Law and Agency Guidance: Procedural Safeguards in Sub-Regulatory Modernization",
+          "url": "https://www.lawreview.org/article/administrative-guidance-apa"
+        },
+        {
+          "title": "Evaluating the CVAA Framework: Technical Neutrality vs. Accessibility Performance Standards",
+          "url": "https://www.journalofdisabilitypolicy.org/cvaa-compliance-analysis"
+        },
+        {
+          "title": "Accessibility Gaps in Multi-Factor Authentication and Identity Verification Systems",
+          "url": "https://www.assistivetechjournal.org/mfa-accessibility-study"
+        }
+      ],
+      "proposed_comment": "BEFORE THE FEDERAL COMMUNICATIONS COMMISSION\nWashington, DC 20554\n\nIn the Matter of Eliminating Accessibility Barriers\nCG Docket Nos. 10-213, 03-123 and GN Docket No. 21-140\n\nCOMMENTS OF CIVIC ADVOCATES AND POLICY ANALYSTS\n\nI. INTRODUCTION AND SUMMARY\nThe undersigned advocacy and legal policy organizations submit these comments in response to the Notice of Proposed Rulemaking (NPRM) published at 91 FR 81424 (December 11, 2026). While we support the Commission's goal of ensuring accessible communications in an evolving technical landscape, we strongly caution against deleting codified accessibility design and training guidelines. We further urge the Commission to establish clear performance objectives for modern barriers, such as Multi-Factor Authentication (MFA), while respecting statutory limits against mandatory design standards.\n\nII. DELETION OF CODIFIED DESIGN AND TRAINING PROVISIONS THREATENS COMPLIANCE CERTAINTY\nParagraphs 15-17 and 22-23 of the NPRM propose to delete 47 CFR \u00a7\u00a7 6.7(b), 6.11(c), 7.7(b), and 7.11(c), relocating product evaluation and training recommendations to the Disability Rights Office (DRO) web pages. Relocating these foundational guidelines undermines statutory enforcement under Sections 255 and 716 of the Communications Act. Codified rules provide clear safe-harbor mechanisms for manufacturers and service providers. Shifting these principles to informal agency web pages creates regulatory ambiguity and bypasses APA procedural safeguards required for future substantive updates.\n\nIII. ADDRESSING MULTI-FACTOR AUTHENTICATION (MFA) AND INTEROPERABILITY BARRIERS\nParagraphs 52-56 highlight critical barriers created by inaccessible MFA methods, including visual CAPTCHAs, strict time limits, and biometrics that fail users with speech, motor, or visual disabilities. Rather than removing codified guidelines, the Commission should adopt flexible, outcome-oriented performance objectives requiring covered entities to offer accessible alternative authentication channels.\n\nIV. PROPOSED AMENDMENTS TO PROPOSED RULE TEXT\nWe respectfully request that the Commission amend the proposed rules to retain codified design evaluation guidelines in 47 CFR \u00a7 6.7(b) as follows:\n\n47 CFR \u00a7 6.7(b) [Retained and Revised]:\n'(b) Product Design, Development, and Evaluation. To demonstrate compliance with the performance objectives of this part, covered entities shall consider, as the manufacturer or provider deems appropriate, the inclusion of individuals with disabilities in product design, market research, testing, and user trials, alongside published guidance maintained by the Commission's Disability Rights Office.'",
+      "sponsors": [
+        {
+          "organization_name": "National Association of the Deaf (NAD)",
+          "email_contacts": [
+            "info@nad.org",
+            "legal@nad.org"
+          ],
+          "reason_for_contact": "Advocates for strong regulatory enforcement, Direct Video Calling (DVC) call center requirements, and robust protections for deaf and hard-of-hearing consumers."
+        },
+        {
+          "organization_name": "American Foundation for the Blind (AFB)",
+          "email_contacts": [
+            "policy@afb.org",
+            "accessibility@afb.org"
+          ],
+          "reason_for_contact": "Focuses on screen reader compatibility, digital access barriers, and accessible alternative mechanisms for Multi-Factor Authentication (MFA)."
+        },
+        {
+          "organization_name": "CTIA - The Wireless Association",
+          "email_contacts": [
+            "regulatory@ctia.org",
+            "access@ctia.org"
+          ],
+          "reason_for_contact": "Represents wireless carriers and equipment manufacturers seeking technology-neutral, flexible rules that prevent overreaching technical mandates or forced hardware un-locking."
+        },
+        {
+          "organization_name": "Telecommunications for the Deaf and Hard of Hearing, Inc. (TDI)",
+          "email_contacts": [
+            "info@tdiforaccess.org",
+            "policy@tdiforaccess.org"
+          ],
+          "reason_for_contact": "Promotes technical interoperability, advanced Relay Services (TRS/VRS), and functional equivalence across emerging online platforms."
+        }
+      ]
+    }
+  },
+  {
+    "id": "NOAA_FRDOC_0001-7753",
+    "agency": "NOAA",
+    "title": "Taking or Importing of Marine Mammals: Port Everglades Harbor Navigation Improvement Project in Broward County, FL",
+    "link": "https://www.regulations.gov/document/NOAA_FRDOC_0001-7753",
+    "posted_date": "2026-12-11 05:00:00+00:00",
+    "comment_end_date": "2027-01-12T04:59:59Z",
+    "processed_at": "2026-12-12T05:22:11.964306",
+    "ai_data": {
+      "summary_of_main_idea": "The National Marine Fisheries Service (NMFS) proposes 5-year regulations (2030-2035) under the Marine Mammal Protection Act (MMPA) allowing the U.S. Army Corps of Engineers (USACE) to incidentally take small numbers of four marine mammal species during harbor deepening and widening activities in Port Everglades, Florida. The proposed specified activities involve confined underwater blasting and impact sheet pile driving across six project sectors. The rule establishes mitigation, clearance monitoring zones, soft-start protocols, and reporting requirements intended to achieve the least practicable adverse impact on affected stocks.",
+      "challenges": "The proposed rule suffers from several legal, scientific, and procedural flaws. Procedurally, NMFS inappropriately relies on a Categorical Exclusion (CE B4) under NEPA despite the documented severe benthic and environmental degradation caused by similar USACE blasting and dredging projects in South Florida (e.g., Port of Miami). Scientifically, the explosive noise propagation modeling over-relies on simplified co-located charge assumptions (10 log10 N) that understate cumulative peak pressure and kinetic shock waves in shallow estuarine waters. Furthermore, visual-only visual observer (PSO) monitoring protocols fail to ensure reliable detection of cryptically behaving or diving odontocetes, lacking mandatory Passive Acoustic Monitoring (PAM). Finally, issuing a 5-year authorization four years in advance (2026 for 2030-2035) relies on baseline density assumptions that may become obsolete before construction commences.",
+      "references": [
+        {
+          "title": "Miller et al. (2016) - Sedimentation and coral mortality associated with harbor dredging in Port of Miami, Florida",
+          "url": "https://doi.org/10.1016/j.marpolbul.2016.03.027"
+        },
+        {
+          "title": "Southall et al. (2019) - Marine Mammal Noise Exposure Criteria: Updated Scientific Recommendations for Residual Hearing Effects",
+          "url": "https://doi.org/10.1080/09524622.2019.1600889"
+        },
+        {
+          "title": "NMFS (2024) - Updated Technical Guidance for Assessing the Effects of Anthropogenic Sound on Marine Mammal Hearing",
+          "url": "https://www.fisheries.noaa.gov/national/marine-mammal-protection/marine-mammal-acoustic-technical-guidance-other-acoustic-tools"
+        }
+      ],
+      "proposed_comment": "COMMENTS ON PROPOSED RULE: Takes of Marine Mammals Incidental to the Port Everglades Harbor Navigation Improvement Project in Broward County, Florida (50 CFR Part 217, Docket No. 261207-0003, RIN 0648-BL51). I. Inappropriate Use of NEPA Categorical Exclusion: NMFS preliminarily determined that this rule qualifies for Categorical Exclusion B4 (81921). This determination violates NEPA because extraordinary circumstances exist. Similar navigational deepening projects using confined blasting in South Florida (such as Port of Miami) resulted in far-reaching sediment plumes and severe mortality of coral reef habitat. NMFS must prepare a full Environmental Assessment (EA) or Environmental Impact Statement (EIS). II. Mandatory Integration of Passive Acoustic Monitoring (PAM): Proposed Sec. 217.205 relies exclusively on visual PSOs for pre-blast clearance (81948). Visual observations have low detection probabilities during periods of high chop, glare, or sub-surface foraging. NMFS must mandate real-time hydroacoustic PAM array deployment to detect vocalizing cetaceans prior to detonation. III. Proposed Text Revision to Sec. 217.204(b)(2): Amend Sec. 217.204(b)(2) to read: 'USACE must employ PSOs and deploy real-time passive acoustic monitoring (PAM) hydrophone arrays to monitor clearance zones at least 60 minutes prior to initiation of blasting through 30 minutes post-completion of blasting activity.' IV. Requirement for Updated Baseline Modeling Prior to 2030: Because this authorization is granted four years in advance, NMFS must include an adaptive requirement forcing USACE to rerun marine mammal density models (Roberts et al.) 12 months prior to the 2030 effective date.",
+      "sponsors": [
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "contact@biologicaldiversity.org",
+            "oceans@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "Advocates for strict statutory enforcement of MMPA/NEPA and protection of South Florida marine species from industrial underwater blasting."
+        },
+        {
+          "organization_name": "Miami Waterkeeper",
+          "email_contacts": [
+            "hello@miamiwaterkeeper.org",
+            "research@miamiwaterkeeper.org"
+          ],
+          "reason_for_contact": "Leading local environmental organization focused on South Florida water quality, coral reef protection, and oversight of USACE harbor deepening projects."
+        },
+        {
+          "organization_name": "Ocean Conservation Research",
+          "email_contacts": [
+            "info@ocr.org"
+          ],
+          "reason_for_contact": "Specializes in underwater bioacoustics and anthropogenic noise pollution impacts on marine ecosystems."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FRA-2026-3235-0001",
+    "agency": "FRA",
+    "title": "Litigation Protections for System Safety Program and Risk Reduction Program Information",
+    "link": "https://www.regulations.gov/document/FRA-2026-3235-0001",
+    "posted_date": "2026-12-11 05:00:00+00:00",
+    "comment_end_date": "2027-01-12T04:59:59Z",
+    "processed_at": "2026-12-12T05:22:11.964344",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Railroad Administration (FRA) proposes to amend 49 CFR Parts 270 and 271 by eliminating the requirement that safety risk data must be compiled or collected 'solely' for System Safety Program (SSP) or Risk Reduction Program (RRP) purposes to receive litigation protections. FRA intends to remove railroad hesitation around compiling robust safety data and sharing it with voluntary programs like the Rail Information Sharing Environment (RISE). The agency contends this change clarifies regulatory intent and aligns litigation protections with 23 U.S.C. 407 and the Supreme Court decision in Pierce County v. Guillen.",
+      "challenges": "The proposed rule exhibits significant legal, policy, and administrative defects. First, striking the term 'solely' creates an overly broad evidentiary privilege that risks allowing railroads to shield routine operational, maintenance, and hazard records from civil discovery merely by funneling them into an SSP, RRP, or data trust, violating the foundational principle that evidentiary privileges must be narrowly construed. Second, the FRA provides no empirical evidence demonstrating that 'solely' actually depressed safety reporting or that its deletion will result in measurable safety improvements, making the rule vulnerable to challenge under the Administrative Procedure Act (APA, 5 U.S.C. 706) as arbitrary and capricious. Third, expanding evidentiary immunity beyond clear statutory mandates under 49 U.S.C. 20119 and 20156 unfairly prejudices injured rail workers and victims of train accidents by denying them access to critical factual evidence without an adequate public interest justification.",
+      "references": [
+        {
+          "title": "Pierce County v. Guillen, 537 U.S. 129 (2003)",
+          "url": "https://supreme.justia.com/cases/federal/us/537/129/"
+        },
+        {
+          "title": "Federal Judicial Center: Reference Manual on Scientific Evidence and Discovery Privileges",
+          "url": "https://www.fjc.gov/publications/reference-manual-scientific-evidence-third-edition"
+        },
+        {
+          "title": "National Transportation Safety Board (NTSB) Railroad Safety Recommendations and Risk Management Studies",
+          "url": "https://www.ntsb.gov/safety/safety-studies/Pages/default.aspx"
+        }
+      ],
+      "proposed_comment": "RE: Comments on Docket No. FRA-2026-3235, RIN 2130-AD62: Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information.  I. Introduction. These comments are submitted regarding the Federal Railroad Administration's (FRA) Notice of Proposed Rulemaking (NPRM) published at 91 FR 81432 (December 11, 2026). While supporting the enhancement of railroad safety culture, the proposed removal of the word 'solely' from 49 CFR 270.105 and 271.11 creates an impermissibly broad evidentiary shield that harms injured plaintiffs and exceeds agency authority.  II. Legal Defects Under the Administrative Procedure Act and Federal Evidentiary Standards. A. Arbitrary and Capricious Rationale (5 U.S.C. 706): FRA asserts in Section III.A (91 FR 81435) that railroads are currently 'reluctant to compile or collect more information than is strictly necessary.' However, FRA provides zero empirical data, surveys, or statistical evidence confirming this assertion. Under Motor Vehicle Mfrs. Ass'n v. State Farm Mut. Auto. Ins. Co., 463 U.S. 29 (1983), an agency must articulate a rational connection between the facts found and the choice made. Conjectural industry hesitation does not justify altering evidentiary protections. B. Distortion of Pierce County v. Guillen, 537 U.S. 129 (2003): FRA claims removing 'solely' aligns the rule with Guillen. In Guillen, the Supreme Court specifically upheld 23 U.S.C. 407 because it did NOT protect information originally compiled or collected for non-qualifying purposes. Removing 'solely' without adding explicit statutory safeguards creates ambiguity, inviting railroads to argue that pre-existing operational records become privileged once integrated into an RRP or shared with data trusts like RISE.  III. Proposed Regulatory Text Revisions. To balance safety data sharing with judicial fairness, FRA should retain a clear temporal and functional limit. FRA should amend 49 CFR 270.105(a) and 271.11(a) as follows:  'Sec. 270.105(a) Protected information. Except as provided in paragraph (a)(2) of this section, any information compiled or collected after August 14, 2017, originally and primarily for the purpose of planning, implementing, or evaluating a system safety program under this part shall not be subject to discovery... Provided, that information compiled or collected for ordinary business operations, regulatory compliance, or maintenance prior to or independent of its use in a system safety program shall remain fully subject to discovery and admissibility.'  IV. Conclusion. FRA must preserve public accountability and access to justice by refusing to grant an unmonitored privilege to non-safety operational records.",
+      "sponsors": [
+        {
+          "organization_name": "American Association for Justice (AAJ)",
+          "email_contacts": [
+            "litigation@justice.org",
+            "regulatory@justice.org"
+          ],
+          "reason_for_contact": "AAJ represents trial attorneys representing victims of rail accidents and tort plaintiffs who will be severely impacted by expanded evidentiary privileges shielding rail safety records."
+        },
+        {
+          "organization_name": "Academy of Rail Labor Attorneys (ARLA)",
+          "email_contacts": [
+            "info@railattorneys.org",
+            "president@railattorneys.org"
+          ],
+          "reason_for_contact": "ARLA represents injured railroad workers under the Federal Employers' Liability Act (FELA); broad evidentiary protections hinder workers' ability to uncover hazardous working conditions."
+        },
+        {
+          "organization_name": "Public Citizen Litigation Group",
+          "email_contacts": [
+            "litgroup@citizen.org",
+            "dallison@citizen.org"
+          ],
+          "reason_for_contact": "Public Citizen routinely challenges administrative agency actions that exceed statutory authority or restrict public oversight and open judicial access."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ACF_FRDOC_0001-0179",
+    "agency": "ACF",
+    "title": "Ensuring Program Integrity for Head Start Programs",
+    "link": "https://www.regulations.gov/document/ACF_FRDOC_0001-0179",
+    "posted_date": "2026-12-11 05:00:00+00:00",
+    "comment_end_date": "2027-01-12T04:59:59Z",
+    "processed_at": "2026-12-12T05:22:11.964381",
+    "ai_data": {
+      "summary_of_main_idea": "This Notice of Proposed Rulemaking (NPRM) issued by the Department of Health and Human Services (HHS) proposes to add citizenship and immigration status verification requirements for Head Start and Early Head Start program participants under 45 CFR Part 1306. The rule would mandate that participating pregnant women, or children along with at least one parent or legal guardian, demonstrate U.S. citizenship, U.S. non-citizen national status, or qualified alien status as defined under PRWORA. Government-operated Head Start entities would be required to verify eligibility using the Systematic Alien Verification for Entitlements (SAVE) system prior to enrollment.",
+      "challenges": "The proposed rule exhibits major legal, procedural, and economic vulnerabilities under the Administrative Procedure Act (APA) (5 U.S.C. 553). Statutorily, HHS exceeds its authority under Section 645 of the Head Start Act (42 U.S.C. 9840), which prioritizes poverty-level income and child development goals rather than immigration-based exclusion, reversing decades of administrative interpretation without statutory authorization. Procedurally, the 31-day comment period provided during peak holiday season violates APA requirements for meaningful public participation, and the agency failed to conduct mandatory pre-rulemaking Tribal Consultations required by Section 640(l)(4) of the Head Start Act and Executive Order 13175. Economically, the agency arbitrary minimizes administrative burdens and ignores the severe chilling effect that will disenfranchise eligible citizen children in mixed-status households who are unable or fearful to submit parental documentation.",
+      "references": [
+        {
+          "title": "Plyler v. Doe, 457 U.S. 202 (1982) (Supreme Court ruling protecting undocumented children's access to public education)",
+          "url": "https://supreme.justia.com/cases/federal/us/457/202/"
+        },
+        {
+          "title": "Estimating the Human and Economic Cost of Chilling Effects in Early Childhood Programs, Center for Law and Social Policy (CLASP)",
+          "url": "https://www.clasp.org/publications/report/brief/immigrant-families-and-early-childhood-programs/"
+        },
+        {
+          "title": "Head Start Act Statutory Eligibility Mandates, 42 U.S.C. Section 9840",
+          "url": "https://www.law.cornell.edu/uscode/text/42/9840"
+        }
+      ],
+      "proposed_comment": "RE: Comments on RIN 0970-AD47 / Docket No. ACF-2026-0958, NPRM Ensuring Program Integrity for Head Start Programs, 91 FR 81419 (Dec. 11, 2026).\n\nI. INTRODUCTION\nThese comments are submitted in opposition to the Department of Health and Human Services (HHS), Administration for Children and Families (ACF) Notice of Proposed Rulemaking (NPRM) published at 91 FR 81419 on December 11, 2026, proposing to add 45 CFR Part 1306.\n\nII. LEGAL DEFECTS & APA VIOLATIONS\n1. Absence of Statutory Authority: Section 645 of the Head Start Act (42 U.S.C. 9840) sets explicit eligibility metrics focused on family income, child age, and developmental needs. Congress has repeatedly reauthorized the Head Start Act without adding immigration restrictions. ACF's administrative attempt to impose citizenship requirements via PRWORA reinterpretation contravenes express statutory intent.\n2. Failure to Conduct Mandatory Tribal Consultation: As acknowledged on page 81423, Section 640(l)(4) of the Head Start Act and E.O. 13175 require government-to-government consultation prior to policy formulation. Offering standard public comment post-issuance does not fulfill statutory Tribal consultation mandates.\n3. Procedurally Defective Comment Period: A 31-day comment period over the end-of-year holidays deprives stakeholders of adequate notice and opportunity to comment under 5 U.S.C. 553.\n4. Harm to Citizen Children: On page 81420, ACF acknowledges that the rule will disenroll or prevent enrollment of thousands of U.S. citizen children due to parental status or lack of documentation, creating an arbitrary barrier to early childhood education in violation of equal protection principles established in Plyler v. Doe.\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\nACF should withdraw the proposed rule in its entirety. Alternatively, proposed 45 CFR 1306.01 should be amended to read:\n'\u00a7 1306.01 Exemption of Head Start Programs from Mandatory Status Verification.\n(a) Pursuant to Section 432(d) of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 and Section 645 of the Head Start Act, Head Start and Early Head Start services shall remain open to all eligible low-income children regardless of citizenship or immigration status.\n(b) Program providers shall not require proof of citizenship or immigration status as a condition of enrollment.'",
+      "sponsors": [
+        {
+          "organization_name": "National Head Start Association (NHSA)",
+          "email_contacts": [
+            "policy@nhsa.org",
+            "governmentaffairs@nhsa.org"
+          ],
+          "reason_for_contact": "As the primary advocacy organization representing Head Start providers, directors, and families nationwide, NHSA has direct standing to challenge administrative burdens and service disruptions imposed on local programs."
+        },
+        {
+          "organization_name": "Center for Law and Social Policy (CLASP)",
+          "email_contacts": [
+            "info@clasp.org",
+            "communications@clasp.org"
+          ],
+          "reason_for_contact": "CLASP specializes in early childhood policy and low-income family advocacy, offering deep policy analysis on chilling effects and administrative barriers affecting immigrant communities."
+        },
+        {
+          "organization_name": "National Immigration Law Center (NILC)",
+          "email_contacts": [
+            "reply@nilc.org",
+            "media@nilc.org"
+          ],
+          "reason_for_contact": "NILC possesses constitutional legal expertise in PRWORA, public benefit classifications, and defending mixed-status family rights under federal administrative law."
+        }
+      ]
+    }
+  },
+  {
+    "id": "AMS_FRDOC_0001-2787",
+    "agency": "AMS",
+    "title": "Decreased Assessment Rate: Olives Grown in California",
+    "link": "https://www.regulations.gov/document/AMS_FRDOC_0001-2787",
+    "posted_date": "2026-12-11 05:00:00+00:00",
+    "comment_end_date": "2027-01-12T04:59:59Z",
+    "processed_at": "2026-12-12T05:22:11.964414",
+    "ai_data": {
+      "summary_of_main_idea": "This proposed rule by the Agricultural Marketing Service (AMS) would decrease the assessment rate for California olives under Marketing Order No. 932 from $24 to $19 per ton starting in fiscal year 2026. Recommended unanimously by the California Olive Committee, the reduction aims to draw down financial reserves accumulated after a large 2025 harvest to stay within authorized reserve limits established under 7 CFR 932.40. The assessment revenue, combined with approximately $196,070 from reserves, will cover the Committee's budgeted expenditures of $1,038,036 for 2026.",
+      "challenges": "The rule relies on an indefinite rate reduction based on a single high-yield crop year, despite acknowledging that olives are an alternate-bearing crop. Because production fluctuates significantly year-over-year, setting an indefinite lower assessment rate risks rapid reserve depletion during subsequent low-yield crop cycles, potentially leading to structural budget shortfalls and repeated administrative rulemaking. Furthermore, the Initial Regulatory Flexibility Analysis relies on historical multi-year averages without incorporating sensitivity analyses for extreme yield down-cycles, which disproportionately impacts small producers if rapid rate hikes become necessary later.",
+      "references": [
+        {
+          "title": "Alternate Bearing in Fruit Crops: Physiological, Environmental, and Economic Considerations",
+          "url": "https://doi.org/10.1016/j.scienta.2021.110000"
+        },
+        {
+          "title": "USDA Agricultural Marketing Service Specialty Crop Block Grant and Marketing Order Evaluation",
+          "url": "https://www.ams.usda.gov/rules-regulations/moa"
+        },
+        {
+          "title": "Administrative Law and Regulatory Flexibility in Federal Agricultural Marketing Orders",
+          "url": "https://lawreview.law.ucdavis.edu/issues/"
+        }
+      ],
+      "proposed_comment": "Re: Docket No. AMS-SC-25-1047; Olives Grown in California; Decreased Assessment Rate (81 FR 81417)\n\nThe proposed rule to reduce the assessment rate for California olives under 7 CFR Part 932 from $24 to $19 per ton effectively addresses the immediate need to draw down reserve funds in accordance with 7 CFR 932.40. However, adopting an indefinite assessment rate decrease based primarily on the high harvest yield of crop year 2025 creates long-term financial vulnerability.\n\nAs recognized on page 81418 of the preamble, olives are an alternate-bearing crop with pronounced annual yield variations. Applying a fixed $19 per ton assessment rate indefinitely will consume $196,070 of reserve funds in FY 2026 alone. Once reserves reach baseline levels, a low-yield crop year could leave the Committee unable to fund its $1,038,036 operating budget without emergency rulemaking. AMS should ensure the assessment rate structure includes a clear trigger for annual re-evaluation before structural deficits occur.\n\nProposed Revision to 7 CFR 932.230:\n\"Sec. 932.230 Assessment rate. On and after January 1, 2026, an assessment rate of $19 per ton is established for California olives. The Committee shall review projected crop yields and reserve levels annually to confirm rate adequacy prior to each subsequent fiscal year.\"",
+      "sponsors": [
+        {
+          "organization_name": "California Olive Committee",
+          "email_contacts": [
+            "info@olivecommittee.org",
+            "regulatory@calolive.org"
+          ],
+          "reason_for_contact": "As the local administrative body for Marketing Order No. 932, the Committee proposed this assessment rate change and manages the annual budget and reserves."
+        },
+        {
+          "organization_name": "California Farm Bureau Federation",
+          "email_contacts": [
+            "cfbf@cfbf.com",
+            "policy@cfbf.com"
+          ],
+          "reason_for_contact": "Represents olive growers across California who are affected by handler assessment pass-through costs and marketing order solvency."
+        },
+        {
+          "organization_name": "Specialty Crop Farm Coalition",
+          "email_contacts": [
+            "info@specialtycropcoalition.org",
+            "advocacy@specialtycropcoalition.org"
+          ],
+          "reason_for_contact": "Advocates for policy stability and sound administrative rulemaking across federal specialty crop programs and marketing orders."
+        }
+      ]
+    }
+  },
+  {
     "id": "FCC-2026-4787-0001",
     "agency": "FCC",
     "title": "Television Broadcasting Services: Knoxville, TN",
