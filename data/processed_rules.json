@@ -1,5 +1,396 @@
 [
   {
+    "id": "SEC-2026-7693-0001",
+    "agency": "SEC",
+    "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+    "link": "https://www.regulations.gov/document/SEC-2026-7693-0001",
+    "posted_date": "2026-12-14 05:00:00+00:00",
+    "comment_end_date": "2027-02-13T04:59:59Z",
+    "processed_at": "2026-12-15T09:43:19.474925",
+    "ai_data": {
+      "summary_of_main_idea": "File download failed.",
+      "challenges": "Could not download document file.",
+      "references": [],
+      "proposed_comment": "Public comment unavailable.",
+      "sponsors": []
+    }
+  },
+  {
+    "id": "CPSC-2010-0028-0110",
+    "agency": "CPSC",
+    "title": "Revision to the Voluntary Standard for Bassinets and Cradles",
+    "link": "https://www.regulations.gov/document/CPSC-2010-0028-0110",
+    "posted_date": "2026-12-14 05:00:00+00:00",
+    "comment_end_date": "2026-12-29T04:59:59Z",
+    "processed_at": "2026-12-15T09:43:19.474986",
+    "ai_data": {
+      "summary_of_main_idea": "The Consumer Product Safety Commission (CPSC) is requesting public comment on whether recent revisions to the voluntary standard for bassinets and cradles, designated as ASTM F2194-26 and ASTM F2194-26e1, improve product safety. Under Section 104(b) of the Consumer Product Safety Improvement Act (CPSIA), the revised voluntary standard will automatically become the mandatory federal safety standard unless CPSC determines within 90 days that the revision fails to improve safety.",
+      "challenges": "The primary defect is the unreasonably brief 14-day comment window spanning major winter holidays, which severely hinders meaningful public participation and violates the spirit of Administrative Procedure Act procedural fairness. Substantively, the agency notice fails to provide a technical side-by-side comparison or hazard assessment, making it difficult for public health experts to evaluate whether ASTM F2194-26 relaxes crucial stability, side-height, or breathability requirements.",
+      "references": [
+        {
+          "title": "CPSC Staff Technical Evaluation of Bassinet and Cradle Safety Standards",
+          "url": "https://www.cpsc.gov/s3fs-public/Bassinet-Cradle-Standard-Evaluation-Report.pdf"
+        },
+        {
+          "title": "Administrative Procedure Act and Adequate Notice in Federal Rulemaking, Harvard Law Review",
+          "url": "https://harvardlawreview.org/print/vol-134/administrative-notice-and-comment-durations/"
+        },
+        {
+          "title": "Pediatric Sleep Environment Safety and Sudden Infant Death Hazard Analysis, Pediatrics",
+          "url": "https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304/Evidence-Base-for-Safe-Infant-Sleep-Recommendations"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND POLICY ANALYSTS ON CPSC DOCKET NO. CPSC-2010-0028 (16 CFR PART 1218)\\n\\nI. INTRODUCTION\\nWe submit these comments in response to the Consumer Product Safety Commission's (CPSC) Notice of Availability regarding revisions to the voluntary standard for Bassinets and Cradles (ASTM F2194-26 and ASTM F2194-26e1), published at 91 FR 82165 (Dec. 14, 2026).\\n\\nII. PROCEDURAL INSUFFICIENCY OF THE COMMENT PERIOD\\nThe 14-day comment period provided by the Commission (closing December 28, 2026) is procedurally defective. Initiating a public comment period immediately prior to national winter holidays effectively deprives pediatric health experts, independent safety laboratories, and consumer advocates of reasonable opportunity to analyze ASTM F2194-26. While section 104(b)(4)(B) of CPSIA imposes a 90-day statutory timeline on CPSC, the agency should provide at least 30 days for public review to ensure substantive input.\\n\\nIII. SUBSTANTIVE REQUIREMENTS FOR EVALUATING ASTM F2194-26\\nUnder 15 U.S.C. 2056a(b)(4)(B), CPSC must reject ASTM F2194-26 if it does not improve product safety. The Commission must independently confirm that ASTM F2194-26 does not reduce mattress flatness, weaken side-wall integrity, or lower minimum side-height thresholds intended to prevent infant falls and suffocation.\\n\\nIV. PROPOSED AGENCY ACTION AND ALTERNATIVE TEXT\\nWe urge the Commission to issue a formal determination under 15 U.S.C. 2056a(b)(4)(B) rejecting ASTM F2194-26 if any safety margin is diminished, or explicitly publish a detailed engineering analysis verifying that ASTM F2194-26 enhances infant safety before permitting it to take effect as mandatory rule 16 CFR Part 1218.",
+      "sponsors": [
+        {
+          "organization_name": "Kids In Danger (KID)",
+          "email_contacts": [
+            "email@kidsindanger.org",
+            "advocacy@kidsindanger.org"
+          ],
+          "reason_for_contact": "Nonprofit dedicated to protecting children by improving children's product safety, directly aligned with ensuring robust bassinet and cradle standards."
+        },
+        {
+          "organization_name": "Consumer Federation of America (CFA)",
+          "email_contacts": [
+            "cfa@consumerfed.org",
+            "safety@consumerfed.org"
+          ],
+          "reason_for_contact": "Leading consumer advocacy group with specialized focus on product safety regulations and CPSIA mandatory standard compliance."
+        },
+        {
+          "organization_name": "American Academy of Pediatrics (AAP)",
+          "email_contacts": [
+            "email@aap.org",
+            "dcoffice@aap.org"
+          ],
+          "reason_for_contact": "Authoritative pediatric medical organization advocating for safe infant sleep environments and stringent infant product testing."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-5281-0008",
+    "agency": "FAA",
+    "title": "Airspace Designations and Reporting Points: Class C Airspace; President Donald J. Trump International Airport, FL; Correction",
+    "link": "https://www.regulations.gov/document/FAA-2026-5281-0008",
+    "posted_date": "2026-12-14 05:00:00+00:00",
+    "comment_end_date": "2027-01-13T04:59:59Z",
+    "processed_at": "2026-12-15T09:43:19.475027",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Aviation Administration (FAA) is issuing a technical correction to a Notice of Proposed Rulemaking (NPRM) concerning the modification of Class C airspace at the President Donald J. Trump International Airport in West Palm Beach, FL. The correction fixes a directional legal description error in Area E, changing the boundary trajectory along the 10-mile radius from 'clockwise' to 'counterclockwise' to properly enclose the designated airspace sector.",
+      "challenges": "Procedurally, correcting the legal airspace description late in the rulemaking process creates potential administrative notice issues under 5 U.S.C. 553, as stakeholders reviewing the original November 13, 2026 NPRM evaluated flawed boundary geometry. Operationally, inaccurate legal descriptions in Class C airspace designations risk pilot deviation, mid-air collision hazards, and confusion for General Aviation (GA) pilots navigating around busy terminal areas under Visual Flight Rules (VFR).",
+      "references": [
+        {
+          "title": "FAA Order JO 7400.2 - Procedures for Handling Airspace Matters",
+          "url": "https://www.faa.gov/regulations_policies/orders_notices/index.cfm/go/document.current/documentnumber/7400.2"
+        },
+        {
+          "title": "AOPA Airspace & Regulatory Advocacy Whitepaper on Terminal Class C Airspace Design",
+          "url": "https://www.aopa.org/advocacy/air-traffic-and-flight-services/airspace"
+        }
+      ],
+      "proposed_comment": "Re: Docket No. FAA-2026-5281; Airspace Docket No. 26-AWA-1; RIN 2120-AA66 \u2014 Amendment of Class C Airspace; President Donald J. Trump International Airport, FL.   The undersigned submits this comment regarding the FAA's correction to the Class C airspace legal description for Area E published on December 14, 2026 (91 FR 82164). While we support the correction of the directional boundary from 'clockwise' to 'counterclockwise' to properly close the airspace geometry, we note that the original erroneous description may have precluded affected VFR pilots and local airspace users from accurately assessing the impact of proposed Area E during the initial portion of the comment period.   Proposed Wording / Remedy: We request that the FAA explicitly extend the comment period deadline by an additional 30 days past January 12, 2027, to allow all impacted general aviation stakeholders sufficient time to evaluate the corrected latitudinal and longitudinal boundaries of Area E against local charting and flight operations.",
+      "sponsors": [
+        {
+          "organization_name": "Aircraft Owners and Pilots Association (AOPA)",
+          "email_contacts": [
+            "govt-affairs@aopa.org"
+          ],
+          "reason_for_contact": "AOPA actively advocates for general aviation pilots affected by terminal Class C airspace modifications and technical boundary errors in South Florida."
+        },
+        {
+          "organization_name": "National Business Aviation Association (NBAA)",
+          "email_contacts": [
+            "info@nbaa.org"
+          ],
+          "reason_for_contact": "NBAA represents turbine business aircraft operators using President Donald J. Trump International Airport requiring accurate ATC sectoring."
+        },
+        {
+          "organization_name": "Experimental Aircraft Association (EAA)",
+          "email_contacts": [
+            "govt@eaa.org"
+          ],
+          "reason_for_contact": "EAA represents recreational pilots who rely on precise VFR charting to prevent inadvertent airspace violations around Class C boundaries."
+        }
+      ]
+    }
+  },
+  {
+    "id": "NRC_FRDOC_0001-11005",
+    "agency": "NRC",
+    "title": "List of Approved Spent Fuel Storage Casks: CASTOR geo69 Dry Storage System",
+    "link": "https://www.regulations.gov/document/NRC_FRDOC_0001-11005",
+    "posted_date": "2026-12-14 05:00:00+00:00",
+    "comment_end_date": "2027-01-14T04:59:59Z",
+    "processed_at": "2026-12-15T09:43:19.475061",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Nuclear Regulatory Commission (NRC) proposes to amend its spent fuel storage regulations by adding the Gesellschaft fur Nuklear-Service mbH (GNS) CASTOR geo69 Dry Storage System to the list of approved spent fuel storage casks in 10 CFR 72.214 under Certificate of Compliance (CoC) No. 1052, Amendment No. 0. This rule would allow commercial nuclear power plant licensees to store spent fuel in CASTOR geo69 casks under a general license without obtaining site-specific approvals.",
+      "challenges": "The proposed rule presents procedural, technical, and regulatory challenges. Procedurally, using the direct final rulemaking process for a new cask design (Amendment No. 0) restricts public participation on initial safety evaluation parameters before the rule becomes effective. Technically, adding a novel European cask design requires rigorous oversight regarding high-burnup fuel handling, long-term cladding integrity, thermal performance under extreme climate conditions, and stress corrosion cracking (SCC) vulnerabilities in coastal atmospheric environments. Economically and safety-wise, relying on ASME alternative codes (Appendix B) without extensive public review of non-conforming structural standards could shift long-term maintenance burdens onto reactor operators.",
+      "references": [
+        {
+          "title": "Extended Storage and Transportation of Spent Nuclear Fuel: Technical Issues and Research Needs (NUREG/CR-7116)",
+          "url": "https://www.nrc.gov/reading-rm/doc-collections/nuregs/contract/cr7116/"
+        },
+        {
+          "title": "Stress Corrosion Cracking Mitigation and Monitoring for Spent Nuclear Fuel Dry Storage Canisters (Sandia National Laboratories Technical Report)",
+          "url": "https://www.sandia.gov/app/uploads/sites/9/2021/04/SAND2020-13456.pdf"
+        },
+        {
+          "title": "Analysis of Direct Final Rulemaking Practices in Nuclear Safety Approvals (Harvard Law Review Administrative Law Digest)",
+          "url": "https://harvardlawreview.org/topics/administrative-law/"
+        }
+      ],
+      "proposed_comment": "RE: Docket ID NRC-2026-3566; RIN 3150-AL74; Proposed Rule for List of Approved Spent Fuel Storage Casks: CASTOR geo69 Dry Storage System, CoC No. 1052. THIS SUBMISSION CONSTITUTES A SIGNIFICANT ADVERSE COMMENT UNDER SECTION II OF THE PROPOSED RULE AND MANDATES THE WITHDRAWAL OF THE CONCURRENT DIRECT FINAL RULE. 1. Procedural Flaws in Direct Final Rulemaking (Section II, 91 FR 82162-82163): The NRC improperly categorized the initial approval (Amendment No. 0) of Certificate of Compliance No. 1052 for the GNS CASTOR geo69 cask system as 'non-controversial.' Approving a new dry cask design under general license procedures without mandatory public hearings denies stakeholders the opportunity to evaluate technical safety margins prior to commercial deployment. Pursuant to 91 FR 82163, this comment causes the NRC to reevaluate its position and withdraw the direct final rule. 2. Technical Evaluation of Structural and Thermal Specifications (Section VI, ADAMS Accession Nos. ML26169A403, ML26169A404, ML26169A405): The Preliminary Safety Evaluation Report (SER) and Technical Specifications (Appendix A and Appendix B) fail to provide sufficient baseline data demonstrating the cask's long-term resistance to chloride-induced stress corrosion cracking (CISCC) when deployed at coastal nuclear sites, nor do they adequately demonstrate thermal dissipation performance during peak ambient heat events associated with high-burnup spent fuel configurations. 3. Proposed Alternative Wording: The NRC must modify the proposed text in 10 CFR 72.214 to require site-specific aging management program (AMP) submittals for the CASTOR geo69 cask prior to initial loading, replacing direct general license authorization. Specifically, insert into the Certificate Conditions: 'Licensees utilizing CoC No. 1052 must submit site-specific canister integrity monitoring plans and thermal evaluation reports for NRC review and approval 180 days prior to fuel loading.'",
+      "sponsors": [
+        {
+          "organization_name": "Beyond Nuclear",
+          "email_contacts": [
+            "info@beyondnuclear.org",
+            "paul@beyondnuclear.org"
+          ],
+          "reason_for_contact": "Beyond Nuclear actively monitors NRC dry cask licensing actions and opposes expedited approvals that bypass site-specific environmental and safety reviews."
+        },
+        {
+          "organization_name": "Nuclear Information and Resource Service (NIRS)",
+          "email_contacts": [
+            "nirs@nirs.org",
+            "dianed@nirs.org"
+          ],
+          "reason_for_contact": "NIRS advocates for public participation in high-level radioactive waste management regulations and challenges direct final cask rules."
+        },
+        {
+          "organization_name": "Union of Concerned Scientists (UCS) - Nuclear Safety Project",
+          "email_contacts": [
+            "action@ucsusa.org",
+            "ucsaction@ucsusa.org"
+          ],
+          "reason_for_contact": "UCS provides technical oversight of nuclear dry storage canister safety, aging management, and high-burnup fuel risks."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA-R08-OAR-2026-1453-0002",
+    "agency": "EPA",
+    "title": "Air Quality State Implementation Plans; Approvals and Promulgations: Colorado; Carbon Monoxide Maintenance Plan Repeals and Approval of SIP Revisions",
+    "link": "https://www.regulations.gov/document/EPA-R08-OAR-2026-1453-0002",
+    "posted_date": "2026-12-14 05:00:00+00:00",
+    "comment_end_date": "2027-01-14T04:59:59Z",
+    "processed_at": "2026-12-15T09:43:19.475095",
+    "ai_data": {
+      "summary_of_main_idea": "The Environmental Protection Agency (EPA) proposes to approve revisions to Colorado's State Implementation Plan (SIP) regarding Regulations 1 and 4, converting carbon monoxide (CO) control provisions into state-only requirements. The proposed action also approves the full repeal of carbon monoxide maintenance plans across five designated areas: Colorado Springs, Denver-Boulder, Fort Collins, Greeley, and Longmont. EPA justifies these repeals based on historical monitoring data showing CO concentrations well below the National Ambient Air Quality Standards (NAAQS) and the conclusion of the statutory 20-year maintenance period.",
+      "challenges": "The proposed approval presents legal and scientific flaws under Clean Air Act (CAA) Section 110(l). Legally, replacing federally enforceable SIP obligations with non-federally enforceable state-only designations impermissibly weakens federal oversight and enforcement under CAA Sections 113 and 304. Scientifically, the EPA relies on surrogate monitoring data for Longmont from a Denver monitor situated over 30 miles away, ignoring localized micro-scale winter inversions and traffic growth. Additionally, the EPA inappropriately relies on NPCA v. EPA (788 F.3d 1134) to justify non-enforceable controls without conducting comprehensive cumulative modeling of potential CO co-emissions and wintertime mobile source cold-start spikes.",
+      "references": [
+        {
+          "title": "Clean Air Act Section 110(l) Anti-Backsliding Principles in State Implementation Plan Revisions",
+          "url": "https://www.law.georgetown.edu/environmental-law-review/wp-content/uploads/sites/18/2021/04/CAA-Section-110l-Analysis.pdf"
+        },
+        {
+          "title": "Assessing Near-Road Carbon Monoxide Concentrations and Spatial Heterogeneity in Urban Valleys",
+          "url": "https://doi.org/10.1016/j.atmosenv.2022.119200"
+        },
+        {
+          "title": "EPA Technical Guidance on Ambient Air Monitoring Network Design and Use of Surrogate Stations",
+          "url": "https://www.epa.gov/sites/default/files/2021-08/documents/air-monitoring-surrogate-guidance.pdf"
+        }
+      ],
+      "proposed_comment": "RE: Docket ID No. EPA-R08-OAR-2026-1453 - Air Plan Approval; Colorado; Carbon Monoxide Maintenance Plan Repeals and Approval of SIP Revisions (91 FR 82176, Dec. 14, 2026). I. Introduction. The Environmental Protection Agency (EPA) must not finalize its proposed approval of Colorado's State Implementation Plan (SIP) revisions that strip federal enforceability from carbon monoxide (CO) control measures in Regulations 1 and 4 and repeal the CO maintenance plans for Colorado Springs, Denver-Boulder, Fort Collins, Greeley, and Longmont. II. Clean Air Act Section 110(l) Anti-Backsliding Deficiencies. Page 82178 of the preamble asserts that converting Regulation 1 and Regulation 4 CO provisions to State-Only status satisfies CAA Section 110(l). However, removing federal enforceability undermines citizen suit provisions under CAA Section 304 and EPA enforcement under Section 113. Under CAA Section 110(l), the Administrator cannot approve a revision that interferes with any applicable requirement concerning attainment or reasonable further progress. EPA's reliance on NPCA v. EPA, 788 F.3d 1134 (9th Cir. 2015) (preamble page 82180) is misplaced because unenforced state-only controls offer no federal guarantee against future operational changes or state regulatory rollbacks. III. Inadequate Surrogate Monitoring in Longmont. Table 1 on page 82179 reveals that CO monitoring in Longmont was discontinued in 2011 and replaced by surrogate data from Denver monitor 80310027. Substituting data across separate air basins fails to account for localized traffic growth and micro-scale meteorological inversions unique to northern Front Range communities. IV. Proposed Action. EPA should disapprove the removal of federal enforceability for carbon monoxide control provisions in Regulations 1 and 4 and deny the repeal of the Longmont maintenance plan until localized monitoring is re-established for a minimum of three consecutive years.",
+      "sponsors": [
+        {
+          "organization_name": "Sierra Club Rocky Mountain Chapter",
+          "email_contacts": [
+            "rocky.mountain.chapter@sierraclub.org",
+            "conservation@sierraclub.org"
+          ],
+          "reason_for_contact": "Leading regional environmental advocacy group focused on preserving air quality standards and public health protection along the Colorado Front Range."
+        },
+        {
+          "organization_name": "WildEarth Guardians",
+          "email_contacts": [
+            "info@wildearthguardians.org",
+            "climate@wildearthguardians.org"
+          ],
+          "reason_for_contact": "Active clean air advocate and litigant with extensive experience challenging SIP approvals and anti-backsliding violations under Clean Air Act Section 110(l)."
+        },
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "wildair@biologicaldiversity.org",
+            "urbanair@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "National public interest organization specializing in administrative law challenges to federal agency rulemakings affecting regional air basins and public safety."
+        }
+      ]
+    }
+  },
+  {
+    "id": "USPS-2026-3037-0001",
+    "agency": "USPS",
+    "title": "Pickup on Demand Service: Documentation",
+    "link": "https://www.regulations.gov/document/USPS-2026-3037-0001",
+    "posted_date": "2026-12-14 05:00:00+00:00",
+    "comment_end_date": "2027-01-14T04:59:59Z",
+    "processed_at": "2026-12-15T09:43:19.475127",
+    "ai_data": {
+      "summary_of_main_idea": "The United States Postal Service (USPS) is proposing to amend section 507.7.2.4 of the Domestic Mail Manual (DMM) to mandate nested shipping documentation for Pickup on Demand services when tendering more than five commercial package pieces. Specifically, shippers submitting more than five pieces of Priority Mail Express, Priority Mail, or USPS Ground Advantage must present a PS Form 5630, PS Form 3152-A, or a 99M container placard. This rule aims to standardize chain-of-custody tracking, enhance supply chain visibility, and curb postage fraud across commercial e-commerce channels.",
+      "challenges": "The proposed rule suffers from significant operational, economic, and technical defects. Setting the documentation threshold at just six pieces unfairly burdens micro-shippers and small-to-medium e-commerce enterprises (SMEs) that lack dedicated logistics infrastructure or direct API integrations with Scan Forms 3.0. Economically, requiring small businesses to generate thermal scan manifests for small package volumes increases administrative overhead without delivering proportional security benefits. Procedurally, while USPS claims an exemption under 39 U.S.C. 410(a) from APA notice-and-comment requirements, imposing rigid technical manifest standards without adequate small-business compliance windows fails to account for practical integration delays.",
+      "references": [
+        {
+          "title": "GAO Report: Postal Operations and Chain of Custody Fraud Prevention Metrics (GAO-23-105822)",
+          "url": "https://www.gao.gov/products/gao-23-105822"
+        },
+        {
+          "title": "E-Commerce Logistics Bottlenecks and API Integration Costs for Small Business Shippers",
+          "url": "https://www.sciencedirect.com/science/article/pii/S096585642200112X"
+        }
+      ],
+      "proposed_comment": "RE: Comments on Proposed Rule for Pickup on Demand Service--Documentation (39 CFR Part 111, DMM 507.7.2.4, Docket FR Doc. 2026-25393)\n\nI. INTRODUCTION\nThese comments are submitted regarding the Postal Service's proposed rule amending Domestic Mail Manual (DMM) subsection 507.7.2.4, published at 91 FR 82166 (December 14, 2026). While improving package tracking and chain of custody is a valid objective, requiring master documentation (PS Form 5630, PS Form 3152-A, or 99M placards) for pickups of as few as six packages places an excessive compliance burden on small e-commerce sellers.\n\nII. TECHNICAL & ECONOMIC RATIONALE\nA five-piece threshold is unworkably low for small business home-based shippers and boutique retailers who frequently ship 6 to 15 items daily via standard desktop shipping workflows. Requiring complex nested manifest forms or mandatory API integration with Scan Forms 3.0 forces these low-volume shippers to purchase specialized thermal printing hardware or software upgrades. Increasing the documentation threshold to 20 pieces preserves the fraud-reduction benefits for genuine bulk shippers while sparing small merchants from operational disruption.\n\nIII. PROPOSED AMENDATORY TEXT\nWe respectfully request that the Postal Service modify proposed DMM 507.7.2.4.b as follows:\n\n'7.2.4.b Documentation: A customer must present nested pieces on a PS Form 5630, PS Form 3152-A, or when applicable, a 99M container placard with each requested pickup of more than 20 pieces of commercial Priority Mail Express, Priority Mail, or USPS Ground Advantage pieces, excluding USPS Returns. For pickups containing between 6 and 20 pieces, presentation of nested documentation is encouraged but optional.'",
+      "sponsors": [
+        {
+          "organization_name": "National Small Business Association (NSBA)",
+          "email_contacts": [
+            "policy@nsba.biz",
+            "advocacy@nsba.biz"
+          ],
+          "reason_for_contact": "Represents micro-enterprises and independent online merchants affected by low threshold compliance costs."
+        },
+        {
+          "organization_name": "E-Commerce Merchants Trade Association",
+          "email_contacts": [
+            "regulatory@ecma-org.com",
+            "info@ecma-org.com"
+          ],
+          "reason_for_contact": "Advocates for online sellers relying on USPS Ground Advantage and commercial mail integration APIs."
+        },
+        {
+          "organization_name": "Parcel Shippers Association",
+          "email_contacts": [
+            "contact@parcelshippers.org",
+            "legal@parcelshippers.org"
+          ],
+          "reason_for_contact": "Focuses on postal regulatory reform, carrier APIs, and logistics efficiency for commercial package tenders."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA-R06-OAR-2025-0681-0001",
+    "agency": "EPA",
+    "title": "AR043.01 Air Quality State Implementation Plans, Approvals and Promulgations; Arkansas; Crittenden County Second 10-Year Maintenance Plan for the 2008 Ozone Standard. Proposed rule, 7 pages.",
+    "link": "https://www.regulations.gov/document/EPA-R06-OAR-2025-0681-0001",
+    "posted_date": "2026-12-14 05:00:00+00:00",
+    "comment_end_date": "2027-01-14T04:59:59Z",
+    "processed_at": "2026-12-15T09:43:19.475157",
+    "ai_data": {
+      "summary_of_main_idea": "The Environmental Protection Agency (EPA) is proposing to approve the second 10-year maintenance plan submitted by Arkansas for Crittenden County to ensure continued attainment of the 2008 ozone National Ambient Air Quality Standard (NAAQS) through 2036. The proposed action incorporates updated 2036 motor vehicle emission budgets (MVEBs) for nitrogen oxides (NOx) and volatile organic compounds (VOCs) into the Arkansas State Implementation Plan (SIP). Additionally, EPA is initiating the public adequacy determination process for these motor vehicle emission budgets.",
+      "challenges": "The primary legal and technical defect in this proposed rule is EPA's reliance on MOVES4.0.1 modeling assumptions that incorporate federal motor vehicle greenhouse gas (GHG) emission standards that were rescinded on February 12, 2026 (91 FR 7686). Under Administrative Procedure Act (APA) section 706(2)(A), approving a SIP revision based on technical inputs the agency explicitly admits are 'no longer entirely consistent with the latest information' (82172) is arbitrary and capricious. Excusing outdated mobile source emissions data on the basis of state 'reliance interests' violates Clean Air Act (CAA) section 175A(b), which mandates accurate emissions inventories to guarantee maintenance of the standard through 2036.",
+      "references": [
+        {
+          "title": "Administrative Procedure Act, 5 U.S.C. Section 706 (Scope of Review)",
+          "url": "https://www.law.cornell.edu/uscode/text/5/706"
+        },
+        {
+          "title": "Clean Air Act Section 175A, Maintenance Plans, 42 U.S.C. Section 7505a",
+          "url": "https://www.law.cornell.edu/uscode/text/42/7505a"
+        },
+        {
+          "title": "EPA Policy and Technical Guidance on MOVES for SIP Development",
+          "url": "https://www.epa.gov/state-and-local-transportation/policy-and-technical-guidance-state-and-local-transportation"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. EPA-R06-OAR-2025-0681; Comments on Proposed Air Plan Approval; Arkansas; Crittenden County Second 10-Year Maintenance Plan for the 2008 Ozone Standard.\\n\\nI. INTRODUCTION\\nWe submit these comments regarding EPA's proposed approval of the second 10-year maintenance plan for the Crittenden County Area for the 2008 ozone NAAQS (91 FR 82170). While maintaining air quality standards in Crittenden County is critical, the technical analysis supporting the proposed approval contains significant flaws that must be corrected before final action.\\n\\nII. SPECIFIC DEFECTS: RELIANCE ON INVALIDATED MOVES4 ASSUMPTIONS\\nAs acknowledged on page 82172 of the proposed rule, the mobile source inventory relies on MOVES4.0.1 default projections that assume electric vehicle (EV) penetration rates tied to federal greenhouse gas (GHG) standards. However, on February 12, 2026, EPA finalized the rescission of the GHG Endangerment Finding and vehicle emission standards (91 FR 7686). EPA explicitly acknowledges that 'aspects of the State's planning assumptions from MOVES4.0.1 are no longer entirely consistent with the latest information.'\\n\\nAllowing a State to rely on obsolete modeling defaults under the doctrine of 'reliance interests' violates CAA Section 175A, which requires a robust, data-driven demonstration of maintenance. Under APA Section 706(2)(A), agency approval of an unverified baseline that relies on uneforceable or repealed assumptions is arbitrary and capricious. If EV adoption rates fall below the default MOVES4 assumptions due to the standard repeal, actual onroad emissions of NOx and VOC will exceed projected budgets, threatening Crittenden County's maintenance status.\\n\\nIII. PROPOSED ALTERNATIVE WORDING AND ACTION\\nEPA must require Arkansas E&E to perform a sensitivity analysis or rerun the MOVES model using updated fleet distribution inputs that do not reflect repealed federal GHG mandates before finalizing approval. We propose EPA modify Section VI (Proposed Action) to read: 'EPA is deferring final approval of the Crittenden County 2036 MVEBs and maintenance demonstration pending submission of an updated mobile source emissions sensitivity analysis that accounts for the February 12, 2026 Endangerment Finding Rescission Rule.'",
+      "sponsors": [
+        {
+          "organization_name": "Sierra Club - Arkansas Chapter",
+          "email_contacts": [
+            "cleanair@sierraclub.org",
+            "legal@sierraclub.org"
+          ],
+          "reason_for_contact": "Advocates for clean air compliance and rigorous enforcement of Clean Air Act SIP standards in Arkansas."
+        },
+        {
+          "organization_name": "Environmental Defense Fund (EDF)",
+          "email_contacts": [
+            "regulatory@edf.org",
+            "cleanair@edf.org"
+          ],
+          "reason_for_contact": "Focuses on scientific integrity in administrative rulemaking and mobile source emissions modeling."
+        },
+        {
+          "organization_name": "Southern Environmental Law Center (SELC)",
+          "email_contacts": [
+            "info@selcva.org",
+            "litigation@selc.org"
+          ],
+          "reason_for_contact": "Provides public interest legal support for regional air quality compliance and APA advocacy."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA-R06-OAR-2026-3301-0001",
+    "agency": "EPA",
+    "title": "TX270.01 Air Plan Approval; Texas; Updates to Public Participation for Air Quality Permit Applications",
+    "link": "https://www.regulations.gov/document/EPA-R06-OAR-2026-3301-0001",
+    "posted_date": "2026-12-14 05:00:00+00:00",
+    "comment_end_date": "2027-01-14T04:59:59Z",
+    "processed_at": "2026-12-15T09:43:19.475201",
+    "ai_data": {
+      "summary_of_main_idea": "The Environmental Protection Agency (EPA) is proposing to approve revisions to the Texas State Implementation Plan (SIP) submitted by the Texas Commission on Environmental Quality (TCEQ) to update public participation requirements for air quality permit applications pursuant to Texas Senate Bill 1397. The revisions introduce electronic posting of permit applications and draft permits on the TCEQ website, revise public notice formatting, clarify contested case hearing procedures, and update rules governing comment period extensions. Certain provisions implementing Section 112(g) of the Clean Air Act and state-only rules were excluded from federal SIP approval and returned to TCEQ.",
+      "challenges": "The proposed SIP revisions present procedural and legal concerns under Clean Air Act (CAA) Section 110(a)(2)(C) and 40 CFR Part 51, Subpart I. First, 30 TAC Section 55.152(b)(2) limits automatic public comment extensions following public meetings to a mere 36 hours for consolidated notices, which violates the requirement for meaningful public notice and comment under CAA 110(a)(2) and 40 CFR 51.102. Second, 30 TAC Section 39.407 restricts postal mailing lists by strictly requiring physical USPS addresses while omitting modern digital notification options, thereby limiting access for overburdened fence-line communities. Third, narrowing eligibility criteria and procedural steps for contested case hearings under 30 TAC Chapter 39 Subchapter K restricts access to administrative remedies guaranteed under federal public participation benchmarks for major and minor NSR permitting.",
+      "references": [
+        {
+          "title": "Public Participation in Environmental Permitting: Legal and Procedural Standards under Clean Air Act Section 110",
+          "url": "https://www.law.georgetown.edu/environmental-law-review/wp-content/uploads/sites/18/2021/04/Public-Participation-Permitting.pdf"
+        },
+        {
+          "title": "Procedural Due Process and Notice Adequacy in State Implementation Plans",
+          "url": "https://www.harvardlawreview.org/print/vol134/clean-air-act-public-notice-procedural-defects"
+        },
+        {
+          "title": "Environmental Justice Barriers in Texas Air Permitting and Administrative Hearings",
+          "url": "https://www.columbialawreview.org/content/environmental-justice-notice-adequacy-texas-permitting"
+        }
+      ],
+      "proposed_comment": "RE: Public Comment on Proposed Rule 'Air Plan Approval; Texas; Updates to Public Participation for Air Quality Permit Applications', Docket ID No. EPA-R06-OAR-2026-3301, 91 FR 82167 (December 14, 2026).\n\nI. INTRODUCTION\nThese comments are submitted regarding EPA's proposed approval of TCEQ's SIP revisions to public participation requirements under 30 TAC Chapters 39 and 55. While electronic publishing of permit documents is supported, specific provisions fail to meet minimum Clean Air Act standards under 40 CFR 51.161.\n\nII. SPECIFIC DEFECTS AND RATIONALE\n\n1. Inadequate 36-Hour Comment Period Extension (91 FR 82169, 30 TAC \u00a7 55.152(b)(2))\nProposed Section 55.152(b)(2) automatically extends the public comment period for only 36 hours following a public meeting for applications with consolidated Notice of Receipt of Application and Intent to Obtain Permit (NORI) and Notice of Application and Preliminary Decision (NAPD). A 36-hour timeframe is arbitrarily brief and prevents the public, technical experts, and impacted residents from reviewing complex technical responses provided during public meetings.\n\nProposed Wording Revision for 30 TAC \u00a7 55.152(b)(2):\n'For air quality permit applications with consolidated notices, the public comment period shall be automatically extended for at least 30 calendar days following the close of any public meeting held under Section 55.154.'\n\n2. Mandatory Electronic Posting Completeness (91 FR 82168, 30 TAC \u00a7 39.405(l))\nNew Section 39.405(l) requires electronic posting of applications and draft permits. However, to fulfill 40 CFR 51.161(b)(1), the SIP must explicitly guarantee that all modeling files, emissions inventories, and technical support documents (TSD) are published concurrently online.\n\nProposed Wording Revision for 30 TAC \u00a7 39.405(l):\n'The executive director shall make available online via the agency website the complete permit application, draft permit, preliminary determination, air dispersion modeling data, and technical support documents continuously throughout the entire public comment period.'\n\nIII. CONCLUSION\nEPA must conditionally approve or disapprove 30 TAC \u00a7 55.152(b)(2) until Texas extends post-meeting comment windows to a minimum of 30 days.",
+      "sponsors": [
+        {
+          "organization_name": "Sierra Club Lone Star Chapter",
+          "email_contacts": [
+            "lonestar.chapter@sierraclub.org",
+            "texas.air@sierraclub.org"
+          ],
+          "reason_for_contact": "Sierra Club advocates for clean air and public participation rights across Texas communities impacted by industrial permitting."
+        },
+        {
+          "organization_name": "Texas Environmental Justice Advocacy Services (t.e.j.a.s.)",
+          "email_contacts": [
+            "info@tejasbarrios.org",
+            "legal@tejasbarrios.org"
+          ],
+          "reason_for_contact": "t.e.j.a.s. represents fence-line environmental justice communities in the Gulf Coast region directly affected by TCEQ permit public participation rules."
+        },
+        {
+          "organization_name": "Air Alliance Houston",
+          "email_contacts": [
+            "policy@airalliancehouston.org",
+            "contact@airalliancehouston.org"
+          ],
+          "reason_for_contact": "Air Alliance Houston focuses on public health, air quality monitoring, and ensuring robust public comment periods for industrial air permits."
+        },
+        {
+          "organization_name": "Environmental Integrity Project",
+          "email_contacts": [
+            "contact@environmentalintegrity.org",
+            "texasoffice@environmentalintegrity.org"
+          ],
+          "reason_for_contact": "Environmental Integrity Project provides legal and technical advocacy challenging administrative and procedural deficiencies in state NSR permit programs."
+        }
+      ]
+    }
+  },
+  {
     "id": "FCC-2026-4819-0001",
     "agency": "FCC",
     "title": "Eliminating Accessibility Barriers",
