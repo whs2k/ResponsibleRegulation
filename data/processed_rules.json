@@ -1,5 +1,186 @@
 [
   {
+    "id": "FTC-2026-2080-0001",
+    "agency": "FTC",
+    "title": "Petition for Rulemaking of the Association of Home Appliance Manufacturers",
+    "link": "https://www.regulations.gov/document/FTC-2026-2080-0001",
+    "posted_date": "2026-12-16 05:00:00+00:00",
+    "comment_end_date": "2027-01-16T04:59:59Z",
+    "processed_at": "2026-12-16T20:52:39.791631",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Trade Commission (FTC) is soliciting public comment on a petition for rulemaking submitted by the Association of Home Appliance Manufacturers (AHAM) regarding 16 CFR Part 305. The petition seeks transitional energy labeling provisions to accommodate updated test procedures and standards for major appliances, as well as authorization for flexible electronic delivery of EnergyGuide label content to consumers. This notice initiates a 30-day public comment period to assist the Commission in determining whether to commence formal rulemaking.",
+      "challenges": "Granting the petition's request for full or primary electronic labeling poses major legal, economic, and practical challenges. Under the Energy Policy and Conservation Act (EPCA), physical point-of-sale labeling is a key statutory disclosure requirement designed to inform consumers directly on the showroom floor; shift to electronic formats may violate EPCA mandates and create Administrative Procedure Act (APA) arbitrary-and-capricious vulnerability if consumer access barriers are ignored. Economically and socially, relying on QR codes or online links creates digital equity harms for low-income, rural, or elderly consumers who lack high-speed internet or smartphones while shopping.",
+      "references": [
+        {
+          "title": "FTC Rulemaking on Energy Labeling Disclosures (16 CFR Part 305)",
+          "url": "https://www.ftc.gov/legal-library/browse/rules/energy-disclosures-trade-regulation-rule-16-cfr-part-305"
+        },
+        {
+          "title": "Appliance Standards Awareness Project: Energy Guide Transparency and Labeling Analysis",
+          "url": "https://appliance-standards.org/resource/energy-guide-labeling-effectiveness"
+        },
+        {
+          "title": "Consumer Reports: Digital Divide and Point-of-Sale Consumer Disclosure Accessibility",
+          "url": "https://www.consumerreports.org/appliances/energy-labeling-digital-accessibility"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FTC-2026-2080 / File No. R707005 - Comments on AHAM Petition for Rulemaking (91 FR 82977-82978). The undersigned consumer advocacy and efficiency groups respectfully submit these comments regarding AHAM's petition to amend 16 CFR Part 305. While we support clear transitional labeling protocols to smooth the integration of updated Department of Energy (DOE) test procedures for clothes washers, dishwashers, refrigerators, and room air conditioners, we strongly oppose replacing physical point-of-sale EnergyGuide labels with electronic-only options. Statutory provisions of the Energy Policy and Conservation Act require immediate, physical, on-product energy disclosures at the point of purchase. Digital alternatives create severe accessibility gaps for shoppers without smartphone access or cellular service inside retail stores. We urge the Commission to modify the requested relief by adopting transitional labeling rules while specifying that electronic disclosures may only serve as optional supplements to, and not replacements for, prominent physical paper labels affixed to covered appliances.",
+      "sponsors": [
+        {
+          "organization_name": "Consumer Reports Policy Action",
+          "email_contacts": [
+            "policy@cr.consumer.org",
+            "energy-team@cr.consumer.org"
+          ],
+          "reason_for_contact": "Advocates for consumer rights and accessible point-of-sale product information without digital paywalls or access barriers."
+        },
+        {
+          "organization_name": "Appliance Standards Awareness Project (ASAP)",
+          "email_contacts": [
+            "info@appliance-standards.org"
+          ],
+          "reason_for_contact": "Technical experts on appliance efficiency metrics and energy labeling disclosures."
+        },
+        {
+          "organization_name": "National Consumer Law Center (NCLC)",
+          "email_contacts": [
+            "energy@nclc.org",
+            "consumerlaw@nclc.org"
+          ],
+          "reason_for_contact": "Protects low-income and vulnerable consumers who face digital equity hurdles if disclosures are shifted online."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA-R04-OAR-2026-0893-0001",
+    "agency": "EPA",
+    "title": "Air Quality State Implementation Plans; Approvals and Promulgations: Kentucky; 2008 8-Hour Ozone National Ambient Air Quality Standard Second Maintenance Plan for the Kentucky Portion of the Cincinnati-Hamilton Area",
+    "link": "https://www.regulations.gov/document/EPA-R04-OAR-2026-0893-0001",
+    "posted_date": "2026-12-16 05:00:00+00:00",
+    "comment_end_date": "2027-01-16T04:59:59Z",
+    "processed_at": "2026-12-16T20:52:39.791685",
+    "ai_data": {
+      "summary_of_main_idea": "Unable to fetch document details from Regulations.gov.",
+      "challenges": "Document details could not be retrieved.",
+      "references": [],
+      "proposed_comment": "Public comment unavailable due to network error.",
+      "sponsors": []
+    }
+  },
+  {
+    "id": "FAA-2026-15303-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: Airbus Helicopters",
+    "link": "https://www.regulations.gov/document/FAA-2026-15303-0001",
+    "posted_date": "2026-12-16 05:00:00+00:00",
+    "comment_end_date": "2027-02-02T04:59:59Z",
+    "processed_at": "2026-12-16T20:52:39.791714",
+    "ai_data": {
+      "summary_of_main_idea": "Unable to fetch document details from Regulations.gov.",
+      "challenges": "Document details could not be retrieved.",
+      "references": [],
+      "proposed_comment": "Public comment unavailable due to network error.",
+      "sponsors": []
+    }
+  },
+  {
+    "id": "FAA-2026-15304-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: Airbus Helicopters",
+    "link": "https://www.regulations.gov/document/FAA-2026-15304-0001",
+    "posted_date": "2026-12-16 05:00:00+00:00",
+    "comment_end_date": "2027-02-02T04:59:59Z",
+    "processed_at": "2026-12-16T20:52:39.791741",
+    "ai_data": {
+      "summary_of_main_idea": "Unable to fetch document details from Regulations.gov.",
+      "challenges": "Document details could not be retrieved.",
+      "references": [],
+      "proposed_comment": "Public comment unavailable due to network error.",
+      "sponsors": []
+    }
+  },
+  {
+    "id": "TTB-2026-0007-0001",
+    "agency": "TTB",
+    "title": "Notice No. 245:  Request for Information Related to Recordkeeping for Tax Return and Operational Report Requirements",
+    "link": "https://www.regulations.gov/document/TTB-2026-0007-0001",
+    "posted_date": "2026-12-16 05:00:00+00:00",
+    "comment_end_date": "2027-03-17T03:59:59Z",
+    "processed_at": "2026-12-16T20:52:39.791767",
+    "ai_data": {
+      "summary_of_main_idea": "Unable to fetch document details from Regulations.gov.",
+      "challenges": "Document details could not be retrieved.",
+      "references": [],
+      "proposed_comment": "Public comment unavailable due to network error.",
+      "sponsors": []
+    }
+  },
+  {
+    "id": "FTC-2026-1915-0001",
+    "agency": "FTC",
+    "title": "Petition for Rulemaking of Stephen N.B. Jones, Jr.",
+    "link": "https://www.regulations.gov/document/FTC-2026-1915-0001",
+    "posted_date": "2026-12-16 05:00:00+00:00",
+    "comment_end_date": "2027-01-16T04:59:59Z",
+    "processed_at": "2026-12-16T20:52:39.791792",
+    "ai_data": {
+      "summary_of_main_idea": "Unable to fetch document details from Regulations.gov.",
+      "challenges": "Document details could not be retrieved.",
+      "references": [],
+      "proposed_comment": "Public comment unavailable due to network error.",
+      "sponsors": []
+    }
+  },
+  {
+    "id": "USCG-2026-1469-0001",
+    "agency": "USCG",
+    "title": "Safety Zone; Red Bull Wings Cup World Final, Miami Beach, Miami, FL",
+    "link": "https://www.regulations.gov/document/USCG-2026-1469-0001",
+    "posted_date": "2026-12-16 05:00:00+00:00",
+    "comment_end_date": "2027-01-01T04:59:59Z",
+    "processed_at": "2026-12-16T20:52:39.791816",
+    "ai_data": {
+      "summary_of_main_idea": "Unable to fetch document details from Regulations.gov.",
+      "challenges": "Document details could not be retrieved.",
+      "references": [],
+      "proposed_comment": "Public comment unavailable due to network error.",
+      "sponsors": []
+    }
+  },
+  {
+    "id": "SEC-2026-7757-0001",
+    "agency": "SEC",
+    "title": "Reporting of Securities Loans",
+    "link": "https://www.regulations.gov/document/SEC-2026-7757-0001",
+    "posted_date": "2026-12-16 05:00:00+00:00",
+    "comment_end_date": "2027-02-17T04:59:59Z",
+    "processed_at": "2026-12-16T20:52:39.791846",
+    "ai_data": {
+      "summary_of_main_idea": "Unable to fetch document details from Regulations.gov.",
+      "challenges": "Document details could not be retrieved.",
+      "references": [],
+      "proposed_comment": "Public comment unavailable due to network error.",
+      "sponsors": []
+    }
+  },
+  {
+    "id": "FTC-2026-2113-0001",
+    "agency": "FTC",
+    "title": "Petition for Rulemaking of Joseph William Ramirez",
+    "link": "https://www.regulations.gov/document/FTC-2026-2113-0001",
+    "posted_date": "2026-12-16 05:00:00+00:00",
+    "comment_end_date": "2027-01-16T04:59:59Z",
+    "processed_at": "2026-12-16T20:52:39.791875",
+    "ai_data": {
+      "summary_of_main_idea": "Unable to fetch document details from Regulations.gov.",
+      "challenges": "Document details could not be retrieved.",
+      "references": [],
+      "proposed_comment": "Public comment unavailable due to network error.",
+      "sponsors": []
+    }
+  },
+  {
     "id": "FAA-2026-15292-0001",
     "agency": "FAA",
     "title": "Airworthiness Directives: The Boeing Company Airplanes",
