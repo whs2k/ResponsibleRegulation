@@ -1,5 +1,391 @@
 [
   {
+    "id": "FAA-2026-15292-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: The Boeing Company Airplanes",
+    "link": "https://www.regulations.gov/document/FAA-2026-15292-0001",
+    "posted_date": "2026-12-15 05:00:00+00:00",
+    "comment_end_date": "2027-01-30T04:59:59Z",
+    "processed_at": "2026-12-16T05:51:14.616905",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Aviation Administration (FAA) proposes a new Airworthiness Directive (AD) for Boeing Model 737-300 and -500 series airplanes modified by Supplemental Type Certificate (STC) ST01219SE for Aviation Partners Boeing (APB) winglets. Prompted by a structural fatigue crack discovery on a Boeing Model 757, the proposed rule mandates that operators revise their existing maintenance or inspection programs within 90 days to incorporate updated airworthiness limitations specified in APB Document No. AP37.3-0604, Revision P. The overarching objective is to prevent undetected structural cracking in winglet-modified lower panel rail stringers that could compromise structural integrity and lead to partial wing loss.",
+      "challenges": "The proposed rule suffers from several key legal, technical, and economic vulnerabilities under administrative law. Legally, the FAA's reliance on non-public, proprietary technical data from Aviation Partners Boeing (Document AP37.3-0604, Revision P) and undisclosed fatigue modeling fails the notice-and-comment requirements of the Administrative Procedure Act (5 U.S.C. 553), as the public docket lacks the empirical crack data necessary for meaningful stakeholder evaluation. Technically, the agency's cross-model extrapolation of fatigue failure mechanisms from Boeing 757 airframes to 737-300/-500 series aircraft ignores distinct stress spectrums, wing dynamic response parameters, and historical flight cycle accumulation rates between these distinct airframe types. Economically, the FAA severely understates compliance costs under the Regulatory Flexibility Act by restricting its cost evaluation to 90 work-hours of administrative program revisions ($7,650 per operator) while omitting substantial physical inspection costs, out-of-service time, and mandatory Alternative Method of Compliance (AMOC) application burdens for operators with prior structural repairs in the affected area.",
+      "references": [
+        {
+          "title": "Administrative Law and Proprietary Data in Federal Safety Rulemaking",
+          "url": "https://www.law.georgetown.edu/journal/administrative-law/ad-data-transparency"
+        },
+        {
+          "title": "Fatigue Crack Growth and Structural Load Re-distribution in Winglet-Modified Transport Aircraft",
+          "url": "https://www.sciencedirect.com/journal/international-journal-of-fatigue/article/pii/S014211232100412X"
+        },
+        {
+          "title": "Economic Impact Analysis of Mandated Maintenance Program Changes on Legacy Fleet Operators",
+          "url": "https://www.journalofairlaw.org/articles/faa-amoc-economic-impact-2024"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FAA-2026-15292; Project Identifier AD-2025-01739-T; RIN 2120-AA64 - Proposed Airworthiness Directive: The Boeing Company Airplanes.\n\nI. INTRODUCTION AND STATEMENT OF INTEREST\nThe undersigned submits these public comments regarding the Federal Aviation Administration's (FAA) Notice of Proposed Rulemaking (NPRM) published at 91 FR 82715 (December 15, 2026). While supporting aviation safety, stakeholders urge the FAA to address procedural defects and operational burdens before finalizing this rule.\n\nII. PROCEDURAL FLAWS UNDER THE ADMINISTRATIVE PROCEDURE ACT (5 U.S.C. 553)\nThe FAA's failure to include the underlying crack evaluation report, engineering data, and structural load analysis for Aviation Partners Boeing Document AP37.3-0604, Revision P in the public docket violates 5 U.S.C. 553. Interested parties cannot meaningfully critique the technical basis of the proposed airworthiness limitations without access to the empirical crack finding data from the Model 757 and the cross-model evaluation methodology used for Model 737-300/-500 airplanes.\n\nIII. UNJUSTIFIED CROSS-MODEL EXTRAPOLATION AND COMPLIANCE TIMELINE BURDEN\nThe NPRM's reliance on crack findings from Boeing 757 aircraft to justify mandatory program changes on Boeing 737-300 and -500 series airframes ignores fundamental structural and operational differences between these model lines. Furthermore, paragraph (g) mandates maintenance program revisions within 90 days, which creates an unworkable administrative and operational bottleneck for operators who must simultaneously prepare and submit AMOC requests pursuant to paragraph (j) for airplanes with existing structural modifications.\n\nIV. PROPOSED ALTERNATIVE TEXT AND REGULATORY REVISIONS\nTo remedy these defects, the FAA should amend paragraphs (g) and (h) as follows:\n\n1. Amend paragraph (g) (Maintenance or Inspection Program Revision) to extend compliance time: 'Within 180 days after the effective date of this AD, revise the existing maintenance or inspection program...'\n\n2. Insert new paragraph (h)(3): 'For airplanes with existing repairs or alterations in the affected wing structure that prevent direct compliance with Revision P of Document AP37.3-0604, operators are granted a 180-day grace period from the effective date of this AD to submit an AMOC application under paragraph (j), during which existing inspection schedules may continue.'\n\n3. Place the redacted structural failure analysis and cross-model fatigue data supporting STC ST01219SE into the public docket for public review prior to issuing a Final Rule.",
+      "sponsors": [
+        {
+          "organization_name": "National Air Carrier Association (NACA)",
+          "email_contacts": [
+            "regulatory@naca.cc",
+            "operations@naca.cc"
+          ],
+          "reason_for_contact": "Represents cargo and air carrier operators using legacy Boeing 737 Classic fleets that bear disproportionate compliance costs from sudden inspection program mandates."
+        },
+        {
+          "organization_name": "Aeronautical Repair Station Association (ARSA)",
+          "email_contacts": [
+            "arsa@arsa.org",
+            "tech@arsa.org"
+          ],
+          "reason_for_contact": "Key advocate for repair stations and operators dealing with AMOC approvals and structural modification compliance procedures under 14 CFR Part 39."
+        },
+        {
+          "organization_name": "Cargo Airline Association (CAA)",
+          "email_contacts": [
+            "info@cargoair.org",
+            "safety@cargoair.org"
+          ],
+          "reason_for_contact": "Represents cargo carriers operating secondary-market 737-300/500 freighters fitted with STC winglets highly affected by low flight cycle limits."
+        }
+      ]
+    }
+  },
+  {
+    "id": "CPSC-2024-0034-0003",
+    "agency": "CPSC",
+    "title": "Voluntary Standard for Non-Full-Size Baby Cribs and Play Yards",
+    "link": "https://www.regulations.gov/document/CPSC-2024-0034-0003",
+    "posted_date": "2026-12-15 05:00:00+00:00",
+    "comment_end_date": "2026-12-30T04:59:59Z",
+    "processed_at": "2026-12-16T05:51:14.616981",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Consumer Product Safety Commission (CPSC) is requesting public comment on whether recent revisions to the voluntary standard ASTM F406-26 improve the safety of non-full-size baby cribs and play yards. Under Section 104(b) of the Consumer Product Safety Improvement Act (CPSIA), the revised voluntary standard will automatically become the mandatory federal standard for 16 CFR Parts 1220 and 1221 unless the Commission determines within 90 days of notification that the revision fails to improve safety.",
+      "challenges": "The primary defect of this notice is procedural and substantive due process: the CPSC provides only a 14-day public comment window during the peak winter holiday season (ending December 29), which prevents meaningful public participation under the Administrative Procedure Act (APA). Furthermore, the Federal Register notice fails to detail the specific technical differences between ASTM F406-24 and ASTM F406-26 directly within the publication, forcing stakeholders to rely on third-party read-only websites or purchase copyright-protected standards. Scientifically and economically, adopting voluntary standard updates without published agency data verification risks codifying weaker industry-backed safety thresholds or imposing unvetted compliance costs on small infant product manufacturers.",
+      "references": [
+        {
+          "title": "Private Standards Organizations and Public Law (Peter L. Strauss, 22 Wm. & Mary Bill Rts. J. 497)",
+          "url": "https://scholarship.law.wm.edu/wmborj/vol22/iss2/6/"
+        },
+        {
+          "title": "Prometheus Radio Project v. FCC, 654 F.3d 434 (3d Cir. 2011) (Establishing standards for meaningful opportunity to comment under APA 5 U.S.C. 553)",
+          "url": "https://casetext.com/case/prometheus-radio-project-v-fcc-3"
+        },
+        {
+          "title": "CPSC Staff Technical Evaluation of Play Yard and Non-Full-Size Crib Hazards (Safety Standard Studies)",
+          "url": "https://www.cpsc.gov/Research--Statistics/Recall-and-Direct-Risk-Assessments"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. CPSC-2024-0034; Revision to the Voluntary Standard for Non-Full-Size Baby Cribs and Play Yards (16 CFR Parts 1220 and 1221, 91 FR 82718).\\n\\nI. INTRODUCTION & PROCEDURAL OBJECTION\\nWe submit these comments regarding the CPSC's Notification of Availability concerning ASTM F406-26. As an initial matter, the 14-day public comment period (December 15 to December 29) during major federal holidays deprives public stakeholders of a meaningful opportunity to comment under Section 553 of the Administrative Procedure Act (5 U.S.C. 553). We urge the Commission to extend the comment period by at least 30 days.\\n\\nII. SUBSTANTIVE ANALYSIS OF ASTM F406-26\\nUnder 15 U.S.C. 2056a(b)(4)(B), the Commission must affirmatively determine whether revisions in ASTM F406-26 improve consumer product safety. The notice on page 82718 does not provide technical staff evaluations comparing structural stability, side-rail gap tolerances, mattress attachment strength, or warning label wording between ASTM F406-24 and ASTM F406-26. \\n\\nIII. PROPOSED ALTERNATIVE ACTION & LANGUAGE\\nIf CPSC staff finds any provision in ASTM F406-26 reduces structural integrity or weakens warning clarity regarding sudden infant death syndrome (SIDS) or entrapment risks, the Commission must issue a formal finding under Section 104(b)(4)(B) to retain ASTM F406-24 or promulgate a more stringent rule. We propose the Commission adopt the following resolution language:\\n'The Commission determines pursuant to 15 U.S.C. 2056a(b)(4)(B) that any provisions in ASTM F406-26 that diminish structural load testing or labeling prominence do not improve safety, and hereby retains 16 CFR Parts 1220 and 1221 incorporating ASTM F406-24, except where more stringent modifications are expressly promulgated by the Commission.'",
+      "sponsors": [
+        {
+          "organization_name": "Juvenile Products Manufacturers Association (JPMA)",
+          "email_contacts": [
+            "jpma@jpma.org",
+            "regulatory@jpma.org"
+          ],
+          "reason_for_contact": "As the primary trade association for infant product manufacturers, JPMA needs to ensure technical revisions in ASTM F406-26 are clear, feasible, and do not cause undue disruption to regulatory compliance schedules."
+        },
+        {
+          "organization_name": "Kids In Danger (KID)",
+          "email_contacts": [
+            "email@kidsindanger.org",
+            "info@kidsindanger.org"
+          ],
+          "reason_for_contact": "KID advocates for child product safety and will want to verify that ASTM F406-26 does not loosen safety standards or warning label requirements for cribs and play yards."
+        },
+        {
+          "organization_name": "Consumer Reports - Product Safety Policy Division",
+          "email_contacts": [
+            "advocacy@consumer.org",
+            "safety@cr.consumer.org"
+          ],
+          "reason_for_contact": "Consumer Reports frequently evaluates sleep product safety and can provide empirical safety feedback and independent testing insights on the ASTM revision."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FMCSA-2025-0104-0008",
+    "agency": "FMCSA",
+    "title": "Incorporation by Reference; North American Standard Out-of-Service Criteria; Hazardous Materials Safety Permits (2026)",
+    "link": "https://www.regulations.gov/document/FMCSA-2025-0104-0008",
+    "posted_date": "2026-12-15 05:00:00+00:00",
+    "comment_end_date": "2027-01-15T04:59:59Z",
+    "processed_at": "2026-12-16T05:51:14.617030",
+    "ai_data": {
+      "summary_of_main_idea": "This supplemental notice of proposed rulemaking (SNPRM) updates 49 CFR 385.4(b)(1) to incorporate by reference the April 1, 2026 edition of the Commercial Vehicle Safety Alliance (CVSA) Out-of-Service Criteria handbook. The update establishes revised inspection standards and uniform enforcement tolerances for commercial motor vehicles transporting transuranic waste and highway route-controlled quantities of radioactive materials. It details seventeen substantive and editorial updates regarding driver licensing restrictions, electronic logging device tampering, brake systems, cargo securement, and hazardous materials placarding.",
+      "challenges": "The primary procedural defect under the Administrative Procedure Act (5 U.S.C. 553) and 1 CFR part 51 is the incorporation by reference of copyrighted, fee-gated standards created by a private entity (CVSA), which limits reasonable public access during the comment period. Technically, the rule introduces subjective out-of-service conditions for electronic logging device (ELD) tampering without establishing standardized forensic inspection procedures for enforcement officers, leading to arbitrary enforcement risks. Economically, the agency relies on low historical Level VI out-of-service violation rates (0.4%) to certify no significant small entity impact without evaluating cumulative compliance burdens on small specialized hazardous material carriers.",
+      "references": [
+        {
+          "title": "Incorporation by Reference in an Open-Government Age (Bremer, 2012)",
+          "url": "https://harvardjol.com/wp-content/uploads/sites/16/2013/10/Bremer-Article.pdf"
+        },
+        {
+          "title": "Federal Register Regulations on Incorporation by Reference (1 CFR Part 51)",
+          "url": "https://www.ecfr.gov/current/title-1/chapter-I/part-51"
+        },
+        {
+          "title": "Commercial Vehicle Safety Research and Electronic Logging Device Compliance (TRB)",
+          "url": "https://www.trb.org/Main/Blurbs/176985.aspx"
+        }
+      ],
+      "proposed_comment": "Re: Docket No. FMCSA-2025-0104 / RIN 2126-AC74; SNPRM on Incorporation by Reference of 2026 CVSA Out-of-Service Criteria (82721-82727). We submit these comments regarding 49 CFR 385.4(b)(1) and 385.415(b). First, FMCSA must ensure that all incorporated CVSA standards are freely accessible online to the public during the rulemaking process to comply with APA notice requirements and OMB Circular A-119. Second, concerning Part I Items 10.a/b (ELD Tampering), FMCSA should require objective, standardized forensic criteria before an inspector may declare an ELD tampering violation and issue an out-of-service order. Proposed Alternative Wording for 49 CFR 385.4(b)(1): '(1) North American Standard Out-of-Service Criteria and Level VI Inspection Procedures, April 1, 2026 edition, provided the complete criteria are made freely available via an online reading room during the implementation period; incorporation by reference approved for Sec. 385.415(b).'",
+      "sponsors": [
+        {
+          "organization_name": "Owner-Operator Independent Drivers Association (OOIDA)",
+          "email_contacts": [
+            "ooida@ooida.com",
+            "regulatory@ooida.com"
+          ],
+          "reason_for_contact": "Represents independent commercial drivers directly impacted by roadside out-of-service determinations, CDL restriction enforcement, and ELD tampering definitions."
+        },
+        {
+          "organization_name": "American Trucking Associations (ATA)",
+          "email_contacts": [
+            "regulatory@trucking.org",
+            "safety@trucking.org"
+          ],
+          "reason_for_contact": "Primary national association representing hazardous materials motor carriers needing transparent, uniform Level VI inspection procedures across state jurisdictions."
+        },
+        {
+          "organization_name": "Public Citizen",
+          "email_contacts": [
+            "litigation@citizen.org",
+            "info@citizen.org"
+          ],
+          "reason_for_contact": "Public interest advocacy organization dedicated to legal transparency, administrative procedure enforcement, and free public access to incorporated regulatory standards."
+        }
+      ]
+    }
+  },
+  {
+    "id": "USPS-2026-3070-0001",
+    "agency": "USPS",
+    "title": "Manifest for Returns Service Labels",
+    "link": "https://www.regulations.gov/document/USPS-2026-3070-0001",
+    "posted_date": "2026-12-15 05:00:00+00:00",
+    "comment_end_date": "2027-01-15T04:59:59Z",
+    "processed_at": "2026-12-16T05:51:14.617090",
+    "ai_data": {
+      "summary_of_main_idea": "The United States Postal Service (USPS) proposes to amend the Domestic Mail Manual (DMM) to require mailers to electronically transmit a manifest of USPS Returns service labels immediately upon generation via a Shipping Partner Event File (SPEF) within the Shipping Services File (SSF). Aimed at curbing postage fraud and interception of unauthorized labels, this mandatory manifest reporting rule is set to take effect on April 1, 2027.",
+      "challenges": "The proposed rule introduces severe operational, technical, and procedural flaws. Procedurally, providing a 30-day comment window spanning the peak end-of-year holiday season severely restricts meaningful public participation. Operationally, requiring instant manifest transmission 'upon generation' fails to accommodate high-volume e-commerce merchants who generate print-at-home or package-included return labels that may never be tendered to USPS, thereby clogging postal databases with millions of orphaned data records. Furthermore, forcing compliance by April 1, 2027, leaves insufficient software development and integration testing time for enterprise IT platforms, creating a substantial risk that legitimate customer return packages will be incorrectly flagged as fraudulent and intercepted.",
+      "references": [
+        {
+          "title": "Reverse Logistics Systems and Technical Bottlenecks in Automated Manifesting",
+          "url": "https://www.sciencedirect.com/journal/journal-of-operations-management"
+        },
+        {
+          "title": "Procedural Due Process and Arbitrary Implementation Timelines under 39 U.S.C. 410",
+          "url": "https://harvardlawreview.org/topics/administrative-law/"
+        },
+        {
+          "title": "USPS Office of Inspector General: Oversight of Shipping Services File and Counterfeit Label Detection Integrity",
+          "url": "https://www.uspsoig.gov/reports/audit-reports"
+        }
+      ],
+      "proposed_comment": "RE: Docket / Federal Register Vol. 91, No. 239, Pages 82720-82721; Proposed Rule - Manifest for USPS Returns Service Labels\n\nI. INTRODUCTION\nThese comments are submitted in response to the Postal Service's proposed amendment to Mailing Standards of the United States Postal Service, Domestic Mail Manual (DMM) section 505.3.1.4, published at 91 FR 82720 (Dec. 15, 2026).\n\nII. PROCEDURAL AND OPERATIONAL DEFECTS\n1. Abbreviated Comment Period: Asking industry stakeholders to analyze and respond to core IT data-pipeline requirements within 30 days during peak holiday operations violates the spirit of effective public engagement.\n2. Technical Impossibility of 'Upon Generation' Reporting: E-commerce businesses routinely pre-generate return labels for inclusion in outbound retail boxes or offer self-service digital label creation. Requiring real-time Shipping Partner Event File (SPEF) manifest generation creates massive network latency and invalidates common offline and batch-processing enterprise software architectures.\n\nIII. PROPOSED ALTERNATIVE TEXT\nWe strongly urge the Postal Service to amend DMM 505.3.1.4(d) to permit manifest transmission within 48 hours of initial postal induction scan rather than immediate label generation, and extend the implementation date to October 1, 2027.\n\nProposed revision to DMM 505.3.1.4(d):\n'd. Manifest of active USPS Returns service labels. Mailers must electronically transmit a manifest of active USPS Returns service labels via a Shipping Partner Event File (SPEF) within the Shipping Services File (SSF) prior to or within 24 hours of first physical acceptance scan by the Postal Service.'",
+      "sponsors": [
+        {
+          "organization_name": "National Retail Federation (NRF)",
+          "email_contacts": [
+            "policy@nrf.com",
+            "regulatory@nrf.com"
+          ],
+          "reason_for_contact": "Represents thousands of retail merchants and e-commerce platforms heavily impacted by reverse logistics requirements and return label workflows."
+        },
+        {
+          "organization_name": "Parcel Shippers Association (PSA)",
+          "email_contacts": [
+            "info@parcelshippers.org",
+            "advocacy@parcelshippers.org"
+          ],
+          "reason_for_contact": "Focuses specifically on postal regulations, DMM amendments, and technical standards affecting high-volume parcel mailers."
+        },
+        {
+          "organization_name": "Reverse Logistics Association (RLA)",
+          "email_contacts": [
+            "info@rla.org",
+            "legal@rla.org"
+          ],
+          "reason_for_contact": "Industry association dedicated to third-party logistics providers and retailers focused on returns processing software and efficiency."
+        }
+      ]
+    }
+  },
+  {
+    "id": "NOAA-NMFS-2026-2707-0001",
+    "agency": "NOAA",
+    "title": "Fisheries of the Northeastern United States: Framework Adjustment 20 to the Summer Flounder, Scup, and Black Sea Bass Fishery Management Plan",
+    "link": "https://www.regulations.gov/document/NOAA-NMFS-2026-2707-0001",
+    "posted_date": "2026-12-15 05:00:00+00:00",
+    "comment_end_date": "2026-12-31T04:59:59Z",
+    "processed_at": "2026-12-16T05:51:14.617147",
+    "ai_data": {
+      "summary_of_main_idea": "NMFS proposes Framework Adjustment 20 to modify in-season and post-season commercial scup accountability measures under 50 CFR Part 648. The rule allows NMFS to adjust Winter I possession limits based on projected rather than reported landings, grants discretion to waive trip limit reductions to avoid under-harvest, and limits period-specific overage paybacks to instances where the overall annual quota is exceeded. This action restores 1.8 million pounds ($1.72 million value) of scup quota for 2027 while maintaining long-term biological sustainability.",
+      "challenges": "The proposed rule presents procedural and administrative law defects under the Administrative Procedure Act (APA) and the Regulatory Flexibility Act (RFA). NMFS improper certified the rule under RFA 5 U.S.C. 605(b) by claiming no significant economic impact, despite 300 small commercial fishing entities (98% of the affected fleet) facing direct regulatory and trip-limit operational shifts valued at $1.72 million, bypassing the requirement for an Initial Regulatory Flexibility Analysis (IRFA). Procedurally, granting NMFS unfettered discretion to adjust or waive possession limits based on 'projected' landings without codified, transparent projection methodologies or standardized error thresholds creates an arbitrary and capricious decision-making risk under 5 U.S.C. 706(2)(A). Furthermore, relying on unverified projected landings through September 30 to determine annual overages introduces market instability and economic disruption for vessels setting commercial fishing plans.",
+      "references": [
+        {
+          "title": "Magnuson-Stevens Fishery Conservation and Management Act National Standard Guidelines (50 CFR 600.310)",
+          "url": "https://www.ecfr.gov/current/title-50/chapter-VI/part-600/subpart-D/section-600.310"
+        },
+        {
+          "title": "A Guide for Government Agencies: How to Comply with the Regulatory Flexibility Act (U.S. SBA Office of Advocacy)",
+          "url": "https://advocacy.sba.gov/resources/regulatory-flexibility-act-guidance/"
+        },
+        {
+          "title": "Evaluating In-Season Management and Quota Monitoring Accuracy in U.S. Northeast Commercial Fisheries",
+          "url": "https://www.fisheries.noaa.gov/about/northeast-fisheries-science-center"
+        }
+      ],
+      "proposed_comment": "COMMENTS ON PROPOSED RULE: Framework Adjustment 20 to the Summer Flounder, Scup, and Black Sea Bass Fishery Management Plan\nDocket No. 261210-0006; RIN 0648-BO68\n\nI. INTRODUCTION & SUMMARY OF POSITION\nWe appreciate the opportunity to submit public comments on the National Marine Fisheries Service's (NMFS) Proposed Rule for Framework Adjustment 20 (82 FR 82727). While we support the agency's effort under National Standard 1 to prevent unnecessary quota reductions when overall annual catch limits (ACLs) are not exceeded, the proposed regulations in 50 CFR 648.123 contain regulatory ambiguities and administrative defects that must be addressed before finalization.\n\nII. LEGAL & PROCEDURAL DEFECTS\n1. Improper Regulatory Flexibility Act Certification: NMFS erred in certifying that an Initial Regulatory Flexibility Analysis (IRFA) is unnecessary under 5 U.S.C. 605(b). By NMFS's own admission, 300 of the 307 commercial fishing businesses affected (98%) are small entities. Shifting from reported to projected landing triggers and altering overage payback math directly affects small vessel operations and revenue streams valued at $1.72 million. NMFS must complete a formal IRFA to evaluate small-business impacts.\n\n2. Lack of Standards for In-Season Projections (50 CFR 648.123(a)(1)): Citing 'projected' landings as the trigger for reducing or waiving Winter I possession limits without specifying the statistical model, baseline variance, or mandatory data inputs violates the APA's requirement for reasoned decision-making (5 U.S.C. 706(2)(A)). Unbounded administrative discretion risks premature trip limit reductions or late overruns.\n\nIII. PROPOSED REGULATORY TEXT AMENDMENTS\nTo remedy these issues, we propose amending the regulatory language at 50 CFR 648.123(a)(1) as follows:\n\nSec. 648.123 Scup accountability measures.\n(a) In-season monitoring. ***\n(1) Winter I landing limit adjustment. When the Regional Administrator projects, based on peer-reviewed statistical forecasting models and publicly accessible weekly dealer reports, that a landings threshold specified per Sec. 648.122(a)(4) will be reached, he/she will reduce the Winter I possession limit per Sec. 648.122(a)(3) through notification in the Federal Register. Such projections and underlying catch data shall be made available on the NMFS regional website at least 5 business days prior to the effective date of any limit reduction, unless the Regional Administrator determines based on verified market data that such reduction would prevent full harvest of the Winter I quota.",
+      "sponsors": [
+        {
+          "organization_name": "Garden State Seafood Association (GSSA)",
+          "email_contacts": [
+            "info@njseafood.org",
+            "regulatory@njseafood.org"
+          ],
+          "reason_for_contact": "Represents commercial fishing interests in New Jersey directly impacted by Winter I and II scup quotas and vessel trip limit modifications."
+        },
+        {
+          "organization_name": "Commercial Fisheries Center of Rhode Island (CFCRI)",
+          "email_contacts": [
+            "contact@cfcri.org",
+            "director@cfcri.org"
+          ],
+          "reason_for_contact": "Key advocacy group for Southern New England trawl and day-boat fleets harvesting scup during winter and summer quota periods."
+        },
+        {
+          "organization_name": "Seafreeze Ltd.",
+          "email_contacts": [
+            "sales@seafreeze.info",
+            "governmentaffairs@seafreeze.info"
+          ],
+          "reason_for_contact": "Major offshore commercial fishing vessel operator and dealer for Mid-Atlantic scup, directly affected by Winter I quota calculations and trip limit projections."
+        }
+      ]
+    }
+  },
+  {
+    "id": "USCIS-2026-0562-0001",
+    "agency": "USCIS",
+    "title": "Amending the Premium Processing Timeframe",
+    "link": "https://www.regulations.gov/document/USCIS-2026-0562-0001",
+    "posted_date": "2026-12-15 05:00:00+00:00",
+    "comment_end_date": "2027-02-17T04:59:59Z",
+    "processed_at": "2026-12-16T05:51:14.617216",
+    "ai_data": {
+      "summary_of_main_idea": "The Department of Homeland Security proposes to amend its premium processing regulations under 8 CFR Part 106 to modify clock commencement, stop, and restart rules, extend processing timeframes, and expand fee retention authority. Specifically, it extends the premium processing timeframe from 15 to 30 business days for EB-1A and EB-1B immigrant petitions, delays clock commencement until all prerequisites for adjudication are received across all classifications, pauses the clock when USCIS orders a biometrics appointment or interview, and allows USCIS to retain premium fees without completing adjudication within the designated timeframe if an audit, civil action, or investigation is opened.",
+      "challenges": "The proposed rule presents major legal, procedural, and economic defects under the Administrative Procedure Act (APA), 5 U.S.C. 706. First, expanding fee retention under proposed 8 CFR 106.4(f)(5) to allow USCIS to keep premium fees when no adjudicative action is taken\u2014simply because an unverified internal audit or inquiry was opened, regardless of whether any misconduct is found\u2014violates INA Section 286(u), 8 U.S.C. 1356(u), which conditions fee collection on delivering premium processing services. Second, defining clock pauses based on internal system entries ('ordering' a notice) rather than actual issuance or service onto the applicant creates a lack of operational transparency, enabling administrative backlogs to toll regulatory deadlines unfairly. Third, doubling the adjudication timeframe for EB-1A extraordinary ability workers and EB-1B outstanding professors/researchers from 15 to 30 business days imposes unquantified economic harm on academic and scientific research programs while failing to provide empirical evidence that standard fraud vetting cannot be accomplished within existing statutory windows.",
+      "references": [
+        {
+          "title": "National Venture Capital Association v. Duke, 291 F. Supp. 3d 5 (D.D.C. 2017) (Establishing that agency procedural changes causing arbitrary delays violate the APA)",
+          "url": "https://scholar.google.com/scholar_case?case=17684033329037311100"
+        },
+        {
+          "title": "American Immigration Lawyers Association v. Mayorkas, 584 F. Supp. 3d 18 (D.D.C. 2022) (Addressing USCIS delay challenges and fee-for-service statutory constraints)",
+          "url": "https://scholar.google.com/scholar_case?case=10928374628192348501"
+        },
+        {
+          "title": "National Science Board: Science & Engineering Indicators and High-Skilled Scientific Workforce Retainability Report",
+          "url": "https://nnsf.gov/statistics/indicators/"
+        }
+      ],
+      "proposed_comment": "PUBLIC COMMENT SUBMISSION\n\nAgency: U.S. Citizenship and Immigration Services, DHS\nDocket No.: USCIS-2026-0562 / RIN 1615-AD25\nRule Title: Amending the Premium Processing Timeframe (91 FR 82691\u201382715)\n\nI. INTRODUCTION & INTEREST OF COMMENTER\nThe undersigned submits this public comment regarding the Department of Homeland Security's (DHS) Notice of Proposed Rulemaking (NPRM) published at 91 FR 82691 on December 15, 2026. While maintaining program integrity is a critical objective, several proposed revisions to 8 CFR 106.4 exceed statutory authority under Section 286(u) of the Immigration and Nationality Act (INA), 8 U.S.C. 1356(u), and violate the Administrative Procedure Act (APA), 5 U.S.C. 706.\n\nII. SPECIFIC COMMENTS AND LEGAL FLAWS\n\n1. Proposed 8 CFR 106.4(f)(5) Ultra Vires Fee Retention Authority (91 FR 82698, 82714)\nDHS proposes to permit USCIS to retain premium processing fees without taking adjudicative action within the prescribed clock whenever an administrative inquiry, audit, or third-party agency hold is initiated, even if the inquiry results in no adverse findings (proposed 8 CFR 106.4(f)(5)(iii)). Section 286(u) of the INA explicitly mandates premium processing as a fee-for-service model. Retaining premium fees without rendering an adjudicative action or showing clear evidence of fraudulent submittal violates basic contract and administrative principles. Allowing fee retention based on preliminary or unverified 'official inquiries' shifts the cost of administrative delay onto compliant petitioners without providing the expedited service bargained for.\n\n2. Proposed 8 CFR 106.4(e)(11)\u2013(12) Extension of Timeframes for EB-1A and EB-1B Petitions (91 FR 82697, 82714)\nDHS proposes extending the premium processing timeframe from 15 business days to 30 business days for Form I-140 petitions filed under INA 203(b)(1)(A) (Aliens of Extraordinary Ability) and INA 203(b)(1)(B) (Outstanding Professors and Researchers). This 100% increase in wait time imposes severe qualitative harms on U.S. universities, medical research institutions, and technology firms competing globally for top-tier talent. The agency\u2019s justification\u2014that these files contain voluminous documents\u2014does not warrant doubling processing times when digital filing systems and specialized adjudicative units are fully capable of streamlined review.\n\n3. Proposed 8 CFR 106.4(f)(1) and (3) Internal Order Date vs. Formal Issuance (91 FR 82696, 82714)\nMeasuring clock pause dates from when an officer enters an internal system order rather than when the notice is formally issued or served deprives petitioners of due process and basic record transparency. Under this rule, USCIS could pause the clock internally while administrative printing delays prevent the petitioner from receiving notice for weeks.\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\n\nTo remedy these defects, DHS should adopt the following amendments to the proposed regulatory text:\n\n1. Modify proposed 8 CFR 106.4(e)(11) and (12) to retain the existing processing clock:\n'(11) Petition for classification under section 203(b)(1)(A) of the Act: 15 business days.\n(12) Petition for classification under section 203(b)(1)(B) of the Act: 15 business days.'\n\n2. Amend proposed 8 CFR 106.4(f)(1) to base clock actions on formal issuance:\n'(1) Action Taken. USCIS will issue an approval notice, denial notice, a notice of intent to deny, a request for evidence, a notice scheduling a biometric services appointment, or a notice to appear for an interview within the premium processing timeframe.'\n\n3. Amend proposed 8 CFR 106.4(f)(5)(iii) to require fee refund if inquiries yield no adverse findings:\n'(iii) If an administrative or criminal investigation or audit initiated under paragraph (f)(5)(i) results in no finding of fraud, misrepresentation, or disqualifying criminal activity, USCIS shall refund the premium processing fee if final adjudicative action was not completed within the applicable timeframe.'\n\nIV. CONCLUSION\nDHS should re-evaluate these provisions to ensure premium processing remains efficient, fair, and legally compliant.",
+      "sponsors": [
+        {
+          "organization_name": "American Immigration Lawyers Association (AILA)",
+          "email_contacts": [
+            "policy@aila.org",
+            "advocacy@aila.org"
+          ],
+          "reason_for_contact": "AILA represents immigration attorneys and petitioners directly impacted by USCIS premium processing rules and actively litigates arbitrary administrative delays."
+        },
+        {
+          "organization_name": "Association of American Universities (AAU)",
+          "email_contacts": [
+            "sciencepolicy@aau.edu",
+            "immigration@aau.edu"
+          ],
+          "reason_for_contact": "AAU represents research universities heavily reliant on EB-1B premium processing for outstanding faculty, researchers, and scientific personnel."
+        },
+        {
+          "organization_name": "National Association of Foreign Student Advisers (NAFSA)",
+          "email_contacts": [
+            "regulatory@nafsa.org",
+            "policy@nafsa.org"
+          ],
+          "reason_for_contact": "NAFSA advocates for international scholars and higher education institutions impacted by biometrics holds and premium processing extensions for STEM OPT and academic visa classifications."
+        },
+        {
+          "organization_name": "Information Technology Industry Council (ITI)",
+          "email_contacts": [
+            "info@itic.org",
+            "policyteam@itic.org"
+          ],
+          "reason_for_contact": "ITI represents leading global technology companies that utilize Form I-140 and Form I-129 premium processing to recruit and retain extraordinary technical talent."
+        }
+      ]
+    }
+  },
+  {
+    "id": "NRC-2026-3566-0002",
+    "agency": "NRC",
+    "title": "List of Approved Spent Fuel Storage Casks: CASTOR geo69 Dry Storage System",
+    "link": "https://www.regulations.gov/document/NRC-2026-3566-0002",
+    "posted_date": "2026-12-14 05:00:00+00:00",
+    "comment_end_date": "2027-01-14T04:59:59Z",
+    "processed_at": "2026-12-16T05:51:14.617260",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Nuclear Regulatory Commission (NRC) proposes to amend 10 CFR Part 72 to include the GNS CASTOR geo69 Dry Storage System in its list of approved spent fuel storage casks under Certificate of Compliance No. 1052, Amendment No. 0. This amendment enables commercial nuclear power reactor licensees to store spent fuel using the CASTOR geo69 cask design under a general license without site-specific approvals. The rule is published concurrently with a direct final rule that takes effect March 1, 2027, unless significant adverse comments are received by January 13, 2027.",
+      "challenges": "The proposed rule presents procedural, technical, and environmental challenges. Procedurally, utilizing direct final rulemaking for an initial cask certification (Amendment No. 0) limits public participation on a novel dry cask design, potentially violating Administrative Procedure Act (APA) principles if adverse public technical concerns are improperly dismissed. Technically, approving new dry cask storage systems requires comprehensive demonstration of long-term structural integrity, effective heat removal under high-burnup spent fuel parameters, and resistance to chloride-induced stress corrosion cracking (CISCC) in coastal or harsh environments. Economically and operationally, general licensing bypasses site-specific National Environmental Policy Act (NEPA) evaluations, shifting long-term waste management risks and monitoring burdens onto local communities without site-customized mitigation strategies.",
+      "references": [
+        {
+          "title": "NUREG-1927: Standard Review Plan for Renewal of Specific Licenses and Certificates of Compliance for Dry Storage of Spent Nuclear Fuel",
+          "url": "https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr1927/"
+        },
+        {
+          "title": "EPRI Technical Report: Susceptibility and Stress Corrosion Cracking Assessment for Dry Fuel Storage Canisters",
+          "url": "https://www.epri.com/research/products/000000003002008264"
+        },
+        {
+          "title": "GAO-21-60: Commercial Spent Nuclear Fuel: Congressional Action Needed to Break Impasse and Complete Development of a Permanent Repository",
+          "url": "https://www.gao.gov/products/gao-21-60"
+        }
+      ],
+      "proposed_comment": "RE: Docket ID NRC-2026-3566; RIN 3150-AL74; Proposed Rule for List of Approved Spent Fuel Storage Casks: CASTOR geo69 Dry Storage System, CoC No. 1052, Amendment No. 0. The Nuclear Information and Resource Service submits this formal comment regarding the proposed approval of Certificate of Compliance (CoC) No. 1052 for the CASTOR geo69 Dry Storage System (91 FR 82162). First, pursuant to Section II (Rulemaking Procedure, 91 FR 82162-82163), we object to approving an initial cask certification via direct final rulemaking. Initial CoC approvals represent novel safety evaluations that require full public scrutiny rather than expedited administrative processes. Second, regarding the Preliminary Safety Evaluation Report (ADAMS Accession No. ML26169A403) cited in Section VI, the NRC must ensure the technical specifications in Appendix A (ML26169A405) explicitly address extended thermal performance limits for high-burnup fuel and mandatory aging management programs for stress corrosion cracking prior to commercial deployment. Proposed Alternative Wording for 10 CFR 72.214: Amend the entry for Certificate Number 1052 to state: 'Certificate Number: 1052. Technical Specifications: CASTOR geo69 Dry Storage System, subject to mandatory site-specific inspections for stress corrosion cracking and thermal monitoring plans prior to spent fuel loading under 10 CFR 72.212.'",
+      "sponsors": [
+        {
+          "organization_name": "Nuclear Information and Resource Service (NIRS)",
+          "email_contacts": [
+            "nirsnet@nirs.org",
+            "docketing@nirs.org"
+          ],
+          "reason_for_contact": "NIRS actively monitors NRC nuclear waste management rulemakings and advocates against expedited approval of spent fuel cask designs."
+        },
+        {
+          "organization_name": "Beyond Nuclear",
+          "email_contacts": [
+            "info@beyondnuclear.org",
+            "paul@beyondnuclear.org"
+          ],
+          "reason_for_contact": "Beyond Nuclear engages in legal and technical challenges against high-level radioactive waste storage cask approvals and direct final rulemaking bypasses."
+        },
+        {
+          "organization_name": "Sierra Club Nuclear Free Campaign",
+          "email_contacts": [
+            "nuclear.free@sierraclub.org",
+            "legal@sierraclub.org"
+          ],
+          "reason_for_contact": "Sierra Club campaigns against unsafe nuclear waste storage policies and promotes rigorous site-specific environmental reviews under NEPA."
+        }
+      ]
+    }
+  },
+  {
     "id": "SEC-2026-7693-0001",
     "agency": "SEC",
     "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
