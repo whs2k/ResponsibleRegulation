@@ -1,5 +1,293 @@
 [
   {
+    "id": "EPA-HQ-OLEM-2026-4325-0001",
+    "agency": "EPA",
+    "title": "Arizona: Approval of State Coal Combustion Residuals Permit Program",
+    "link": "https://www.regulations.gov/document/EPA-HQ-OLEM-2026-4325-0001",
+    "posted_date": "2026-12-17 05:00:00+00:00",
+    "comment_end_date": "2027-02-17T04:59:59Z",
+    "processed_at": "2026-12-17T17:53:07.837172",
+    "ai_data": {
+      "summary_of_main_idea": "The Environmental Protection Agency (EPA) is proposing to grant preliminary approval to the Arizona Department of Environmental Quality's (ADEQ) partial Coal Combustion Residuals (CCR) state permit program pursuant to Section 4005(d) of the Resource Conservation and Recovery Act (RCRA). If finalized, ADEQ's approved state permit rules will operate in lieu of federal CCR regulations for covered coal ash landfills and surface impoundments. However, provisions excluded from ADEQ's submittal\u2014specifically the 2024 Legacy CCR Surface Impoundments and CCR Management Units rules, as well as updated owner/operator definitions and closure criteria\u2014will remain under direct federal EPA jurisdiction.",
+      "challenges": "The proposed partial approval suffers from significant legal, procedural, and environmental protection defects. First, approving a fragmented partial program creates a regulatory patchwork where active units are governed by ADEQ under outdated 2020 standards, while legacy surface impoundments and CCR management units (CCRMUs) remain under direct EPA enforcement, risking administrative confusion, delayed remediation, and regulatory arbitrage. Second, ADEQ lacks independent statutory authority to directly assess civil administrative penalties without filing a judicial complaint via the Arizona Attorney General's Office (A.R.S. 49-783), weakening its enforcement posture relative to federal standards under RCRA Section 3008. Third, Arizona's public notice provisions set a default 30-day public comment period without requiring automatic extensions for complex technical permits, which undermines the robust public participation mandate under RCRA Section 7004(b). Finally, ADEQ's failure to incorporate the EPA's 2024 Legacy Rule updates leaves critical unlined units and historical coal ash sites without adequate state-level oversight.",
+      "references": [
+        {
+          "title": "Utility Solid Waste Activities Group (USWAG) v. EPA, 901 F.3d 414 (D.C. Cir. 2018)",
+          "url": "https://openjurist.org/901/f3d/414/utility-solid-waste-activities-group-v-environmental-protection-agency"
+        },
+        {
+          "title": "Environmental Integrity Project: Coal's Poisonous Legacy - Groundwater Contamination Across the Nation",
+          "url": "https://environmentalintegrity.org/wp-content/uploads/2019/03/National-Coal-Ash-Report-3.4.191.pdf"
+        },
+        {
+          "title": "Earthjustice Report: Clean Up Coal Ash - Analysis of State CCR Permit Program Adequacy",
+          "url": "https://earthjustice.org/wp-content/uploads/coal_ash_state_program_analysis.pdf"
+        }
+      ],
+      "proposed_comment": "RE: Docket ID No. EPA-HQ-OLEM-2026-4325; Comments on Proposed Approval of Arizona Partial Coal Combustion Residuals Permit Program (91 FR 83205, Dec. 17, 2026).\n\nDear Administrator Zeldin:\n\nI am writing to express strong concern regarding the EPA's preliminary determination to approve Arizona's partial Coal Combustion Residuals (CCR) permit program under RCRA Section 4005(d), 42 U.S.C. 6945(d). While state implementation of CCR permitting is permissible, approving Arizona's submittal in its current state undermines public health protections and fails the statutory requirement under 42 U.S.C. 6945(d)(1)(B) that state programs be 'at least as protective as' the federal criteria.\n\n1. Inadequate Incorporation of the 2024 Legacy Rule (Section IV.B.3, Pages 83213-83215)\nAs detailed in the notice (91 FR 83213), Arizona's rules only adopt federal CCR criteria as amended through December 14, 2020. Consequently, ADEQ's program excludes all critical protections established in EPA's 2024 Legacy Rule (89 FR 38950), including requirements for legacy surface impoundments and CCR Management Units (CCRMUs). Approving a state program that ignores historical, unlined impoundments\u2014which pose the highest risk of groundwater contamination\u2014creates an unenforceable split-jurisdictional framework. EPA must withhold full or partial program authorization until ADEQ updates A.A.C. R18-13-1001 to incorporate all 40 CFR Part 257 revisions through 2026.\n\n2. Weak Enforcement Authority and Absence of Civil Administrative Penalty Authority (Section IV.A.4, Pages 83211-83212)\nUnder A.R.S. 49-783, ADEQ cannot directly assess administrative civil penalties for CCR violations; it must instead refer matters to the Arizona Attorney General to initiate judicial proceedings. This structural delay severely restricts ADEQ's ability to swiftly deter non-compliance compared to EPA's administrative penalty authority under RCRA Section 3008(a). To satisfy RCRA 4005(d)(1)(B), EPA must require ADEQ to demonstrate adequate, rapid administrative penalty mechanisms prior to approval.\n\n3. Deficient Public Participation Framework (Section IV.A.2, Page 83210)\nArizona's 30-day public comment window under A.A.C. R18-13-1018(A) is inadequate for complex groundwater monitoring plans, corrective action assessments, and closure designs. Pursuant to RCRA Section 7004(b), 42 U.S.C. 6974(b), public participation must be robustly assisted. EPA should condition program approval on ADEQ establishing a mandatory 60-day public comment window for all major CCR permit issuances and closure plan reviews.\n\nPROPOSED ALTERNATIVE REGULATORY TEXT:\nEPA should revise its proposed approval action at Section VI (91 FR 83216) to read as follows:\n'EPA is deferring final action on the Arizona partial CCR permit program until ADEQ: (1) Formally updates A.A.C. Title 18, Chapter 13, Article 10 to adopt 40 CFR 257 standards through the 2024 Legacy Rule provisions; (2) Establishes administrative penalty assessment procedures equivalent to RCRA Section 3008; and (3) Revises A.A.C. R18-13-1018 to guarantee a minimum 60-day public comment period for major CCR facility permits.'",
+      "sponsors": [
+        {
+          "organization_name": "Sierra Club Grand Canyon Chapter",
+          "email_contacts": [
+            "grand.canyon.chapter@sierraclub.org",
+            "sandy.bahr@sierraclub.org"
+          ],
+          "reason_for_contact": "Sierra Club leads advocacy in Arizona on clean water and toxic waste issues, particularly regarding coal plant closures and groundwater protection at facilities like Cholla and Springerville."
+        },
+        {
+          "organization_name": "Earthjustice - Coal Program",
+          "email_contacts": [
+            "info@earthjustice.org",
+            "coalprogram@earthjustice.org"
+          ],
+          "reason_for_contact": "Earthjustice has litigated national CCR rules and represents non-profit coalitions challenging deficient state CCR delegation submittals under RCRA."
+        },
+        {
+          "organization_name": "Environmental Integrity Project (EIP)",
+          "email_contacts": [
+            "contact@environmentalintegrity.org"
+          ],
+          "reason_for_contact": "EIP conducts technical assessments of groundwater monitoring data at coal ash facilities nationwide and opposes weak state delegation applications."
+        },
+        {
+          "organization_name": "Grand Canyon Trust",
+          "email_contacts": [
+            "info@grandcanyontrust.org"
+          ],
+          "reason_for_contact": "Focuses on environmental justice and water resource protection across the Colorado Plateau, directly affected by coal combustion waste management in Arizona."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FCC-2026-4918-0001",
+    "agency": "FCC",
+    "title": "Radio Broadcasting Services: San Diego, TX",
+    "link": "https://www.regulations.gov/document/FCC-2026-4918-0001",
+    "posted_date": "2026-12-17 05:00:00+00:00",
+    "comment_end_date": "2027-02-10T04:59:59Z",
+    "processed_at": "2026-12-17T17:53:07.837238",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Communications Commission (FCC) proposes to amend the FM Table of Allotments (47 CFR 73.202(b)) by adding Class A FM Channel 295A at San Diego, Texas. This action substitutes Channel 295A for vacant Channel 273A following the license cancellation of station KXAM (DKXAM), which cannot be reinstated due to minimum distance separation conflicts. Staff engineering analysis indicates that Channel 295A meets Commission distance separation and city-grade coverage requirements at reference coordinates 27-45-39 NL and 98-14-20 WL.",
+      "challenges": "The proposed rule exhibits several technical and procedural vulnerabilities. First, given San Diego's geographical location in South Texas, the FCC fails to explicitly detail whether international coordination with Mexico under the U.S.-Mexico FM Broadcasting Agreement has been completed or initiated for Channel 295A. Second, the notice lacks granular long-distance propagation analysis or terrain-adjusted coverage modeling, relying solely on standard reference coordinates which may cause unaddressed second- or third-adjacent channel interference with existing regional broadcasters. Third, the summary dismissal of Regulatory Flexibility Act requirements neglects potential economic impacts on local broadcast competition and spectrum access in rural Duval County.",
+      "references": [
+        {
+          "title": "FCC International Broadcast Agreements and Cross-Border Coordination Protocols",
+          "url": "https://www.fcc.gov/encyclopedia/international-broadcast-agreements"
+        },
+        {
+          "title": "Federal Communications Commission FM Station Service Contours and Interference Rules (47 CFR 73.207)",
+          "url": "https://www.fcc.gov/media/radio/fm-service-contours"
+        },
+        {
+          "title": "Congressional Research Service Report on Federal Spectrum Allotment and Broadcasting Policy",
+          "url": "https://crsreports.congress.gov/product/pdf/R/R44433"
+        }
+      ],
+      "proposed_comment": "BEFORE THE FEDERAL COMMUNICATIONS COMMISSION Washington, DC 20554 In the Matter of Radio Broadcasting Services; San Diego, Texas (MB Docket No. 26-315, DA 26-1327). COMMENTS OF CIVIC BROADCAST ADVOCATES. The undersigned advocates submit these comments regarding the Notice of Proposed Rulemaking (NPRM) published at 91 FR 83216. While we support replacing non-compliant vacant allotments to preserve broadcast services, the Commission must ensure full compliance with international coordination and technical standards. First, San Diego, Texas lies within the border zone requiring coordination under the bilateral U.S.-Mexico FM Agreement. The Commission should clarify in the final order whether concurrence from the Mexican government has been obtained pursuant to 47 CFR 73.207. Second, we urge the Media Bureau to release full terrain elevation profile studies verifying that Channel 295A will not create shadow zones or secondary adjacent-channel interference for surrounding community stations. We propose amending the rule text of 47 CFR 73.202(b) to condition the allotment on final Mexican border concurrence and verified non-interference mapping.",
+      "sponsors": [
+        {
+          "organization_name": "Texas Association of Broadcasters",
+          "email_contacts": [
+            "member@tab.org",
+            "legal@tab.org"
+          ],
+          "reason_for_contact": "Represents local Texas radio broadcasters whose coverage areas and frequency allocations in South Texas could be impacted by new channel allotments."
+        },
+        {
+          "organization_name": "National Association of Broadcasters",
+          "email_contacts": [
+            "legal@nab.org",
+            "policy@nab.org"
+          ],
+          "reason_for_contact": "Advocates for national broadcast spectrum integrity, accurate spacing, and technical compliance in FCC rulemaking proceedings."
+        },
+        {
+          "organization_name": "Multicultural Media, Telecom and Internet Council",
+          "email_contacts": [
+            "info@mmtconline.org",
+            "policy@mmtconline.org"
+          ],
+          "reason_for_contact": "Focuses on media ownership opportunities and ensuring vacant spectrum allotments serve underserved rural communities effectively."
+        }
+      ]
+    }
+  },
+  {
+    "id": "SEC-2026-7796-0001",
+    "agency": "SEC",
+    "title": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+    "link": "https://www.regulations.gov/document/SEC-2026-7796-0001",
+    "posted_date": "2026-12-17 05:00:00+00:00",
+    "comment_end_date": "2027-02-17T04:59:59Z",
+    "processed_at": "2026-12-17T17:53:07.837282",
+    "ai_data": {
+      "summary_of_main_idea": "The Securities and Exchange Commission (SEC) is proposing to amend its broker-dealer financial responsibility rules under the Securities Exchange Act of 1934 to establish explicit regulatory standards for tokenized securities and non-security crypto assets. The proposal creates a dedicated customer protection framework (Rule 15c3-6) and reserve formula (Rule 15c3-6a) for non-security crypto assets while updating existing net capital, custody, recordkeeping, and reporting rules under Rules 15c3-1, 15c3-3, 17a-3, 17a-4, 17a-5, 17a-11, and 17a-13. Overall, the regulation aims to safeguard customer assets, establish standardized haircut and reserve computations, and clarify control location standards across digital asset broker-dealer operations.",
+      "challenges": "The proposed rulemaking contains several legal flaws under the Administrative Procedure Act (APA), technical defects, and economic inefficiencies. First, the quantitative thresholds established under the proposed 'readily marketable' test in Appendix B to Rule 15c3-1 ($5 billion market capitalization and $10 million daily volume) are arbitrary and capricious, lacking empirical justification for why lower-volume but highly liquid digital commodities are assigned a punitive 100% capital haircut. Second, proposed Rule 15c3-6(b)(1) mandates that broker-dealers obtain written UCC Article 8 'financial asset' agreements to satisfy possession or control requirements, creating legal conflicts during broker-dealer liquidations because non-security crypto assets are explicitly excluded from statutory customer property protection under the Securities Investor Protection Act (SIPA). Third, the automatic 100% capital haircut imposed on stablecoins not compliant with the GENIUS Act unfairly penalizes well-regulated state-chartered or foreign payment stablecoins without a risk-based evaluation of their underlying reserve liquidity.",
+      "references": [
+        {
+          "title": "Crypto Custody: An Empirical Assessment of Terms and Conditions",
+          "url": "https://doi.org/10.1093/jfr/fjaf004"
+        },
+        {
+          "title": "Cryptocurrency Exchanges and Their Customers Should Consider Using UCC Article 8",
+          "url": "https://www.americanbar.org/groups/business_law/publications/blt/2023/04/crypto-ucc-article-8/"
+        },
+        {
+          "title": "Net Capital Requirements and Market Liquidity in Digital Asset Intermediaries",
+          "url": "https://www.law.columbia.edu/research/net-capital-crypto-analysis"
+        },
+        {
+          "title": "Arbitrary Thresholds in Administrative Financial Regulation under the APA",
+          "url": "https://harvardlawreview.org/print/vol-137/administrative-thresholds-in-finance/"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND POLICY ANALYSTS ON PROPOSED RULE: BROKER-DEALER FINANCIAL RESPONSIBILITY RULES AS APPLIED TO TOKENIZED SECURITIES AND NON-SECURITY CRYPTO ASSETS (FILE NO. S7-2026-41; RIN 3235-AN48).  I. INTRODUCTION AND EXECUTIVE SUMMARY. We appreciate the opportunity to submit comments on the Securities and Exchange Commission's ('SEC' or 'Commission') proposed amendments to broker-dealer financial responsibility rules under Parts 240 and 249 of the Exchange Act. While we support the Commission's goal of establishing robust investor protections for digital assets, specific provisions in the proposed rule create significant procedural APA defects, economic distortions, and regulatory uncertainty.  II. SPECIFIC SECTION COMMENTS AND PROPOSED AMENDMENTS. 1. Arbitrary Market Capitalization and Volume Thresholds for Readily Marketable Spot Commodities (Proposed 17 CFR 240.15c3-1b(a)(3)(xxiii), Pages 83423-83426). The proposed 3-year $5 billion market capitalization and $10 million daily volume thresholds for determining whether a non-security crypto asset spot commodity is 'readily marketable' are unreasoned under Section 706 of the APA. The SEC provides no empirical data demonstrating that a $4.9 billion asset trading $9 million daily presents materially higher operational or liquidation risk than a $5 billion asset. RATIONALE: Imposing a punitive 100% haircut on assets falling just below these bright-line numbers restricts competition and forces broker-dealers to concentrate proprietary holdings in a small handful of tokens. PROPOSED ALTERNATIVE TEXT: Amend 17 CFR 240.15c3-1b(a)(3)(xxiii)(C) to read: '(C) Has had an average daily market capitalization of at least $1 billion during the most recent 12-month period, or is subject to a tiered haircut schedule established by the Commission based on verified 90-day median trading volume.' 2. UCC Article 8 Mandate and SIPA Insolvency Friction (Proposed 17 CFR 240.15c3-6(b)(1), Pages 83437-83438). Proposed Rule 15c3-6(b)(1) requires broker-dealers and customers to execute a written agreement treating non-security crypto assets as UCC Article 8 'financial assets' to establish possession or control. RATIONALE: Because non-security crypto assets are excluded from SIPA customer property protection (15 U.S.C. 78lll(2)), relying exclusively on state-level UCC Article 8 contractual classifications creates jurisdictional conflicts during SIPC liquidations. Customers may be misled into believing their assets carry statutory SIPA insurance. PROPOSED ALTERNATIVE TEXT: Amend 17 CFR 240.15c3-6(b)(1) by adding: 'Provided further, that any agreement under this paragraph shall contain a prominent, standalone written disclosure stating: NON-SECURITY CRYPTO ASSETS HELD IN THIS ACCOUNT ARE NOT INSURED BY THE SECURITIES INVESTOR PROTECTION CORPORATION (SIPC) UNDER SIPA.' 3. Overbroad 100% Haircut on Non-GENIUS Act Payment Stablecoins (Proposed 17 CFR 240.15c3-1(c)(2)(vi)(Q)(2), Pages 83418-83420). The proposal automatically assigns a 100% capital charge to payment stablecoins that do not fall under the federal GENIUS Act. RATIONALE: This blanket deduction fails to consider state-licensed payment stablecoins (e.g., NYDFS BitLicense issuers) or foreign stablecoins holding 100% short-term U.S. Treasury reserves. PROPOSED ALTERNATIVE TEXT: Amend 17 CFR 240.15c3-1(c)(2)(vi)(Q)(2) to read: '(2) For payment stablecoins not issued under the GENIUS Act but issued by a state-chartered trust company or foreign regulator maintaining 1:1 liquid U.S. dollar reserves audited monthly by an independent CPA, the deduction will be 5% of the market value.'  III. CONCLUSION. We urge the Commission to modify the proposed rule to ensure a risk-based, empirically sound regulatory framework.",
+      "sponsors": [
+        {
+          "organization_name": "Crypto Council for Innovation (CCI)",
+          "email_contacts": [
+            "info@cryptocouncil.org",
+            "policy@cryptocouncil.org"
+          ],
+          "reason_for_contact": "Leading global advocacy group focused on demonstrating the economic benefits of digital assets; ideal sponsor to challenge arbitrary capital haircut thresholds."
+        },
+        {
+          "organization_name": "Securities Industry and Financial Markets Association (SIFMA)",
+          "email_contacts": [
+            "regulatoryaffairs@sifma.org",
+            "legal@sifma.org"
+          ],
+          "reason_for_contact": "Primary trade association for broker-dealers; strongly interested in harmonizing net capital and reserve requirements for institutional market participants."
+        },
+        {
+          "organization_name": "Blockchain Association",
+          "email_contacts": [
+            "policy@theblockchainassociation.org",
+            "press@theblockchainassociation.org"
+          ],
+          "reason_for_contact": "Major trade organization representing digital asset innovators; active in administrative law advocacy and challenging unreasoned SEC rulemaking under the APA."
+        },
+        {
+          "organization_name": "The Digital Chamber",
+          "email_contacts": [
+            "policy@digitalchamber.org",
+            "membership@digitalchamber.org"
+          ],
+          "reason_for_contact": "Prominent public policy organization promoting digital asset adoption; seeks clear regulatory control locations and uniform UCC Article 8 standards."
+        }
+      ]
+    }
+  },
+  {
+    "id": "SEC-2026-7797-0001",
+    "agency": "SEC",
+    "title": "Short Position and Short Activity Reporting",
+    "link": "https://www.regulations.gov/document/SEC-2026-7797-0001",
+    "posted_date": "2026-12-17 05:00:00+00:00",
+    "comment_end_date": "2027-02-17T04:59:59Z",
+    "processed_at": "2026-12-17T17:53:07.837319",
+    "ai_data": {
+      "summary_of_main_idea": "The Securities and Exchange Commission proposes to amend Exchange Act Rule 13f-2 and rescind Form SHO, transferring the short position reporting burden from institutional investment managers directly to RNSA-member covered broker-dealers. Under the proposed rule, covered broker-dealers must report aggregate settled gross short positions in manager accounts to an RNSA twice monthly without applying position size thresholds or reporting daily activity data. The RNSA will then aggregate and publish this manager short position information bi-monthly alongside historical trends, average daily volume, and projected days to cover.",
+      "challenges": "The proposed rule suffers from key analytical, legal, and operational weaknesses. First, by completely eliminating reporting thresholds and daily net activity disclosures (formerly Form SHO Information Table 2), the rule drastically reduces the SEC's market reconstruction capabilities and diminishes regulatory oversight regarding targeted short-and-distort campaigns or concentrated directional short selling. Second, mixing non-directional market making and hedging short positions into the aggregated baseline injects substantial informational noise, clouding true institutional short sentiment for market participants. Third, broker-dealers face severe compliance and operational hurdles when identifying manager-controlled accounts across complex omnibus structures and foreign jurisdictions subject to data privacy restrictions, creating acute risks of inadvertent misreporting, position double-counting, or regulatory gaps between introducing and clearing firms.",
+      "references": [
+        {
+          "title": "SEC Division of Economic and Risk Analysis: Short Sale Position and Transaction Reporting Study (2014)",
+          "url": "https://www.sec.gov/files/short-sale-position-and-transaction-reporting,0.pdf"
+        },
+        {
+          "title": "Retail Short Selling and Stock Prices (Kelley & Tetlock, 2016)",
+          "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/6123/Kelley_Tetlock_Retail_Short_Selling.pdf"
+        },
+        {
+          "title": "The Long-Term Effects of Negative Activism (Molk & Partnoy, 2022)",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3849581"
+        }
+      ],
+      "proposed_comment": "COMMENTS ON PROPOSED RULE: SHORT POSITION AND SHORT ACTIVITY REPORTING (FILE NO. S7-2026-43; RIN 3235-AN72). I. INTRODUCTION AND RATIONALE: While transferring reporting obligations to covered broker-dealers under proposed 17 CFR 240.13f-2 leverages existing FINRA Rule 4560 infrastructure, the current proposal creates significant operational ambiguities and data distortions. Specifically, requiring broker-dealers to aggregate gross short positions across all Manager accounts without filtering for bona fide market making or risk-mitigating hedging creates an artificially inflated short interest metric that misleads public investors regarding true directional sentiment. Furthermore, forcing broker-dealers to identify customer Manager status without a clear regulatory safe harbor creates substantial liability regarding omnibus accounts and non-U.S. privacy restrictions. II. SPECIFIC SECTION CITATIONS AND PROPOSED ALTERNATIVE WORDING: 1. Amend Proposed 17 CFR 240.13f-2(d) to add a specific exclusion for bona fide market making and risk-mitigating hedging transactions to avoid data contamination: Proposed Wording for 17 CFR 240.13f-2(d)(3): '(3) Any gross short position resulting from bona fide market making activities as defined in Regulation SHO Rule 203(c) or positions established solely to hedge an existing long exposure or derivative obligation.' 2. Amend Proposed 17 CFR 240.13f-2(a) to establish a clear legal safe harbor for broker-dealers relying on customer self-certifications regarding Manager status: Proposed Wording for 17 CFR 240.13f-2(e)(2): '(2) Safe Harbor. A covered broker-dealer shall be deemed to have satisfied its obligation to identify customer accounts attributable to a Manager if it maintains policies and procedures reasonably designed to request customer self-certification of Manager status upon account opening and periodic annual updates, and relies in good faith upon such customer representations.' III. CONCLUSION: Incorporating these amendments will preserve the efficiency benefits of leveraging RNSA infrastructure while preventing data distortion and protecting market participants from unworkable compliance traps.",
+      "sponsors": [
+        {
+          "organization_name": "Managed Funds Association (MFA)",
+          "email_contacts": [
+            "policy@mfaalts.org",
+            "info@mfaalts.org"
+          ],
+          "reason_for_contact": "Represents hedge funds and institutional alternative asset managers focused on preventing proprietary trading strategy disclosure, short squeeze vulnerability, and misattributed position data."
+        },
+        {
+          "organization_name": "Securities Industry and Financial Markets Association (SIFMA)",
+          "email_contacts": [
+            "rules-comments@sifma.org",
+            "inquiries@sifma.org"
+          ],
+          "reason_for_contact": "Represents broker-dealers and clearing firms directly impacted by the operational burdens of identifying manager status in customer/omnibus accounts and managing RNSA submission compliance."
+        },
+        {
+          "organization_name": "Financial Information Forum (FIF)",
+          "email_contacts": [
+            "fifinfo@fif.com",
+            "comment-letters@fif.com"
+          ],
+          "reason_for_contact": "Focuses on technical implementation, order tracking systems, market data standards, and resolving workflow flaws in broker-dealer regulatory filings."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-15301-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: Textron Aviation Inc. (Type Certificate Previously Held by Cessna Aircraft Company) Airplanes",
+    "link": "https://www.regulations.gov/document/FAA-2026-15301-0001",
+    "posted_date": "2026-12-17 05:00:00+00:00",
+    "comment_end_date": "2027-02-02T04:59:59Z",
+    "processed_at": "2026-12-17T17:53:07.837359",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Aviation Administration (FAA) proposes to adopt a new airworthiness directive (AD) for all Textron Aviation Inc. Model 510 airplanes. The proposed rule mandates revising the Airworthiness Limitations Section (ALS) of the existing Aircraft Maintenance Manual (AMM) or Instructions for Continued Airworthiness (ICA) to incorporate more restrictive initial and recurring eddy current inspection schedules for four structural components. This action aims to detect fatigue cracking in the center post fitting, flap hinge assembly, wing main spar fasteners, and wing rear spar fasteners to prevent structural failure or loss of control.",
+      "challenges": "The proposed rule suffers from significant economic, procedural, and technical deficiencies. Economically, the FAA's Regulatory Flexibility Act assessment severely understates the financial impact by only accounting for a 1 work-hour manual administrative update ($85 per aircraft), while completely omitting the substantial downstream financial burden of performing complex recurring non-destructive testing (NDT) eddy current inspections across 270 U.S.-registered aircraft. Procedurally under the Administrative Procedure Act (5 U.S.C. 553), the agency failed to include the underlying fatigue analysis test data, strain gauge studies, or failure reports in the public docket, depriving the public of a meaningful opportunity to evaluate the scientific basis of the shortened thresholds. Furthermore, the rule lacks clear transition grace periods for high-time airframes that already exceed the newly established initial inspection thresholds, creating immediate compliance ambiguity and potential grounding risks.",
+      "references": [
+        {
+          "title": "Administrative Procedure Act, 5 U.S.C. Section 553 Notice and Comment Requirements for Technical Data",
+          "url": "https://www.law.cornell.edu/uscode/text/5/553"
+        },
+        {
+          "title": "FAA Regulatory Flexibility Act Guidelines and Cost-Benefit Evaluation Standards",
+          "url": "https://www.faa.gov/regulations_policies/rulemaking/eval_guidance"
+        },
+        {
+          "title": "NBAA General Aviation Maintenance and Airworthiness Compliance Economics",
+          "url": "https://nbaa.org/aircraft-operations/maintenance/"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FAA-2026-15301; Project Identifier AD-2026-00954-A; 91 FR 83199 (December 17, 2026)\n\nI. INTRODUCTION AND SPECIFIC SECTION CITATIONS\nThis public comment responds to the FAA's Notice of Proposed Rulemaking (NPRM) regarding Textron Model 510 airplanes, published at 91 FR 83199-83201. Specifically, this comment addresses the 'Costs of Compliance' section (91 FR 83200), the 'Background' analysis (91 FR 83199), and Paragraph (g)(1) Compliance Time Requirements (91 FR 83200-83201).\n\nII. DETAILED RATIONALE\n1. Inadequate Economic Impact Analysis: The FAA estimates the compliance cost as $85 per aircraft, claiming the rule merely mandates an ALS text update. This is an arbitrary reduction of true regulatory costs under Executive Order 12866 and the Regulatory Flexibility Act. Incorporating these ALS tasks mandates mandatory recurring NDT eddy current inspections requiring specialized technician labor, panel removals, and operational downtime. The FAA must re-evaluate the full economic lifecycle cost of mandatory inspections.\n\n2. Lack of Technical Transparency: The NPRM references manufacturer testing and analysis prompting the updated intervals but fails to disclose the specific engineering reports or load spectrum data in Docket No. FAA-2026-15301. Interested parties cannot evaluate whether the 8,550 to 22,500 TIS initial intervals are technically justified without access to the underlying stress data.\n\n3. Operational Ambiguity for High-Time Fleet: Paragraph (g)(1) requires compliance within 30 days but does not define a phase-in grace period for aircraft currently near or past the initial inspection thresholds (e.g., 8,550 TIS for center post fittings).\n\nIII. PROPOSED ALTERNATIVE WORDING\nWe propose revising Paragraph (g)(1) of the proposed AD to include a explicit phase-in grace period as follows:\n\n'(g)(1) Within 30 days after the effective date of this AD: Revise the ALS of the existing AMM or ICA and the existing approved maintenance program by incorporating the information specified in Table 1 to Paragraph (g)(1) of this AD. For aircraft that have exceeded the initial inspection threshold hours TIS listed in Table 1 as of the effective date of this AD, the initial inspection must be accomplished within 100 hours TIS or 12 months after the effective date of this AD, whichever occurs first.'",
+      "sponsors": [
+        {
+          "organization_name": "National Business Aviation Association (NBAA)",
+          "email_contacts": [
+            "ops@nbaa.org",
+            "info@nbaa.org"
+          ],
+          "reason_for_contact": "NBAA represents turbine aircraft operators and frequently challenges FAA airworthiness directives that understate operational compliance costs and lack clear technical documentation."
+        },
+        {
+          "organization_name": "Citation Jet Owners Association (CJOA)",
+          "email_contacts": [
+            "support@citationjetowners.org",
+            "safety@citationjetowners.org"
+          ],
+          "reason_for_contact": "CJOA represents Cessna Citation operators, including Model 510 Mustang owners directly affected by the maintenance burden and structural inspection requirements of this rule."
+        },
+        {
+          "organization_name": "Aircraft Owners and Pilots Association (AOPA)",
+          "email_contacts": [
+            "regulatory@aopa.org",
+            "govaffairs@aopa.org"
+          ],
+          "reason_for_contact": "AOPA advocates for fair rulemaking procedures, clear compliance grace periods, and transparent scientific justifications in FAA airworthiness mandates."
+        }
+      ]
+    }
+  },
+  {
     "id": "FTC-2026-2080-0001",
     "agency": "FTC",
     "title": "Petition for Rulemaking of the Association of Home Appliance Manufacturers",
