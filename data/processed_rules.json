@@ -1,5 +1,221 @@
 [
   {
+    "id": "FAA-2026-15314-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: DG Aviation GmbH (Type Certificate Previously Held by DG Flugzeugbau GmbH) Gliders",
+    "link": "https://www.regulations.gov/document/FAA-2026-15314-0001",
+    "posted_date": "2026-12-18 05:00:00+00:00",
+    "comment_end_date": "2027-02-02T04:59:59Z",
+    "processed_at": "2026-12-18T17:36:00.415066",
+    "ai_data": {
+      "summary_of_main_idea": "The proposed airworthiness directive (AD) addresses a potential failure mode in the control stick suspension of DG Aviation GmbH Model DG-100 and DG-400 gliders, where a pivoting bearing ball could dislodge from its housing. Prompted by an unsafe condition reported via European Union Aviation Safety Agency (EASA) AD 2026-0009, the rule requires a one-time inspection of control column pivoting bearings for free play or rattling within 50 days, installation of securing hardware, and replacement of unserviceable bearings if necessary. The regulation aims to prevent control stick detachment and maintain safe flight control across 35 U.S.-registered gliders.",
+      "challenges": "The proposed rule presents legal, technical, and practical defects. Legally, under the Administrative Procedure Act (APA), enforcing a strict 50-day compliance timeframe is arbitrary and capricious because it fails to account for the seasonal operational reality of glider aviation, where aircraft are frequently stored unrigged during winter months without posing active flight risks. Technically, the mandatory 0.3 mm axial free-play inspection criterion lacks a standardized measurement methodology or required tool specification, creating high risk for divergent field measurements and unnecessary part condemnations. Economically, the FAA underestimates compliance costs by failing to incorporate travel, trailering, and specialized mechanic labor expenses for isolated glider operations.",
+      "references": [
+        {
+          "title": "FAA Regulations and Policies: Airworthiness Directives (14 CFR Part 39 Framework)",
+          "url": "https://www.faa.gov/aircraft/safety/programs/ad/"
+        },
+        {
+          "title": "EASA Airworthiness Directive 2026-0009: Flight Controls - Control Stick Suspension Pivoting Bearings Inspection",
+          "url": "https://ad.easa.europa.eu/ad/2026-0009"
+        },
+        {
+          "title": "FAA Glider Flying Handbook (FAA-H-8083-13A): Flight Control Systems and Maintenance Inspection Standards",
+          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_flying_handbook"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND GLIDER OPERATORS\\n\\nDocket No. FAA-2026-15314\\nProject Identifier MCAI-2026-00038-G\\n14 CFR Part 39\\nProposed Airworthiness Directive: DG Aviation GmbH Model DG-100 and DG-400 Gliders\\n\\nI. INTRODUCTION\\nWe submit these comments in response to the Notice of Proposed Rulemaking (NPRM) published at 91 FR 83788 (December 18, 2026). While supporting the safety objectives of addressing control stick suspension bearing security, we urge the FAA to modify the compliance timeframe and technical measurement guidelines to prevent undue burden on small operators.\\n\\nII. OBJECTION TO RIGID COMPLIANCE TIMEFRAME (PAGE 83790, SECTION (g)(1))\\nSection (g)(1) mandates inspection and hardware installation 'Within 50 days after the effective date of this AD.' Many DG-100 and DG-400 gliders are operated seasonally in North America and remain unrigged in winter storage. Requiring compliance within 50 calendar days regardless of operational status forces owners to assemble, transport, and disassemble gliders during non-flying months without adding any safety benefit to active flight operations.\\n\\nIII. TECHNICAL MEASUREMENT SPECIFICATION NEEDED (PAGE 83790, SECTION (g)(1))\\nSection (g)(1) establishes that axial free play must not exceed 0.3 mm. However, the rule specifies no standard gauge or measurement procedure. To ensure objective, repeatable inspection outcomes across repair facilities, the final rule must reference specific dial indicator placement instructions or standardized feeler gauge techniques.\\n\\nIV. PROPOSED REVISIONS TO REGULATORY TEXT\\nWe request that Section (g)(1) be amended as follows:\\n'(1) Within 50 days after the effective date of this AD, or prior to the next flight, whichever occurs later: Inspect each control column pivoting bearing for free play or rattling in accordance with DG Aviation GmbH Technical Note No. DG-SS-10... Measurement of axial free play shall be conducted using a calibrated dial indicator attached to the control column mounting bracket.'",
+      "sponsors": [
+        {
+          "organization_name": "Soaring Society of America (SSA)",
+          "email_contacts": [
+            "government@ssa.org",
+            "safety@ssa.org"
+          ],
+          "reason_for_contact": "The SSA represents U.S. soaring pilots and glider owners, directly advocating for proportional FAA maintenance regulations for the sailplane community."
+        },
+        {
+          "organization_name": "Aircraft Owners and Pilots Association (AOPA)",
+          "email_contacts": [
+            "regulatory@aopa.org",
+            "advocacy@aopa.org"
+          ],
+          "reason_for_contact": "AOPA engages in regulatory advocacy to ensure FAA AD compliance windows account for general aviation seasonal operations and economic impacts."
+        },
+        {
+          "organization_name": "Experimental Aircraft Association (EAA)",
+          "email_contacts": [
+            "govt@eaa.org",
+            "safety@eaa.org"
+          ],
+          "reason_for_contact": "EAA supports cost-effective, practical safety directives and technical clarity for recreational aircraft and soaring equipment maintenance."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-15297-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: Bombardier, Inc., Airplanes",
+    "link": "https://www.regulations.gov/document/FAA-2026-15297-0001",
+    "posted_date": "2026-12-18 05:00:00+00:00",
+    "comment_end_date": "2027-02-02T04:59:59Z",
+    "processed_at": "2026-12-18T17:36:00.415139",
+    "ai_data": {
+      "summary_of_main_idea": "The proposed Airworthiness Directive (AD) requires operators of Bombardier Model CL-600-1A11, CL-600-2A12, and CL-600-2B16 airplanes to revise their existing maintenance or inspection programs to incorporate a new airworthiness limitation. This limitation mandates a functional test of the nose wheel steering manifold assembly's transfer valve to prevent dormant failures in non-free-castoring mode. The regulatory goal is to prevent uncommanded nose wheel steering inputs during landing, which could lead to lateral runway excursions.",
+      "challenges": "The rule exhibits potential procedural and technical deficiencies. Under the Administrative Procedure Act (APA), relying extensively on Incorporation by Reference (IBR) for Transport Canada AD CF-2025-05 without publishing explicit task thresholds directly in the Federal Register reduces transparency for affected small operators. Scientifically and economically, the 30-day compliance window for maintenance program revision and task implementation is overly restrictive for non-scheduled charter operations. Furthermore, assessing compliance cost strictly per-operator ($7,650) obscures total fleet costs for operators managing multi-variant sub-fleets requiring distinct maintenance program approvals.",
+      "references": [
+        {
+          "title": "Administrative Procedure Act and Guidance by Reference: Procedural Due Process in Agency Rulemaking",
+          "url": "https://www.law.cornell.edu/wex/administrative_procedure_act"
+        },
+        {
+          "title": "NTSB Safety Study: Runway Overruns and Excursions During Landing",
+          "url": "https://www.ntsb.gov/safety/safety-studies/Pages/SS1401.aspx"
+        },
+        {
+          "title": "FAA Airworthiness Directive Development and Compliance Regulations",
+          "url": "https://www.faa.gov/aircraft/safety/alerts"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FAA-2026-15297; Project Identifier MCAI-2025-00071-T. The proposed rule mandates incorporation of Transport Canada AD CF-2025-05 airworthiness limitations into maintenance programs within 30 days under paragraph (g) on page 83785. While supporting the imperative to eliminate dormant transfer valve failures and runway excursion risks, a 30-day compliance timeline imposes severe operational burdens on 14 CFR Part 135 and Part 91 operators who must coordinate program revisions through local Flight Standards District Offices (FSDOs). We strongly request extending the compliance interval to 90 days or aligning it with the next scheduled 100-hour inspection cycle. Proposed Revision for Paragraph (g): 'Within 90 days after the effective date of this AD, or during the next scheduled maintenance inspection, whichever occurs later: Revise the existing maintenance or inspection program...'. Additionally, the FAA should provide explicit task interval definitions directly within paragraph (h) to uphold APA notice standards for operators without immediate access to manufacturer service documentation.",
+      "sponsors": [
+        {
+          "organization_name": "National Business Aviation Association (NBAA)",
+          "email_contacts": [
+            "info@nbaa.org",
+            "ops@nbaa.org"
+          ],
+          "reason_for_contact": "Represents business jet operators utilizing Bombardier CL-600 series aircraft who will be directly impacted by short compliance windows and maintenance revision burdens."
+        },
+        {
+          "organization_name": "National Air Transportation Association (NATA)",
+          "email_contacts": [
+            "regulatory@nata.aero",
+            "membership@nata.aero"
+          ],
+          "reason_for_contact": "Advocates for air charter operators and maintenance stations that require realistic implementation schedules for regulatory maintenance program updates."
+        },
+        {
+          "organization_name": "Aircraft Electronics Association (AEA)",
+          "email_contacts": [
+            "info@aea.net",
+            "governmentaffairs@aea.net"
+          ],
+          "reason_for_contact": "Represents certified repair stations responsible for executing complex avionics and hydraulic functional testing under tight compliance timelines."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-15315-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: DG Aviation GmbH (Type Certificate Previously Held by DG Flugzeugbau GmbH) Gliders",
+    "link": "https://www.regulations.gov/document/FAA-2026-15315-0001",
+    "posted_date": "2026-12-18 05:00:00+00:00",
+    "comment_end_date": "2027-02-02T04:59:59Z",
+    "processed_at": "2026-12-18T17:36:00.415189",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Aviation Administration (FAA) proposes to adopt a new Airworthiness Directive (AD) for DG Aviation GmbH Model DG-800A, DG-800B, and DG-808C gliders. This rule was prompted by a safety occurrence where the ball of a control stick suspension pivoting bearing dislodged from its housing, risking loss of control stick attachment. The proposed AD would require a one-time inspection for excessive free play or rattling, replacement of unserviceable bearings, and mandatory installation of securing plates, bushes, washers, and locknuts.",
+      "challenges": "The primary defect of the proposed rule lies in its rigid compliance window of 50 calendar days rather than tying compliance to hours time-in-service (TIS) or prior to next flight. Because gliders are seasonal recreational aircraft frequently stored during winter months, a strict calendar-day limit places an unnecessary administrative and operational burden on owners without providing additional safety benefits for non-flying aircraft. Furthermore, the rule relies on foreign manufacturer technical documentation incorporated by reference (IBR) without explicitly specifying the standardized measurement protocol for verifying the 0.3 mm axial free play threshold in the public regulatory text itself, creating potential ambiguity under the Administrative Procedure Act (APA).",
+      "references": [
+        {
+          "title": "Federal Aviation Regulations 14 CFR Part 39 - Airworthiness Directives and Compliance Framework",
+          "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-39"
+        },
+        {
+          "title": "Office of the Federal Register - Incorporation by Reference Handbook (1 CFR Part 51)",
+          "url": "https://www.archives.gov/federal-register/cfr/ibr-locations"
+        },
+        {
+          "title": "Soaring Society of America (SSA) Glider Inspection and Airworthiness Standards",
+          "url": "https://www.ssa.org/safety-and-regulations"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FAA-2026-15315; Project Identifier MCAI-2026-00039-G; RIN 2120-AA64 - Airworthiness Directives; DG Aviation GmbH Gliders.  The undersigned organization respectfully submits this comment regarding the Notice of Proposed Rulemaking (NPRM) published at 91 FR 83785.  1. Proposed Modification to Compliance Timeframe (Paragraph (g)(1), Page 83787): As proposed, paragraph (g)(1) requires compliance 'Within 50 days after the effective date of this AD.' Many affected DG Aviation gliders in the United States operate under seasonal conditions and may be grounded in off-site winter storage when the final rule takes effect. Requiring compliance within 50 calendar days forces owners to unstack or transport stored gliders solely to perform an inspection, even if no flights are planned. We recommend modifying the compliance window to 'Within 50 hours time-in-service (TIS) after the effective date of this AD, or before the next flight, whichever occurs first.' This ensures that no aircraft enters air commerce in an unsafe condition while accommodating off-season storage schedules.  2. Clarification of Inspection Protocol (Paragraph (g)(1), Page 83787): The FAA mandates that 'the axial free play of each control column pivoting bearing must not exceed 0.3 mm.' To prevent inconsistent field measurements, the FAA should include explicit wording detailing whether this measurement requires a dial indicator or pre-load force application, as referenced in DG Aviation Technical Note No. 800/52.  3. Proposed Regulatory Text Revisions: Amend Paragraph (g)(1) to read: '(1) Within 50 hours time-in-service (TIS) after the effective date of this AD, or before the next flight, whichever occurs first: inspect each control column pivoting bearing for excessive free play or rattling...'  Thank you for considering these practical adjustments to enhance safety while preventing unneeded compliance hardship.",
+      "sponsors": [
+        {
+          "organization_name": "Soaring Society of America (SSA)",
+          "email_contacts": [
+            "feedback@ssa.org",
+            "governmentaffairs@ssa.org"
+          ],
+          "reason_for_contact": "As the primary national advocacy body for glider pilots and owners in the U.S., SSA represents the impacted registry of DG-800 and DG-808 owners."
+        },
+        {
+          "organization_name": "Experimental Aircraft Association (EAA)",
+          "email_contacts": [
+            "govt@eaa.org",
+            "safety@eaa.org"
+          ],
+          "reason_for_contact": "EAA advocates for general aviation aircraft owners and can support modifying rigid calendar-day compliance intervals to flight-hour or pre-flight standards."
+        },
+        {
+          "organization_name": "Aircraft Owners and Pilots Association (AOPA)",
+          "email_contacts": [
+            "regulatory@aopa.org",
+            "postmaster@aopa.org"
+          ],
+          "reason_for_contact": "AOPA routinely submits comments on FAA Airworthiness Directives to ensure rulemaking cost estimates and compliance schedules are equitable for general aviation operators."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-16138-0001",
+    "agency": "FAA",
+    "title": "Airspace Designations and Reporting Points: Wrightstown, NJ",
+    "link": "https://www.regulations.gov/document/FAA-2026-16138-0001",
+    "posted_date": "2026-12-18 05:00:00+00:00",
+    "comment_end_date": "2027-02-02T04:59:59Z",
+    "processed_at": "2026-12-18T17:36:00.415238",
+    "ai_data": {
+      "summary_of_main_idea": "This proposed rule amends 14 CFR Part 71 by expanding the Class D airspace surrounding McGuire Field at Joint Base McGuire-Dix-Lakehurst in Wrightstown, NJ, from a 4.5-mile to a 4.7-mile radius along with several corridor extensions. It eliminates redundant Class E4 airspace, updates geographic coordinates for McGuire Field and Lakewood Airport, and establishes part-time Class E surface airspace to maintain controlled airspace during Air Force control tower closures.",
+      "challenges": "The primary defects of the proposed rule involve procedural, economic, and technical flaws under the Administrative Procedure Act (APA) and Regulatory Flexibility Act (RFA). First, the FAA provides no empirical air traffic management data, radar track analysis, or quantitative safety metrics to demonstrate why expanding the Class D radius by 0.2 miles and adding four specific corridors is necessary to contain Instrument Flight Rules (IFR) operations, rendering the operational rationale arbitrary and capricious. Second, the FAA's summary certification of 'de minimis' economic impact under the RFA fails to evaluate potential operational compression and increased costs for general aviation (GA) operators using neighboring facilities\u2014especially Redwing Airport, which is constrained by a minimal 0.2-mile exclusion radius. Third, leaving part-time control tower operational hours to non-standardized military discretion without predictable schedule publication risks confusion for Visual Flight Rules (VFR) pilots operating in congested New Jersey airspace.",
+      "references": [
+        {
+          "title": "Aircraft Owners and Pilots Association (AOPA) Airspace & Regulatory Policy Analysis",
+          "url": "https://www.aopa.org/advocacy/airspace-and-airports"
+        },
+        {
+          "title": "Journal of Air Law and Commerce: Administrative Arbitrary & Capricious Review of Airspace Designations",
+          "url": "https://scholar.smu.edu/jalc/"
+        },
+        {
+          "title": "FAA William J. Hughes Technical Center: VFR and IFR Airspace Integration & Safety Studies",
+          "url": "https://www.faa.gov/data_research"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND GENERAL AVIATION OPERATORS ON FAA DOCKET NO. FAA-2026-16138; AIRSPACE DOCKET NO. 26-AEA-18 (14 CFR PART 71, 91 FR 83790-83793, DEC. 18, 2026). I. INTRODUCTION AND INTEREST OF COMMENTERS. We submit these comments regarding the Federal Aviation Administration's (FAA) Notice of Proposed Rulemaking (NPRM) to amend Class D and Class E airspace over Wrightstown, NJ. II. SPECIFIC DEFECTS IN THE PROPOSAL. A. Insufficient Empirical Rationale for Airspace Expansion (pp. 83791-83792). The proposal expands the basic Class D radius from 4.5 miles to 4.7 miles around McGuire Field and adds four arrival/departure extensions without offering operational radar data or safety analyses demonstrating that existing Class D boundaries inadequately contain IFR traffic. Under 5 U.S.C. Section 706(2)(A), agency decisions must be supported by a rational connection between facts found and choices made. B. Inadequate Protection for Redwing Airport VFR Operations (p. 83792). The proposed 0.2-mile cutout around Redwing Airport (lat. 40\u00b001'38'' N, long. 74\u00b041'27'' W) is insufficient to accommodate standard VFR traffic patterns and safety margins without forcing pilots to inadvertently enter Class D airspace or request continuous radio communication clearance. C. Impermissible Blanket Certification Under the Regulatory Flexibility Act (p. 83792). The FAA certifies de minimis economic impact without assessing the compliance and operational delay costs imposed on non-towered general aviation operations surrounding Joint Base McGuire-Dix-Lakehurst. III. PROPOSED ALTERNATIVE TEXT. We propose amending the language under Paragraph 5000 (p. 83792) to read: '...excluding that airspace within a 0.5-mile radius of Redwing Airport to preserve non-towered VFR traffic pattern safety.' Additionally, we urge the FAA to publish fixed, predictable operational hours for the Class E surface area in the Chart Supplement rather than relying on unannounced Notice to Airmen (NOTAM) designations.",
+      "sponsors": [
+        {
+          "organization_name": "Aircraft Owners and Pilots Association (AOPA)",
+          "email_contacts": [
+            "govtrelations@aopa.org",
+            "airspace@aopa.org"
+          ],
+          "reason_for_contact": "AOPA aggressively defends general aviation access to airspace and regularly submits formal comments opposing unnecessary Class D expansions and inadequate RFA analyses."
+        },
+        {
+          "organization_name": "Experimental Aircraft Association (EAA)",
+          "email_contacts": [
+            "govt@eaa.org",
+            "safety@eaa.org"
+          ],
+          "reason_for_contact": "EAA represents recreational and private pilots who frequently operate VFR around non-towered facilities like Redwing Airport and require clear airspace boundaries."
+        },
+        {
+          "organization_name": "New Jersey Aviation Association (NJAA)",
+          "email_contacts": [
+            "info@njaviation.org",
+            "policy@njaviation.org"
+          ],
+          "reason_for_contact": "NJAA represents local airport owners, pilots, and aviation businesses directly affected by changes to New Jersey's complex civil-military airspace environment."
+        }
+      ]
+    }
+  },
+  {
     "id": "EPA-HQ-OLEM-2026-4325-0001",
     "agency": "EPA",
     "title": "Arizona: Approval of State Coal Combustion Residuals Permit Program",
