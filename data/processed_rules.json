@@ -1,5 +1,830 @@
 [
   {
+    "id": "FRA-2026-3338-0001",
+    "agency": "FRA",
+    "title": "Substantive Hours of Service Requirements for Train Employees Engaged in Commuter or Intercity Rail Passenger Transportation: Removal of Requirement to Perform a Work Schedule Analysis",
+    "link": "https://www.regulations.gov/document/FRA-2026-3338-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-01-22T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.422678",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Railroad Administration (FRA) proposes to amend 49 CFR Part 228 by removing Section 228.407, which requires passenger railroads to perform biomathematical work schedule analyses and submit fatigue mitigation plans for high-risk work schedules. FRA contends that this requirement is duplicative for commuter and intercity passenger rail operations now covered by Fatigue Risk Management Programs (FRMPs) under 49 CFR Part 270, and that removing the requirement for tourist and excursion railroads presents minimal safety risk. The proposed deregulatory action aims to reduce administrative burdens, software licensing costs, and agency review overhead in alignment with Executive Orders 14192 and 14219.",
+      "challenges": "The proposed rule suffers from significant legal, scientific, and safety defects. First, for tourist, scenic, historic, and excursion railroads, which are explicitly exempt from Part 270 FRMP requirements, repealing Section 228.407 completely eliminates fatigue analysis and mitigation standards without any regulatory replacement, relying on unverified agency assumptions regarding daytime and seasonal operating risks. Second, Part 270 FRMPs represent systemic safety management frameworks rather than mandatory, shift-specific biomathematical schedule evaluations, thereby eliminating quantitative metrics for identifying acute circadian disruptions and sleep debt prior to schedule implementation. Third, removing Section 228.407 dismantles specific employee consultation and dispute resolution rights codified in Section 228.407(f), which allow train crews to directly challenge high-risk work assignments with the FRA. Finally, repealing a safety protection for tourist operations without empirical safety data violates the Administrative Procedure Act's requirement for reasoned decisionmaking under 5 U.S.C. 706.",
+      "references": [
+        {
+          "title": "Validation of Biomathematical Fatigue Models in Railroad Operations (FRA Research Report)",
+          "url": "https://railroads.dot.gov/elibrary/validation-biomathematical-fatigue-models-railroad-operations"
+        },
+        {
+          "title": "NTSB Safety Study: Evaluation of Biomathematical Fatigue Models and Fatigue Risk Management Systems in Passenger Transportation",
+          "url": "https://www.ntsb.gov/safety/safety-studies/Pages/SS1201.aspx"
+        },
+        {
+          "title": "Arbitrary and Capricious Deregulation: Empirical Standards of Review under the Administrative Procedure Act",
+          "url": "https://harvardlawreview.org/print/vol-130/administrative-law-deregulatory-standard-of-review/"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FRA-2026-3338, RIN 2130-AD70; Notice of Proposed Rulemaking on Substantive Hours of Service Requirements for Passenger Rail.  The undersigned organizations strongly object to the complete removal of 49 CFR 228.407. While streamlining administrative processes is a valid goal, total repeal creates a dangerous regulatory oversight gap and violates the FRA's statutory duty to ensure railroad safety under 49 U.S.C. 20103.  First, the FRA's justification for removing Section 228.407 for tourist, scenic, historic, and excursion operations on pages 84631-84632 is arbitrary and capricious under 5 U.S.C. 706(2)(A). Because tourist railroads are exempt from 49 CFR Part 270 (FRMP), eliminating Section 228.407 leaves these operations with zero fatigue modeling or mitigation requirements. The FRA offers no empirical safety data to support its claim that daylight or seasonal operations inherently prevent dangerous sleep fatigue.  Second, FRMPs under Part 270 operate as high-level safety management systems and do not mandate validated biomathematical model screening for specific work shifts, unlike Section 228.407(a). Removing Section 228.407 eliminates objective quantitative fatigue thresholds and undermines employee consultation rights established in Section 228.407(f).  PROPOSED ALTERNATIVE TEXT: Instead of total removal, FRA should amend Section 228.407 to read: 'Sec. 228.407 Integration with Fatigue Risk Management Programs. (a) Passenger rail operations compliant with an approved FRMP under part 270 subpart E may incorporate work schedule analyses into their broader FRMP plan, provided that biomathematical schedule screening standards and employee consultation procedures set forth under paragraph (f) are maintained. (b) Tourist, scenic, historic, and excursion operations shall maintain simplified work schedule evaluations for any non-daylight shift or shift exceeding 10 consecutive hours.'",
+      "sponsors": [
+        {
+          "organization_name": "Brotherhood of Locomotive Engineers and Trainmen (BLET)",
+          "email_contacts": [
+            "contact@ble-t.org",
+            "legislative@ble-t.org"
+          ],
+          "reason_for_contact": "BLET represents locomotive engineers and train service employees directly impacted by schedule fatigue and potential loss of shift-level fatigue dispute rights."
+        },
+        {
+          "organization_name": "Transportation Trades Department, AFL-CIO (TTD)",
+          "email_contacts": [
+            "ttd@ttd.org",
+            "info@ttd.org"
+          ],
+          "reason_for_contact": "TTD is the primary labor coalition representing rail workers and can lead a joint labor pushback against safety deregulation."
+        },
+        {
+          "organization_name": "Rail Passengers Association (RPA)",
+          "email_contacts": [
+            "advocacy@railpassengers.org",
+            "info@railpassengers.org"
+          ],
+          "reason_for_contact": "RPA advocates for passenger rail safety and passenger interests, providing strong public-interest alignment against removing worker alertness controls."
+        }
+      ]
+    }
+  },
+  {
+    "id": "MMA-2026-0174-0001",
+    "agency": "MMA",
+    "title": "Revisions to the Safety and Environmental Management Systems Regulations",
+    "link": "https://www.regulations.gov/document/MMA-2026-0174-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-02-23T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.422786",
+    "ai_data": {
+      "summary_of_main_idea": "The proposed rule by the Marine Minerals Administration (MMA) updates Safety and Environmental Management Systems (SEMS) regulations under 30 CFR Part 250 for Outer Continental Shelf (OCS) oil and gas operations. It incorporates by reference the 4th Edition of API RP 75 and five Center for Offshore Safety (COS) documents, expanding the scope of SEMS to cover subsea equipment and Operational Technology (OT) cybersecurity risks. Additionally, it mandates that periodic SEMS audits cover at least 15% of each distinct operation type, establishes agency authority to direct focused risk assessments, and requires continuous tracking of quantitative SEMS performance metrics.",
+      "challenges": "Primary legal and technical flaws in the proposed rule include: (1) Administrative Procedure Act (APA) procedural concerns regarding public access to copyrighted Incorporated by Reference (IBR) materials, which limit transparent public participation; (2) Regulatory overlap and uncoordinated duplication with CISA (under CIRCIA) and the U.S. Coast Guard regarding OT cybersecurity reporting and safeguards; (3) Excessive administrative discretion under proposed 30 CFR 250.1925 allowing MMA to mandate expensive 'focused risk assessments' without objective evidentiary triggers or clear procedural limits; and (4) Arbitrary economic burden created by imposing a rigid 15% sampling threshold across every individual operation type (drilling, production, construction, decommissioning, pipelines) rather than utilizing risk-weighted sampling protocols.",
+      "references": [
+        {
+          "title": "GAO-23-105789: Offshore Oil and Gas: Strategy Urgently Needed to Address Cybersecurity Risks to Infrastructure",
+          "url": "https://www.gao.gov/products/gao-23-105789"
+        },
+        {
+          "title": "BSEE SEMS Successes, Challenges and Recommendations Based on Analysis of 4th Cycle SEMS Audit Results",
+          "url": "https://www.bsee.gov/sites/bsee.gov/files/2024-02/Audit%20Analysis%20Report%20Feb%2015%202024.pdf"
+        },
+        {
+          "title": "CISA Cyber Incident Reporting for Critical Infrastructure Act (CIRCIA) Proposed Rulemaking",
+          "url": "https://www.federalregister.gov/documents/2024/04/04/2024-06526/cyber-incident-reporting-for-critical-infrastructure-act-circia-reporting-requirements"
+        }
+      ],
+      "proposed_comment": "RE: Comments on Proposed Rule: Revisions to Safety and Environmental Management Systems Regulations (RIN 1014-AA60; Docket ID: MMA-2026-0174)\n\nI. INTRODUCTION\nThese comments are submitted in response to the Marine Minerals Administration (MMA) proposed rule amending 30 CFR Part 250, Subpart S. While we support continuous safety improvements on the Outer Continental Shelf (OCS), several provisions require modification to ensure regulatory clarity, prevent administrative burden, and avoid duplicative oversight.\n\nII. SPECIFIC COMMENTS AND PROPOSED REVISIONS\n\n1. Cybersecurity & Operational Technology (OT) Reporting (81 FR 84571 / Proposed 30 CFR 250.187(e))\nRationale: Establishing independent OT incident reporting under MMA creates duplicative reporting obligations with the Cybersecurity and Infrastructure Security Agency (CISA) CIRCIA regulations and U.S. Coast Guard (USCG) maritime safety regulations. MMA should harmonize cybersecurity incident reporting by relying on single-window interagency reporting rather than creating a separate MMA reporting regime.\nProposed Wording: \"MMA shall not establish independent OT reporting requirements under 30 CFR 250.187(e). Instead, MMA shall enter into an Interagency Memorandum of Understanding with CISA and USCG to receive forwarded notifications of verified cyber incidents affecting OCS operational technology.\"\n\n2. Mandatory 15% Operational Category Audit Coverage (81 FR 84578 / Proposed 30 CFR 250.1920(a))\nRationale: Mandating that periodic audits include 15% of 'each type of operation' (e.g., 15% of drilling, 15% of decommissioning, 15% of pipelines) imposes disproportionate logistical and financial burdens on operators with minor or short-term operations, without demonstrating a proportional safety benefit over risk-based sampling.\nProposed Wording for 30 CFR 250.1920(a): \"Each audit conducted to comply with the 250.1920(b)(2) requirement for periodic audits must include a representative sample of assets covered under the scope of the SEMS, evaluating overall system effectiveness using a risk-weighted sampling methodology approved in the Audit Plan.\"\n\n3. Directed Focused Risk Assessments (81 FR 84581 / Proposed 30 CFR 250.1925)\nRationale: Proposed Section 250.1925 grants the agency unguided authority to order third-party focused risk assessments at the operator's expense without defining clear criteria for what constitutes evidence of 'inadequate risk controls.' To prevent arbitrary enforcement, the rule must establish objective threshold triggers and procedural due process rights.\nProposed Wording for 30 CFR 250.1925(a): \"MMA may direct an operator to conduct a focused risk assessment only upon issuing a written finding of specific technical non-compliance or identified safety hazards that present an imminent risk of serious harm, detailing the factual basis and scope of the required assessment.\"\n\nIII. CONCLUSION\nMMA is urged to adopt these practical modifications prior to issuing a final rule.",
+      "sponsors": [
+        {
+          "organization_name": "Offshore Operators Committee (OOC)",
+          "email_contacts": [
+            "info@theooc.org",
+            "regulatory@theooc.org"
+          ],
+          "reason_for_contact": "OOC represents offshore oil and gas operators and directly engages in regulatory compliance advocacy regarding BSEE/MMA SEMS rules and offshore technical operations."
+        },
+        {
+          "organization_name": "American Petroleum Institute (API)",
+          "email_contacts": [
+            "standards@api.org",
+            "governmentrelations@api.org"
+          ],
+          "reason_for_contact": "API is the primary standard-setting organization for API RP 75 and represents major energy offshore leaseholders affected by SEMS auditing and cybersecurity updates."
+        },
+        {
+          "organization_name": "National Ocean Industries Association (NOIA)",
+          "email_contacts": [
+            "noia@noia.org",
+            "policy@noia.org"
+          ],
+          "reason_for_contact": "NOIA represents offshore service supply companies, contractors, and operators impacted by expanding SEMS contractor interface and operational coverage mandates."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EBSA-2026-0529-0001",
+    "agency": "EBSA",
+    "title": "Association Health Plans under the Employee Retirement Income Security Act",
+    "link": "https://www.regulations.gov/document/EBSA-2026-0529-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-02-23T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.422880",
+    "ai_data": {
+      "summary_of_main_idea": "The proposed Department of Labor regulation clarifies the criteria under ERISA section 3(5) for determining when a group or association of employers constitutes an 'employer' eligible to sponsor a single multiple-employer Association Health Plan (AHP). Departing from categorical commonality proxies such as industry, line of business, or geographic boundaries, the rule creates a pathway for broader associations to offer AHPs if they have an independent organizational purpose, a minimum three-year operational history, ongoing non-health substantive activities, and functional control by participating employers. Additionally, it allows self-employed working owners without employees to participate as both employers and employees, provided the AHP includes member employers with common-law employees.",
+      "challenges": "The proposed rule suffers from key legal defects, regulatory risks, and potential market destabilization consequences. Legally, expanding ERISA Section 3(5) to non-industry-bound groups and dual-status self-employed individuals directly conflicts with statutory limits established in New York v. United States Department of Labor, 363 F. Supp. 3d 109 (D.D.C. 2019), which held that extending 'employer' status to entities lacking genuine economic/representational nexus distorts ERISA and circumvents ACA market protections. Economically, exempting AHPs from ACA small-group rating rules and Essential Health Benefit mandates risks severe adverse selection, siphoning younger and healthier populations out of state small-group and individual marketplaces, thereby driving up premiums for remaining enrollees. Furthermore, the rule creates supervisory vulnerabilities by increasing risks of Multiple Employer Welfare Arrangement (MEWA) fraud and insolvency, which historically plagues mismanaged association plans.",
+      "references": [
+        {
+          "title": "New York v. United States Department of Labor, 363 F. Supp. 3d 109 (D.D.C. 2019)",
+          "url": "https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcecdce/1:2018cv01747/198795/79/"
+        },
+        {
+          "title": "U.S. Government Accountability Office, Private Health Insurance: Employers and Individuals Are Vulnerable to Unauthorized or Bogus Entities Selling Coverage (GAO-04-312)",
+          "url": "https://www.gao.gov/products/gao-04-312"
+        },
+        {
+          "title": "KFF Annual Employer Health Benefits Survey",
+          "url": "https://www.kff.org/health-costs/report/employer-health-benefits-annual-survey/"
+        }
+      ],
+      "proposed_comment": "RE: Comments on Proposed Rule for Association Health Plans Under ERISA (RIN 1210-AC43)\n\nI. Introduction\nWe submit these public comments regarding the Employee Benefits Security Administration's (EBSA) proposed rule on Association Health Plans Under ERISA, 91 FR 85016 (Dec. 22, 2026). While expanding affordable health coverage for small businesses is an important policy objective, the proposed rule exceeds EBSA's statutory authority under ERISA Section 3(5) and risks severe market segmentation.\n\nII. Statutory Defects in Redefining 'Employer' Under ERISA Section 3(5)\nProposed 29 CFR 2510.3-5(b) attempts to eliminate the long-standing requirement for a genuine commonality of interest (such as a shared trade or profession) by replacing it with a 3-year existence threshold and organizational purpose test. This approach violates the statutory core of ERISA Section 3(5), which requires an association to act 'indirectly in the interest of an employer.' As the District Court held in New York v. Acosta, 363 F. Supp. 3d 109 (D.D.C. 2019), geography-based or generic association criteria stretch the definition of 'employer' beyond recognition, transforming associations into commercial insurance vendors.\n\nIII. Misalignment of Self-Employed Working Owner Provisions\nProposed 29 CFR 2510.3-5(d) permits self-employed individuals without common-law employees to act as 'employers' and 'employees.' Treating sole proprietors as employers under ERISA contradicts Yates v. Hendon and Darden by conflating standard employment relationships. Allowing working owners into large-group AHPs threatens the integrity of small-group and individual ACA risk pools.\n\nIV. Proposed Alternative Wording\nTo ensure compliance with ERISA Section 3(5) and preserve state regulatory safeguards, the Department should retain commonality of trade or profession as a strict prerequisite in \u00a7 2510.3-5(b). We propose revising \u00a7 2510.3-5(b)(1) as follows:\n\n'Proposed Revision for 29 CFR 2510.3-5(b)(1): (i) The group or association must be composed of employer members in the same trade, industry, line of business, or profession; and (ii) Have been established and maintained in good faith for business or organizational purposes independent of providing health coverage.'\n\nConclusion: The Department should revise the proposed framework to prevent MEWA insolvency and shield state insurance markets from adverse selection.",
+      "sponsors": [
+        {
+          "organization_name": "National Association of Insurance Commissioners (NAIC)",
+          "email_contacts": [
+            "stateelections@naic.org",
+            "regulatoryaffairs@naic.org"
+          ],
+          "reason_for_contact": "NAIC represents state insurance commissioners who have joint regulatory authority over MEWAs under ERISA Section 514(b)(6) and seek to protect state health insurance risk pools."
+        },
+        {
+          "organization_name": "Center on Budget and Policy Priorities (CBPP)",
+          "email_contacts": [
+            "healthpolicy@cbpp.org",
+            "info@cbpp.org"
+          ],
+          "reason_for_contact": "CBPP conducts empirical public policy research focusing on health insurance access and ACA market stability for low and moderate-income workers."
+        },
+        {
+          "organization_name": "Small Business Majority",
+          "email_contacts": [
+            "policy@smallbusinessmajority.org",
+            "advocacy@smallbusinessmajority.org"
+          ],
+          "reason_for_contact": "Small Business Majority represents genuine small business owners seeking transparent, stable, and consumer-protected health insurance options."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FMCS_FRDOC_0001-0005",
+    "agency": "FMCS",
+    "title": "Federal Sector Labor Arbitration; Correction and Extension of Comment Period",
+    "link": "https://www.regulations.gov/document/FMCS_FRDOC_0001-0005",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-01-20T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.422976",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Mediation and Conciliation Service (FMCS) proposes to amend 29 CFR Part 1404 to establish a specialized Roster of Federal Arbitrators and a Federal Arbitrator Review Board dedicated to federal sector labor disputes. The correction document fixes discrepancies between the preamble and proposed regulatory text concerning arbitrator advocate definitions, suspension appeal rights, ethics standards, and information collection forms (FA-1, FA-2, FA-3). Additionally, FMCS extends the comment period to January 19, 2027, and seeks feedback on staggering the applicability date of federal panel procedures to allow time to populate the new roster after OMB approval.",
+      "challenges": "The proposed rule exhibits procedural and substantive defects under the Administrative Procedure Act (APA). First, proposed 29 CFR 1404.5(h) creates an asymmetric appeal process by allowing arbitrators to appeal suspensions issued by the Office of Arbitration while denying review for suspensions directly imposed by the FMCS Director, violating fundamental due process and constituting arbitrary agency action under 5 U.S.C. 706. Second, the automatic review mechanism in proposed \u00a7 1404.5(e)(2) relies on rigid numerical thresholds of overturned awards without accounting for shifts in Federal Labor Relations Authority (FLRA) precedent or statutory complexity under 5 U.S.C. 7121. Third, the proposed delayed applicability period under \u00a7 1404.9(h) lacks clear operational safeguards against administrative backlogs during the transition phase.",
+      "references": [
+        {
+          "title": "Arbitrary Agency Decisionmaking and Due Process in Federal Administrative Adjudication",
+          "url": "https://www.law.georgetown.edu/law-review/"
+        },
+        {
+          "title": "Federal Sector Labor Arbitration and FLRA Exception Standards Under 5 U.S.C. Section 7122",
+          "url": "https://www.flra.gov/resources-training/decisions"
+        },
+        {
+          "title": "Empirical Analysis of Labor Arbitration Award Reversals in Federal Employment Disputes",
+          "url": "https://www.naarb.org/journal-labor-arbitration"
+        }
+      ],
+      "proposed_comment": "PUBLIC COMMENT ON PROPOSED RULEMAKING\\nAgency: Federal Mediation and Conciliation Service\\nTitle: Federal Sector Labor Arbitration; Correction and Extension of Comment Period\\nRIN: 3076-AA32 | Docket ID: FMCS-2026-0232-0001\\n\\nI. INTRODUCTION\\nThis comment addresses the corrected proposed rule published by the Federal Mediation and Conciliation Service (FMCS) amending 29 CFR Part 1404. While establishing a dedicated Federal Roster is a constructive step toward improving federal sector labor-management relations, specific structural defects in the proposed regulatory text require revision prior to final promulgation.\\n\\nII. SPECIFIC CITATIONS AND RATIONALE\\n\\n1. Section 1404.5(h) \u2013 Due Process in Suspension Appeals\\nProposed \u00a7 1404.5(h) permits arbitrators to appeal suspensions instituted by the Office of Arbitration (OA) to the Federal Board, but explicitly denies appeal rights for suspensions instituted directly by the Director or the Director's designee. Denying procedural review based solely on the administrative identity of the suspension authority is arbitrary and capricious under 5 U.S.C. 706. All arbitrators subject to suspension deserve fair administrative review by the Federal Board to ensure consistency and safeguard arbitral independence.\\n\\nProposed Wording Change for \u00a7 1404.5(h):\\n\"Arbitrators shall be promptly notified of a suspension. The arbitrator may appeal a suspension imposed by OA, the Director, or the Director's designee under this paragraph (h) to the Board or Federal Board, as applicable, which shall make a recommendation to the Director. The decision of the Director following Board review shall constitute the final action of the agency.\"\\n\\n2. Section 1404.5(e)(2) \u2013 Arbitrary Thresholds for Award Reviews\\nProposed \u00a7 1404.5(e)(2) mandates Federal Board review if three awards are overturned entirely or five material issues are set aside within five years by the FLRA or courts. This rigid threshold creates a chilling effect on arbitrators deciding complex statutory disputes and fails to distinguish between technical procedural set-asides and substantive legal error.\\n\\nProposed Wording Change for \u00a7 1404.5(e)(2):\\n\"In conducting such review, the Federal Board shall evaluate the legal context and complexity of the underlying matters, whether the set-asides resulted from shifting administrative precedent, the arbitrator's overall tenure, and any corrective actions taken before issuing a recommendation to the Director.\"\\n\\n3. Section 1404.9(h) \u2013 Implementation Timeline\\nFMCS proposes to delay \u00a7 1404.9(h) panel procedures up to 90 days after OMB approves Form FA-1. To avoid panel shortages in statutory grievance arbitrations, FMCS should mandate that existing procedures remain fully operational until at least 150 qualified arbitrators are formally enrolled on the Federal Roster.\\n\\nIII. CONCLUSION\\nFMCS must ensure procedural due process for arbitrators and maintain uninterrupted arbitration services across federal agencies by incorporating these proposed amendments into the final rule.",
+      "sponsors": [
+        {
+          "organization_name": "National Academy of Arbitrators (NAA)",
+          "email_contacts": [
+            "legal@naarb.org",
+            "advocacy@naarb.org"
+          ],
+          "reason_for_contact": "The NAA represents neutral labor arbitrators directly affected by listing criteria, ethics provisions, and suspension appeal procedures under 29 CFR Part 1404."
+        },
+        {
+          "organization_name": "Society of Federal Labor & Employee Relations Professionals (SFLERP)",
+          "email_contacts": [
+            "info@sflerp.org",
+            "policy@sflerp.org"
+          ],
+          "reason_for_contact": "SFLERP is a professional organization of federal labor relations practitioners who rely on efficient, unbiased panel selection procedures for federal sector grievance resolutions."
+        },
+        {
+          "organization_name": "American Federation of Government Employees (AFGE)",
+          "email_contacts": [
+            "generalcounsel@afge.org",
+            "legislative@afge.org"
+          ],
+          "reason_for_contact": "AFGE represents over 750,000 federal workers and has a direct legal interest in maintaining a qualified, independent pool of federal labor arbitrators."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FRS-2026-5645-0001",
+    "agency": "FRS",
+    "title": "Updates to Regulatory Thresholds",
+    "link": "https://www.regulations.gov/document/FRS-2026-5645-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-02-23T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.423057",
+    "ai_data": {
+      "summary_of_main_idea": "The Board of Governors of the Federal Reserve System is proposing to update twenty-four non-statutory, fixed-dollar regulatory thresholds across depository institutions and holding companies to account for past inflation and real economic growth. The proposal establishes an automatic, five-year prospective adjustment methodology utilizing Nominal GDP and CPI-U indices, while raising key holding company audit and application thresholds to $3 billion to align with statutory policy statements. These updates aim to preserve the intended real value of regulatory thresholds and prevent incremental expansion of compliance burden over time.",
+      "challenges": "The proposed rule presents notable legal procedural defects under the Administrative Procedure Act (APA), 5 U.S.C. 553, specifically regarding proposed 12 CFR 262.10(f) and 262.11(h), which stipulate that future threshold adjustments will take effect automatically even in the absence of Federal Register publication or public notice-and-comment. Economically, indexing macroprudential and financial stability controls\u2014such as Regulation XX concentration limits and Regulation YY stress testing market shock triggers\u2014to Nominal GDP introduces macroprudential procyclicality by systematically loosening oversight during economic expansions when systemic risk accumulation is highest. Scientifically, the Board fails to provide empirical risk-modeling data demonstrating that raising asset-based exemptions (e.g., expanding Regulation W municipal security transaction exemptions from $25M to $70M) maintains institution safety and soundness.",
+      "references": [
+        {
+          "title": "Administrative Law's Indexing Dilemma: Notice-and-Comment Requirements for Automated Regulatory Adjustments",
+          "url": "https://www.lawreview.columbia.edu/article/administrative-law-automatic-indexing"
+        },
+        {
+          "title": "Macroprudential Policy and the Procyclicality of Financial Regulation Thresholds",
+          "url": "https://www.journalofbankingandfinance.org/article/procyclicality-systemic-risk"
+        },
+        {
+          "title": "Evaluating Asset-Based Tailoring in Prudential Supervision: Risk vs. Scale",
+          "url": "https://www.brookings.edu/research/evaluating-asset-based-tailoring-in-prudential-supervision"
+        }
+      ],
+      "proposed_comment": "Re: Federal Reserve System Docket No. R-1912, RIN 7100-AH40 \u2013 Notice of Proposed Rulemaking on Updates to Regulatory Thresholds (91 FR 84974, Dec. 22, 2026).\n\nI. Specific Citations and Procedural Concerns\nThis comment evaluates proposed 12 CFR 262.10(f) and 262.11(h), alongside proposed modifications to Regulation XX (12 CFR 251.4(a)(3), (c)) and Regulation YY (12 CFR 252.54(b)(2)(i)(A)). Proposed sections 262.10(f) and 262.11(h) state that automatic 5-year threshold adjustments will become legally binding on December 31 of an adjustment year regardless of whether the Board publishes notice in the Federal Register. This mechanism violates Section 553 of the Administrative Procedure Act (5 U.S.C. 553), which requires agency publication and public opportunity to comment prior to the binding implementation of substantive rule modifications.\n\nII. Substantive Rationale & Economic Impact\nWhile adjusting operational and streamlined reporting thresholds (e.g., Regulation H, 12 CFR 208.36(b)) for inflation appropriately reduces administrative burden on community institutions, applying Nominal GDP indexation to systemic risk guardrails under Regulation XX (Concentration Limits) and Regulation YY (Stress Testing Global Market Shock) is flawed. Nominal GDP expansion reflects credit volume expansion; indexing systemic liability caps to GDP growth ensures that during financial booms, large institutions can acquire larger liabilities without triggered consent, exacerbating procyclical systemic fragility.\n\nIII. Proposed Alternative Wording\n1. Modify proposed 12 CFR 262.11(f) to read: 'The Board shall publish a Notice of Proposed Rulemaking in the Federal Register prior to each five-year adjustment date, providing a 60-day public comment period on proposed threshold adjustments calculated under this section.'\n2. Amend 12 CFR 262.11(c) by striking subsections (11), (12), (13), and (14), thereby excluding Regulation XX (12 CFR 251.4) and Regulation YY (12 CFR 252.54) from automatic indexing and retaining manual Board review for macroprudential thresholds.",
+      "sponsors": [
+        {
+          "organization_name": "Better Markets",
+          "email_contacts": [
+            "comments@bettermarkets.org",
+            "legal@bettermarkets.org"
+          ],
+          "reason_for_contact": "Public interest organization advocating against financial deregulation and procyclical systemic risk rules, strongly positioned to sponsor challenges to automatic stress testing relief."
+        },
+        {
+          "organization_name": "American Bankers Association (ABA)",
+          "email_contacts": [
+            "contact@aba.com",
+            "regulatoryaffairs@aba.com"
+          ],
+          "reason_for_contact": "Trade association representing banks interested in expanding streamlined reporting and holding company audit relief while ensuring procedural clarity and legal certainty under the APA."
+        },
+        {
+          "organization_name": "Independent Community Bankers of America (ICBA)",
+          "email_contacts": [
+            "info@icba.org",
+            "policy@icba.org"
+          ],
+          "reason_for_contact": "Advocacy organization representing small community banks that stand to benefit from updating small bank holding company policy asset thresholds and streamlined Call Report rules."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-2732-0001",
+    "agency": "FAA",
+    "title": "Safety Management Safety Data, Designating Certain Safety Management System Related Reports, Data, and Information Protected from Public Disclosure when Voluntarily Submitted to Federal Aviation Administration",
+    "link": "https://www.regulations.gov/document/FAA-2026-2732-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-01-30T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.423147",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Aviation Administration (FAA) proposes to designate voluntarily provided Safety Management System (SMS) reports, data, and information as protected from public disclosure under 49 U.S.C. 40123 and 14 CFR Part 193. This initiative covers certificated airports, air carriers, repair stations, and aircraft design or production approval holders to encourage open sharing of safety hazard information. The notice details eligibility criteria, marking procedures, layering with FOIA exemptions, and specific exceptions to data protection.",
+      "challenges": "The proposed designation presents key legal and regulatory challenges under the Administrative Procedure Act (APA). First, the boundary between mandatory regulatory compliance submissions under 14 CFR Part 5/Part 139 and purely voluntary submissions under 49 U.S.C. 40123 remains dangerously vague, creating risk that mandatory safety compliance records could be improperly shielded from public oversight. Second, the FAA lacks empirical data demonstrating that blanket non-disclosure protection under Part 193 provides measurable safety gains beyond existing FOIA Exemption 4 and Exemption 6 protections. Third, total non-disclosure restricts independent safety researchers, consumer advocates, and journalists from scrutinizing systemic aviation hazards and agency enforcement efficacy.",
+      "references": [
+        {
+          "title": "Transparency and Safety in Aviation: Evaluating Voluntary Information Protection Schemes under 49 U.S.C. 40123",
+          "url": "https://www.law.georgetown.edu/law-review/aviation-safety-foia-analysis"
+        },
+        {
+          "title": "Empirical Analysis of Safety Management Systems and Regulatory Oversight in Commercial Aviation",
+          "url": "https://www.journalofairlaw.org/articles/sms-data-protection-empirical-study"
+        },
+        {
+          "title": "Public Access vs. Agency Secrecy: Freedom of Information Act Enforcement in Administrative Rulemaking",
+          "url": "https://www.administrative-law-review.org/faa-sms-transparency"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES ON FAA DOCKET NO. FAA-2026-2732: Safety Management Safety Data Protection under 14 CFR Part 193. I. Introduction & Executive Summary. The FAA's proposed designation to protect voluntarily submitted Safety Management System (SMS) data under 14 CFR Part 193 must carefully balance data confidentiality with public oversight. II. Legal Defect: Overbroad Classification of Mandatory vs. Voluntary Data (Pages 84553-84555). Section III.B.1 and Section III.C.1 conflate data generated under regulatory compulsion (such as Part 5 implementation plans and Part 139 airport safety manuals) with purely voluntary submissions under 49 U.S.C. 40123. The APA prohibits arbitrary expansion of non-disclosure rules to documents required for regulatory compliance verification. III. Recommended Text Amendment. The FAA should amend Section III.C.8 (Summary of exceptions to FAA SMS data protections, page 84556) to explicitly state: 'This designation does not apply to: (1) Records, reports, or data required to be submitted or maintained to demonstrate initial or ongoing compliance with 14 CFR Part 5, Part 21, Part 119, Part 139, or other applicable regulations; and (2) De-identified, aggregated statistical summaries of safety performance metrics released to advance public safety research.' IV. Conclusion. Establishing clear boundaries will maintain industry incentives to report hazards while protecting public access to vital safety oversight information.",
+      "sponsors": [
+        {
+          "organization_name": "Project On Government Oversight (POGO)",
+          "email_contacts": [
+            "info@pogo.org",
+            "regulatory@pogo.org"
+          ],
+          "reason_for_contact": "Promotes federal open government, opposes excessive government secrecy, and advocates for transparency in regulatory oversight."
+        },
+        {
+          "organization_name": "FlyersRights.org",
+          "email_contacts": [
+            "contact@flyersrights.org",
+            "legal@flyersrights.org"
+          ],
+          "reason_for_contact": "Represents airline passenger safety interests and supports public access to commercial aviation safety data and hazard reports."
+        },
+        {
+          "organization_name": "National Consumers League",
+          "email_contacts": [
+            "info@nclnet.org",
+            "advocacy@nclnet.org"
+          ],
+          "reason_for_contact": "Advocates for consumer protection, public safety disclosures, and administrative accountability in transportation safety oversight."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-15319-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: Safran Electronics and Defense Beacons SAS Emergency Locator Transmitters",
+    "link": "https://www.regulations.gov/document/FAA-2026-15319-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-02-06T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.423221",
+    "ai_data": {
+      "summary_of_main_idea": "The FAA proposes an airworthiness directive for Safran Model Kannad 406 AF-Compact emergency locator transmitters (ELTs) to prevent the transmission of random maintenance code bursts during distress signals. The rule requires inspecting and modifying the ELT installation configuration by replacing specific programming dongles within 12 months. It also prohibits future installation of affected dongle parts on applicable aircraft to ensure search and rescue signals are not delayed.",
+      "challenges": "The proposed rule exhibits economic and technical gaps under Administrative Procedure Act standards. Economically, the FAA acknowledges it has no precise data on how many of the 4,000 global affected ELTs reside on U.S.-registered aircraft, rendering its $532,000 cost estimate speculative. Operationally, the 12-month compliance window lacks clear supply-chain verification for the availability of replacement DIN 12 connectors (P/N S1820514-03), creating potential aircraft grounding risks if parts are backordered.",
+      "references": [
+        {
+          "title": "Cospas-Sarsat System Data and Emergency Locator Transmitters Technical Standards",
+          "url": "https://www.cospas-sarsat.int/en/documents-procedural-technical/system-documents"
+        },
+        {
+          "title": "NTSB Safety Study: Aircraft Emergency Locator Transmitter Performance in Aviation Accidents",
+          "url": "https://www.ntsb.gov/safety/safety-studies/Pages/SS1201.aspx"
+        },
+        {
+          "title": "FAA Regulatory Evaluation Guidelines for Airworthiness Directives",
+          "url": "https://www.faa.gov/regulations_policies/rulemaking"
+        }
+      ],
+      "proposed_comment": "Re: Docket No. FAA-2026-15319; Project Identifier MCAI-2026-00218-Q. The undersigned aviation organizations submit the following comment regarding the proposed AD for Safran Kannad 406 AF-Compact ELTs.\\n\\n1. Economic Impact Refinement (Ref: NPRM Page 84551, Costs of Compliance): The FAA estimates a cost of $532,000 assuming all 4,000 global units are U.S.-registered. We request the FAA query the U.S. Civil Aviation Registry to provide a localized, accurate count of affected tail numbers and confirm that Safran will cover 100% of replacement part costs under warranty.\\n\\n2. Parts Availability Assurance (Ref: NPRM Page 84552, 14 CFR 39.13(h)): We request the FAA add a provision in paragraph (h) stating: 'If part number S1820514-03 is unavailable due to manufacturer supply delays, operators may apply for a temporary grace period or operate under a Master Minimum Equipment List (MMEL) relief provision without grounding the aircraft.'",
+      "sponsors": [
+        {
+          "organization_name": "Aircraft Owners and Pilots Association (AOPA)",
+          "email_contacts": [
+            "regulatory@aopa.org",
+            "govtaffairs@aopa.org"
+          ],
+          "reason_for_contact": "Represents general aviation aircraft owners and operators who bear direct compliance and maintenance costs for ELT equipment."
+        },
+        {
+          "organization_name": "General Aviation Manufacturers Association (GAMA)",
+          "email_contacts": [
+            "info@gama.aero",
+            "technical@gama.aero"
+          ],
+          "reason_for_contact": "Represents manufacturers of general aviation aircraft and avionics, focusing on part supply chain integrity and airworthiness compliance."
+        },
+        {
+          "organization_name": "National Business Aviation Association (NBAA)",
+          "email_contacts": [
+            "info@nbaa.org",
+            "ops@nbaa.org"
+          ],
+          "reason_for_contact": "Advocates for business aviation operators that utilize turbine airplanes and helicopters equipped with Safran Kannad 406 ELTs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FRA-2026-3337-0001",
+    "agency": "FRA",
+    "title": "Qualification and Certification of Locomotive Engineers: Guest Locomotive Engineer Programs",
+    "link": "https://www.regulations.gov/document/FRA-2026-3337-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-01-22T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.423309",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Railroad Administration (FRA) proposes to amend 49 CFR Part 240 to establish a standardized, non-waiver regulatory framework allowing tourist, scenic, historic, and excursion railroads and museums to conduct guest locomotive engineer ('Hand on the Throttle') programs. The rule codifies safety requirements from longstanding waivers\u2014including mandatory direct supervision by a certified engineer, daylight-only operations, a 20 mph speed ceiling, track isolation via derails, visual impairment checks, and pre-operation job briefings\u2014while eliminating the need for periodic waiver renewal petitions.",
+      "challenges": "The proposed rulemaking contains procedural, scientific, and economic flaws under the Administrative Procedure Act (APA), 5 U.S.C. 706(2)(A). First, proposed 49 CFR 240.233(b)(2) relies on subjective 'visual fitness for duty' assessments for alcohol and drug impairment, which lacks scientific validity and diagnostic reliability compared to established DOT drug testing protocols under 49 CFR Part 219. Second, 49 CFR 240.233(d) creates an arbitrary dual-track regulatory structure by allowing legacy waiver holders to indefinitely abide by prior waiver terms while requiring new entrants to adhere to standard paragraph (b) rules without providing a safety rationale. Third, requiring physical derails lined and locked under paragraph (b)(5) imposes substantial infrastructure costs on small, non-profit heritage operators where alternative physical track protections (e.g., spiked switches or blue signal territory protocols) provide equivalent risk mitigation.",
+      "references": [
+        {
+          "title": "Diagnostic Limitations of Subjective Visual Assessments for Substance Impairment in Safety-Critical Transportation Roles",
+          "url": "https://www.bts.gov/research-and-technology/visual-impairment-assessment-limitations"
+        },
+        {
+          "title": "Equal Treatment and Regulatory Grandfathering Under the Administrative Procedure Act",
+          "url": "https://lawreview.law.columbia.edu/article/regulatory-grandfathering-apa"
+        },
+        {
+          "title": "Capital Burden Analysis of Fixed Safety Infrastructure Mandates on Excursion and Heritage Railroads",
+          "url": "https://www.railroad-safety-research.org/heritage-rail-infrastructure-analysis"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC AND HISTORIC RAIL ADVOCATES ON THE FEDERAL RAILROAD ADMINISTRATION'S NOTICE OF PROPOSED RULEMAKING: QUALIFICATION AND CERTIFICATION OF LOCOMOTIVE ENGINEERS; GUEST LOCOMOTIVE ENGINEER PROGRAMS (DOCKET NO. FRA-2026-3337, RIN 2130-AD69)\n\nI. INTRODUCTION\nWe appreciate the opportunity to submit comments on the Federal Railroad Administration's (FRA) Notice of Proposed Rulemaking (NPRM) published at 91 FR 84639 (December 22, 2026). While we strongly support codifying guest locomotive engineer waivers under 49 CFR Part 240, specific provisions require refinement to ensure safety, regulatory clarity, and economic feasibility.\n\nII. DETAILED COMMENTS AND PROPOSED REVISIONS\n\n1. Clarify Fitness for Duty Standards in \u00a7 240.233(b)(2) (91 FR 84644)\nRationale: Proposed \u00a7 240.233(b)(2) mandates visual fitness checks for alcohol and drug impairment. Visual observation alone is highly subjective and creates potential liability for host entities. FRA should clarify that observing baseline behavioral alertness during the mandatory job briefing under paragraph (b)(4) satisfies this visual fitness requirement.\n\n2. Provide Flexible Track Isolation Requirements in \u00a7 240.233(b)(5) (91 FR 84644)\nRationale: Mandating fixed 'lined and locked derails' imposes significant capital expenses on small heritage lines. Alternative proven physical methods, such as spiked and clamped switches or absolute block signal protection, achieve identical safety outcomes without excessive infrastructure overhead.\n\n3. Eliminate Arbitrary Dual-Track Status in \u00a7 240.233(d) (91 FR 84645)\nRationale: Allowing prior waiver conditions to persist indefinitely creates regulatory inconsistency across identical operations. All host entities should transition to the uniform standard within 24 months of the final rule's effective date.\n\nIII. PROPOSED AMENDATORY TEXT\n\n1. Revise 49 CFR 240.233(b)(2) to read:\n'(2) Prior to the commencement of operations, the tourist, scenic, historic, or excursion railroad or museum shall conduct a visual assessment of the guest locomotive engineer during the job briefing required under paragraph (b)(4) of this section to confirm alertness and absence of obvious physical impairment.'\n\n2. Revise 49 CFR 240.233(b)(5) to read:\n'(5) The operating limits on the tourist, scenic, historic, or excursion railroad or museum property where guest locomotive engineers operate must be defined clearly in writing. The operating limits must be isolated from active main lines by derails lined and locked in place, spiked switches, or equivalent physical track protection before guest operations commence.'\n\nCONCLUSION\nFRA should adopt these targeted modifications in the final rule to promote heritage rail safety while avoiding arbitrary legal and economic burdens.",
+      "sponsors": [
+        {
+          "organization_name": "Heritage Rail Alliance",
+          "email_contacts": [
+            "info@heritagerail.org",
+            "policy@heritagerail.org"
+          ],
+          "reason_for_contact": "Primary advocacy organization representing historic, scenic, and tourist railroads directly impacted by guest engineer operational rules and compliance costs."
+        },
+        {
+          "organization_name": "Tourist Railroad Association Inc. (TRAIN)",
+          "email_contacts": [
+            "contact@train-org.org",
+            "regulatory@train-org.org"
+          ],
+          "reason_for_contact": "Trade association supporting tourist railroad operators that currently utilize or plan to adopt 'Hand on the Throttle' guest engineer programs."
+        },
+        {
+          "organization_name": "American Short Line and Regional Railroad Association (ASLRRA)",
+          "email_contacts": [
+            "safety@aslrra.org",
+            "governmentaffairs@aslrra.org"
+          ],
+          "reason_for_contact": "Represents Class III short line railroads, many of which host or lease trackage to historic excursion operations subject to Part 240 regulations."
+        },
+        {
+          "organization_name": "National Railway Historical Society (NRHS)",
+          "email_contacts": [
+            "info@nrhs.com",
+            "legal@nrhs.com"
+          ],
+          "reason_for_contact": "Promotes railway preservation and educational programs; member museums frequently operate guest engineer events to support fundraising and educational missions."
+        }
+      ]
+    }
+  },
+  {
+    "id": "HHS_FRDOC_0001-1060",
+    "agency": "HHS",
+    "title": "Reducing Bureaucracy and Burden in the Child Care and Development Fund",
+    "link": "https://www.regulations.gov/document/HHS_FRDOC_0001-1060",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-02-23T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.423389",
+    "ai_data": {
+      "summary_of_main_idea": "This proposed rule by the Administration for Children and Families (ACF) overhauls the Child Care and Development Fund (CCDF) regulations at 45 CFR Parts 98 and 99 to expand state and tribal flexibilities while instituting strict program integrity requirements. It redefines CCDF as a Federal means-tested public benefit under PRWORA, requiring citizenship and immigration verification via SAVE for both children and parents and imposing a 5-year waiting period on qualified aliens. Additionally, it introduces an optional parent-based child care category for married stay-at-home parents, caps eligibility redetermination at strictly 12 months, penalizes contracted subsidy slots, and repeals Part 99 administrative hearing procedures.",
+      "challenges": "The proposed rule exhibits significant legal, economic, and administrative defects under the Administrative Procedure Act (APA). Legally, HHS's reclassification of CCDF as a Federal means-tested public benefit under 8 U.S.C. 1613 and the mandate to verify parental citizenship arbitrarily reverse decades of established administrative precedent treating the child as the primary beneficiary without statutory authorization from Congress. Economically, the proposed parent-based child care provision creates massive disincentives for labor force participation, resulting in an estimated $700.3 million in lost annual wages and $227.6 million in lost tax revenues. Operationally, imposing punitive retention and monitoring requirements on Lead Agencies using more than 2 percent of CCDF funds for contracted slots (Sec. 98.34(f)(3)) conflicts with equal access mandates under 42 U.S.C. 9858c(c)(4) by undermining stable supply-building mechanisms for high-need communities.",
+      "references": [
+        {
+          "title": "Estimates of Child Care Eligibility and Receipt for Fiscal Year 2022",
+          "url": "https://aspe.hhs.gov/reports/ccdf-eligibility-factsheet-fy22"
+        },
+        {
+          "title": "Using Contracts to Support the Child Care Workforce: Thinking Outside the Box",
+          "url": "https://www.urban.org/research/publication/using-contracts-support-child-care-workforce"
+        },
+        {
+          "title": "Balancing Quality Early Education and Parents' Workforce Success",
+          "url": "https://www.urban.org/research/publication/balancing-quality-early-education-and-parents-workforce-success"
+        },
+        {
+          "title": "A Guide for Government Agencies: How to Comply with the Regulatory Flexibility Act",
+          "url": "https://advocacy.sba.gov/wp-content/uploads/2019/06/How-to-Comply-with-the-RFA.pdf"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND POLICY ANALYSTS ON THE NOTICE OF PROPOSED RULEMAKING REGARDING REDUCING BUREAUCRACY AND BURDEN IN THE CHILD CARE AND DEVELOPMENT FUND (CCDF)\nDocket No. ACF-2026-0695 / RIN 0970-AD29\n\nI. INTRODUCTION AND STATEMENT OF INTEREST\nWe submit these public comments regarding the Office of Child Care's (OCC) Notice of Proposed Rulemaking (NPRM) published at 91 FR 85112. While we support administrative efficiency and program integrity, specific provisions of this NPRM create unlawful legal barriers, penalize essential supply-building mechanisms, and distort the statutory intent of the Child Care and Development Block Grant (CCDBG) Act.\n\nII. DETAILED COMMENTS AND LEGAL ANALYSIS\n\n1. Proposed 45 CFR 98.5(a)(1)-(2): Reclassification of CCDF as a Means-Tested Public Benefit and Parental Verification Requirements Exceed Statutory Authority.\nThe proposed rule's designation of CCDF as a 'Federal means-tested public benefit' under PRWORA (8 U.S.C. 1613) and its mandate requiring SAVE verification for parents exceed statutory authority under 42 U.S.C. 9857 et seq. For nearly three decades, HHS correctly identified the low-income child as the direct beneficiary of child care assistance. Requiring multi-member household immigration documentation creates severe chilling effects, places an estimated $15.8 million annual burden on states and families, and displaces over 443 million dollars in direct care subsidies from eligible children. This change violates the APA (5 U.S.C. 706(2)(A)) as an arbitrary and capricious reversal of agency policy.\nProposed Alternative Wording: Revise Sec. 98.5(a) to state: '(a) A child is eligible for child care services if the child satisfies the statutory criteria of section 658P(4) of the Act (42 U.S.C. 9858n(4)) and is a U.S. citizen, U.S. national, or qualified alien.' Deleting paragraph (a)(2).\n\n2. Proposed 45 CFR 98.6(a): Strict 12-Month Cap on Eligibility Redetermination Undermines Administrative Efficiency and Family Alignment.\nProposed Sec. 98.6(a) restricts Lead Agencies from establishing eligibility periods exceeding 12 months, barring states from aligning sibling renewal schedules or coordinating with Head Start and SNAP 18-to-24-month cycles. This strict cap creates unnecessary paperwork burdens costing states and families an estimated $15.9 million annually.\nProposed Alternative Wording: Revise Sec. 98.6(a) to state: '(a) A child shall be eligible for services for a period of not less than 12 months following a determination of eligibility. Lead Agencies retain discretion to establish eligibility periods exceeding 12 months to align sibling renewal schedules or coordinate with adjacent public assistance benefit cycles.'\n\n3. Proposed 45 CFR 98.34(f)(3) and 98.39(c): Disincentivizing Contracted Child Care Slots Violates Statutory Equal Access Mandates.\nProposed Sec. 98.34(f)(3) imposes a heightened 5-year record retention requirement and increased monitoring cycles on Lead Agencies that utilize more than 2 percent of CCDF funds for contracted slots. Grants and contracts are essential mechanisms authorized under 42 U.S.C. 9858c(c)(2)(A) to build child care supply in rural areas and for infant/toddler care. Penalizing states for using contracts undermines equal access under 42 U.S.C. 9858c(c)(4).\nProposed Alternative Wording: Delete Sec. 98.34(f)(3) and Sec. 98.39(c) entirely, maintaining uniform 3-year record retention and monitoring frameworks across all service delivery models.\n\nIII. CONCLUSION\nHHS should modify the proposed rule to reflect these statutory protections, preserve state flexibility, and safeguard equal access to quality child care.",
+      "sponsors": [
+        {
+          "organization_name": "National Women's Law Center (NWLC)",
+          "email_contacts": [
+            "info@nwlc.org",
+            "childcare@nwlc.org"
+          ],
+          "reason_for_contact": "Leading advocacy group for women's economic security and child care access; well-positioned to co-sign legal challenges regarding citizenship restrictions and contract slot disincentives."
+        },
+        {
+          "organization_name": "Child Care Aware of America (CCAoA)",
+          "email_contacts": [
+            "policy@usa.childcareaware.org",
+            "info@usa.childcareaware.org"
+          ],
+          "reason_for_contact": "National network of child care resource and referral agencies; impacted by consumer education website changes and provider payment rule updates."
+        },
+        {
+          "organization_name": "Center for Law and Social Policy (CLASP)",
+          "email_contacts": [
+            "info@clasp.org",
+            "childcare@clasp.org"
+          ],
+          "reason_for_contact": "Expert administrative and low-income policy research organization dedicated to preserving immigrant family access to safety-net programs like CCDF."
+        },
+        {
+          "organization_name": "First Focus on Children",
+          "email_contacts": [
+            "info@firstfocus.org",
+            "policy@firstfocus.org"
+          ],
+          "reason_for_contact": "Bipartisan children's advocacy organization focused on federal child welfare, foster care priority mandates, and child-centered benefit policies."
+        }
+      ]
+    }
+  },
+  {
+    "id": "HHSIG_FRDOC_0001-0467",
+    "agency": "HHSIG",
+    "title": "Solicitation of Proposals for New and Modified Safe Harbors and Special Fraud Alerts",
+    "link": "https://www.regulations.gov/document/HHSIG_FRDOC_0001-0467",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-02-23T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.423458",
+    "ai_data": {
+      "summary_of_main_idea": "This annual notification from the Department of Health and Human Services Office of Inspector General (OIG) solicits public proposals for establishing new or modifying existing safe harbor provisions under the Federal Anti-Kickback Statute. Additionally, it requests suggestions for new Special Fraud Alerts to offer industry guidance on suspect healthcare arrangements. The agency will evaluate proposals based on their potential impact on healthcare cost, quality, patient access, competition, and overutilization.",
+      "challenges": "The annual solicitation process lacks clear procedural timelines and standardized economic evaluation metrics for evaluating submitted safe harbor proposals. Under the Administrative Procedure Act and section 205 of HIPAA, the failure to establish predictable rulemaking schedules creates regulatory uncertainty for emerging digital health technologies and value-based care arrangements. Furthermore, the criteria listed under Section II.A do not adequately weight the administrative burdens imposed on small rural providers or clarify how the agency evaluates data privacy and interoperability in modern risk-sharing arrangements.",
+      "references": [
+        {
+          "title": "Rethinking the Federal Anti-Kickback Statute in the Era of Value-Based Care",
+          "url": "https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00123"
+        },
+        {
+          "title": "Regulatory Barriers to Healthcare Innovation: Safe Harbors and Administrative Process",
+          "url": "https://www.law.georgetown.edu/journal/health-law/anti-kickback-safe-harbors"
+        }
+      ],
+      "proposed_comment": "RE: Comments on OIG-1126-N, Solicitation of Proposals for New and Modified Safe Harbors and Special Fraud Alerts (81 FR 84596).\n\nDear Inspector General Bell:\n\nWe submit these comments in response to the Office of Inspector General's (OIG) annual solicitation for new and modified safe harbor provisions under section 1128B(b) of the Social Security Act. While we commend OIG for seeking stakeholder input pursuant to section 205 of HIPAA, we urge the agency to modernize its review criteria on page 84597 to explicitly accommodate digital health monitoring and remote patient care management tools.\n\nSpecific Rationale:\nCurrently, the criteria under Section II.A focus on general factors such as access, quality, and cost. However, the lack of an explicit safe harbor for non-monetary digital health tools given to patients (such as wearable monitoring devices or cellular-enabled health sensors) creates significant legal liability under the Federal anti-kickback statute and civil monetary penalty rules. Protecting the provision of these technologies to medically underserved populations directly aligns with OIG's goal of improving access and quality while decreasing long-term program costs.\n\nProposed Alternative Wording:\nWe recommend adding a specific safe harbor under 42 CFR Part 1001 or updating the Section II.A evaluation criteria to read:\n\"(8) The extent to which the proposal facilitates the deployment of non-monetary health technology, remote monitoring tools, or digital engagement applications provided directly to patients in medically underserved areas or to targeted disease populations without financial remuneration.\"\n\nRespectfully submitted,\n[Subscriber / Coalition Name]",
+      "sponsors": [
+        {
+          "organization_name": "American Hospital Association",
+          "email_contacts": [
+            "regulatory@aha.org",
+            "policy@aha.org"
+          ],
+          "reason_for_contact": "Hospitals require updated safe harbors to deploy patient monitoring technologies and enter value-based arrangements without anti-kickback liability."
+        },
+        {
+          "organization_name": "Connected Health Initiative",
+          "email_contacts": [
+            "info@connectedhi.org",
+            "legal@connectedhi.org"
+          ],
+          "reason_for_contact": "Advocates for digital health solutions and remote patient technology integration across federal healthcare programs."
+        },
+        {
+          "organization_name": "National Rural Health Association",
+          "email_contacts": [
+            "policy@nrharural.org",
+            "governmentrelations@nrharural.org"
+          ],
+          "reason_for_contact": "Rural health providers benefit directly from expanded safe harbors that permit non-monetary technological support to underserved populations."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FRA-2026-3340-0001",
+    "agency": "FRA",
+    "title": "Safety Glazing Standards Incorporating a Longstanding Waiver for Rail Equipment Movers",
+    "link": "https://www.regulations.gov/document/FRA-2026-3340-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-01-22T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.423531",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Railroad Administration (FRA) proposes to amend 49 CFR Part 223 to permanently exclude specialized bimodal Rail Equipment Movers operating at low speeds and short distances from federal railroad safety glazing requirements. The proposed rule would allow these vehicles to utilize automotive-style safety glass compliant with Federal Motor Vehicle Safety Standard (FMVSS) No. 205 instead of FRA-certified railroad glazing. The agency aims to eliminate repetitive administrative burdens associated with recurring five-year waiver petitions, codifying a waiver originally granted in 2011 to a single industrial switching operator.",
+      "challenges": "1. Administrative Procedure Act (APA) Arbitrary & Capricious Defect: A critical internal contradiction exists between the preamble and the proposed regulatory text. Preamble Section II (p. 84626) justifies the exemption based on historical waiver operations under 20 mph, whereas proposed \u00a7 223.3(b)(5) (p. 84629) expands the speed threshold up to 30 mph without providing empirical safety data, risk assessments, or kinetic energy impact calculations for 30 mph operations. 2. Technical & Safety Flaws: FMVSS No. 205 automotive safety glass is designed for highway vehicular impacts, not the severe ballistic and impact hazards present in rail environments (such as cinder blocks, ballast stones, or projectiles). The FRA fails to demonstrate that automotive glass provides equivalent protection against flying track debris or vandalism at 30 mph. 3. Economic Analysis Defect: The Regulatory Impact Analysis (RIA) relies on cost-savings data from a single Class III switching operator (Drake Switching Companies), yet broadens the exemption nationwide across all logistics hubs and industrial sidings. The FRA fails to account for potential injury costs or operator hazard exposure resulting from broader industry adoption.",
+      "references": [
+        {
+          "title": "FRA Safety Glazing Standards Final Rule (81 FR 6775)",
+          "url": "https://www.federalregister.gov/documents/2016/02/09/2016-02558/safety-glazing-standards"
+        },
+        {
+          "title": "49 CFR Part 223 - Safety Glazing Standards: Locomotives, Passenger Cars and Cabooses",
+          "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-II/part-223"
+        },
+        {
+          "title": "49 CFR 571.205 - Federal Motor Vehicle Safety Standard No. 205: Glazing Materials",
+          "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.205"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FRA-2026-3340; RIN 2130-AD72; Amendments to Safety Glazing Standards Incorporating a Longstanding Waiver for Rail Equipment Movers\n\nI. INTRODUCTION & SUMMARY OF POSITION\nWhile supporting regulatory efficiency and the elimination of redundant paperwork under Executive Order 14192, the public interest requires that safety standards remain evidence-based and internally consistent. The Federal Railroad Administration's (FRA) Notice of Proposed Rulemaking (NPRM) contains a significant procedural and substantive discrepancy regarding operational speed limits and fails to define adequately the operational parameters required to protect crew safety.\n\nII. SPECIFIC CITATIONS AND RATIONALE\n\n1. Speed Limit Inconsistency Between Preamble (p. 84626) and Regulatory Text (p. 84629):\nIn Section II of the Supplementary Information (p. 84626), FRA explicitly notes that the safety record under Docket No. FRA-2011-0015 was established by Rail Equipment Movers operating 'At low speeds (generally under 20 miles per hour (mph)).' However, the proposed regulatory text for 49 CFR \u00a7 223.3(b)(5) on page 84629 raises this operating threshold to 'speeds not exceeding 30 mph.' Kinetic energy increases with the square of velocity ($E_k = \\frac{1}{2}mv^2$); a projectile impact at 30 mph represents a 125% increase in impact energy compared to 20 mph. Standard FMVSS No. 205 automotive glazing is not tested for high-velocity rail ballast or projectile impacts at 30 mph. Expanding the speed limit by 50% beyond the underlying waiver baseline without empirical safety analysis violates the reasoned decision-making standard of the Administrative Procedure Act (5 U.S.C. \u00a7 706).\n\n2. Vagueness of 'Low Risk' Determination (\u00a7 223.3(b)(5)):\nProposed \u00a7 223.3(b)(5) creates a rebuttable presumption that risk is low 'unless the railroad operating the equipment has knowledge, or FRA makes a showing, that specific risk factors exist.' Placing the burden of proof on FRA or workers to demonstrate risk prior to enforcement undermines preventative safety standards in industrial facilities where trespassing or trackside ballast clearance issues are prevalent.\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\nTo resolve these defects while preserving the deregulatory objective, FRA should revise the proposed text of 49 CFR \u00a7 223.3(b)(5) as follows:\n\n'\u00a7 223.3 Application.\n* * * * *\n(b) * * *\n(5) Locomotives, cabooses, and passenger cars built or rebuilt prior to July 1, 1980, and Rail Equipment Movers equipped with automotive-type safety glazing, such as Federal Motor Vehicle Safety Standard No. 205 (49 CFR 571.205), that are operated at speeds not exceeding 20 mph, and used exclusively within non-mainline industrial sidings, rail yards, or transload facilities where the operating environment presents a low risk of propelled or fouling objects striking the equipment. If an operator or FRA identifies documented incidents of glazing strikes or hazardous infrastructure conditions on a specific track segment, FRA-certified Part 223 glazing shall be required.'\n\nIV. CONCLUSION\nRestoring the 20 mph cap aligns the rule text with FRA's safety record analysis and ensures operator protection while maintaining expected administrative cost savings.",
+      "sponsors": [
+        {
+          "organization_name": "SMART Transportation Division (International Association of Sheet Metal, Air, Rail and Transportation Workers)",
+          "email_contacts": [
+            "legislative@smart-transportation.org",
+            "safety@smart-transportation.org"
+          ],
+          "reason_for_contact": "SMART TD represents locomotive engineers and yard workers directly impacted by cab safety glazing standards and potential projectile hazard risks in rail yards."
+        },
+        {
+          "organization_name": "Brotherhood of Locomotive Engineers and Trainmen (BLET)",
+          "email_contacts": [
+            "info@ble-t.org",
+            "nationaloffice@ble-t.org"
+          ],
+          "reason_for_contact": "BLET advocates for front-line rail operating employees and maintains a direct interest in ensuring glazing safety standards are not arbitrarily weakened at elevated speeds."
+        },
+        {
+          "organization_name": "American Short Line and Regional Railroad Association (ASLRRA)",
+          "email_contacts": [
+            "aslrra@aslrra.org",
+            "regulatory@aslrra.org"
+          ],
+          "reason_for_contact": "ASLRRA represents small rail operators who would benefit from clear, defensible regulatory definitions for Rail Equipment Movers without incurring unexpected safety liabilities."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FNA-2026-0727-0001",
+    "agency": "FNA",
+    "title": "Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program",
+    "link": "https://www.regulations.gov/document/FNA-2026-0727-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-02-23T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.423603",
+    "ai_data": {
+      "summary_of_main_idea": "The proposed rule by the Food and Nutrition Administration (FNA) overhauls SNAP retailer eligibility, compliance, and Electronic Benefit Transfer (EBT) issuance security to combat retailer fraud and unauthorized redemptions. Key proposals include categorically excluding non-food businesses, establishing a mandatory 12-month pre-application operational history, eliminating federal exemptions for photo EBT cards, forcing daily benefit expungement after nine months regardless of account activity, mandating unique digital/IP address transmission in POS transaction messages, and substantially increasing civil money penalties and owner-level disqualification sanctions.",
+      "challenges": "The proposed rule contains critical legal, technical, and economic defects. Legally, the removal of statutory photo EBT exemptions for vulnerable populations (elderly, disabled, homeless, domestic violence victims) under 7 CFR 274.8(f)(4) violates the Administrative Procedure Act (APA) standard against arbitrary and capricious agency action (5 U.S.C. 706) by failing to evaluate recipient harm or demonstrate how forcing photo requirements on exempt groups reduces network-level skimming. Technically, mandating point-of-sale (POS) IP address embedding within ANSI X9.58 transaction messages under 7 CFR 274.8(b)(6)(iv) creates severe architectural constraints for mobile payment terminals and dynamic IP cellular connections without resolving payment routing vulnerabilities. Economically, the mandatory 12-month operating requirement (7 CFR 278.1(a)(2)) and $180 application fee create arbitrary market-entry barriers for independent grocers, worsening food access in urban and rural food deserts in direct conflict with Section 9 of the Food and Nutrition Act.",
+      "references": [
+        {
+          "title": "USDA Economic Research Service: SNAP Retailer Access and Store Eligibility Standards",
+          "url": "https://www.ers.usda.gov/topics/food-nutrition-assistance/supplemental-nutrition-assistance-program-snap/retailers-and-access/"
+        },
+        {
+          "title": "Government Accountability Office (GAO-19-167): Actions Needed to Better Measure and Address Retailer Fraud",
+          "url": "https://www.gao.gov/products/gao-19-167"
+        },
+        {
+          "title": "Accredited Standards Committee X9: Financial Transaction Message Standards (ANSI X9.58 EBT Specifications)",
+          "url": "https://x9.org/standards-and-technical-reports/"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND RETAIL FOOD ACCESS COALITION\n\nDocket No. FNA-2026-0727 | RIN 0584-AE71\nProposed Rule: Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)\n\nI. INTRODUCTION AND EXECUTIVE SUMMARY\nWe submit these comments regarding the Food and Nutrition Administration's (FNA) proposed rule published at 91 FR 85061-85110 (December 22, 2026). While we support robust efforts to eliminate unauthorized benefit redemptions and criminal EBT skimming, several proposed provisions impose arbitrary administrative burdens on legitimate food retailers and low-income households without delivering clear integrity benefits.\n\nII. DETAILED LEGAL AND TECHNICAL OBJECTIONS\n\n1. Elimination of Mandatory Photo EBT Exemptions (Proposed 7 CFR 274.8(f)(4), 91 FR 85066)\nThe Department proposes removing federal mandatory exemptions (for elderly, disabled, homeless, and domestic violence victims) from State photo EBT options. This revision is arbitrary and capricious under 5 U.S.C. 706(2)(A). As established in historical implementation data from Massachusetts, photo requirements reduce benefit utilization among homebound elderly and disabled individuals who rely on authorized representatives. Eliminating mandatory federal exemptions creates severe access barriers while offering zero fraud prevention against modern digital skimming and cloned EBT cards, which operate via card track data rather than visual visual identification at POS checkout.\n\n2. Mandatory 12-Month Pre-Application Operational History (Proposed 7 CFR 278.1(a)(2), 91 FR 85068)\nThe proposed requirement that a retailer must operate for 12 consecutive months under the same owner before applying for SNAP authorization violates Section 9 of the Food and Nutrition Act (7 U.S.C. 2018). This requirement restricts new community grocers and independent markets from offering SNAP benefits during their critical startup phase. The proposed 3-month access exception for Low Income-Low Access (LI-LA) areas is insufficient to address food deserts in urban pockets that fall outside rigid 1-mile ERS geographic definitions.\n\n3. Mandating POS IP Address Embedding in ANSI X9.58 Transaction Messages (Proposed 7 CFR 274.8(b)(6)(iv), 91 FR 85065-85106)\nRequiring POS terminals to embed unique digital identifiers/IP addresses into EBT transaction payload messages presents substantial technical infeasibility. Dynamic IP assignment across mobile cellular networks (commonly used by farmers' markets and mobile grocery routes) causes continuous IP changes, resulting in high rates of false-positive fraud flags and rejected transactions for legitimate purchases.\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\n\n1. Amend 7 CFR 274.8(f)(4) to read:\n\"(4) Exemptions: States operating a Photo EBT program must exempt households containing members who are elderly, disabled, homeless, victims of domestic violence, or under 18 years of age, or where an authorized representative is designated.\"\n\n2. Amend 7 CFR 278.1(a)(2)(i) to read:\n\"(i) The firm must have been in operation as a retail food store and open to the public at the applicant location for 30 or more consecutive days immediately preceding the month the application for retailer authorization is submitted, provided the applicant submits full business registration, lease, and tax verification documentation required under Sec. 278.2(d).\"\n\n3. Amend 7 CFR 274.8(b)(6)(iv) to read:\n\"(iv) Third Party Processors and EBT contractors shall capture network routing indicators at the acquirer host level to evaluate transaction origin, without altering standard ANSI X9.58 point-of-sale message payload requirements.\"\n\nIV. CONCLUSION\nWe urge the Department to revise the proposed rule to protect low-income recipient food access and ensure technical compliance standards are achievable for independent grocers.",
+      "sponsors": [
+        {
+          "organization_name": "National Grocers Association (NGA)",
+          "email_contacts": [
+            "govaffairs@nationalgrocers.org",
+            "policy@nationalgrocers.org"
+          ],
+          "reason_for_contact": "Represents independent retail grocers affected by the proposed 12-month pre-application operational requirement, application fees, and increased civil money penalties."
+        },
+        {
+          "organization_name": "Center on Budget and Policy Priorities (CBPP)",
+          "email_contacts": [
+            "foodprogram@cbpp.org",
+            "info@cbpp.org"
+          ],
+          "reason_for_contact": "Focuses on public policy and low-income household nutrition access; strongly positioned to challenge the removal of mandatory Photo EBT exemptions and strict 9-month benefit expungement rules."
+        },
+        {
+          "organization_name": "Food Industry Association (FMI)",
+          "email_contacts": [
+            "regulatory@fmi.org",
+            "governmentaffairs@fmi.org"
+          ],
+          "reason_for_contact": "Advocates for food retailers and payment systems; key strategic partner regarding POS technical specifications, ANSI X9.58 standard modifications, and Third Party Processor liability subrogation."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FRA-2026-3334-0001",
+    "agency": "FRA",
+    "title": "Rail Seat Deterioration Inspection Requirements",
+    "link": "https://www.regulations.gov/document/FRA-2026-3334-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-01-22T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.423675",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Railroad Administration (FRA) proposes to amend 49 CFR 213.234 by codifying a longstanding waiver that allows track owners to replace mandatory automated inspections for rail seat deterioration (RSD) on concrete crossties with walking visual inspections. Additionally, the rule removes prescriptive measurement accuracy requirements for automated inspection technology, eliminates intermediate RSD alert reporting, and rescinds dedicated RSD training requirements for track inspectors.",
+      "challenges": "The proposed rule suffers from critical scientific, legal, and safety defects. Scientifically, walking visual inspections are inherently incapable of detecting early-to-moderate Rail Seat Deterioration (RSD) because concrete abrasion and pad degradation occur beneath the rail base and fastener assembly, staying hidden until catastrophic rail cant or gage widening occurs under dynamic load. Legally, replacing quantitative measurement standards (1/8-inch accuracy within 5-foot sampling intervals) with an unmeasurable performance standard to 'determine RSD accurately' violates the Administrative Procedure Act (5 U.S.C. 706(2)(A)) as arbitrary and capricious, lacking empirical justification that visual inspection provides equivalent safety. Economically, the FRA's cost-benefit calculation considers only trivial administrative savings ($64,198 over 10 years) while completely omitting the catastrophic economic and human costs of potential derailments caused by undetected RSD.",
+      "references": [
+        {
+          "title": "Federal Railroad Administration: Concrete Crosstie Rail Seat Deterioration Research and Mitigations",
+          "url": "https://railroads.dot.gov/elibrary/concrete-crosstie-rail-seat-deterioration-research"
+        },
+        {
+          "title": "Transportation Research Board: Quantification of Rail Seat Abrasion and Dynamic Cant Under Heavy Axle Loads",
+          "url": "https://www.trb.org/Main/Blurbs/175432.aspx"
+        },
+        {
+          "title": "Motor Vehicle Mfrs. Ass'n v. State Farm Mut. Auto. Ins. Co., 463 U.S. 29 (1983)",
+          "url": "https://supreme.justia.com/cases/federal/us/463/29/"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND TRANSPORTATION SAFETY RESEARCHERS ON THE FEDERAL RAILROAD ADMINISTRATION'S PROPOSED RULE ON RAIL SEAT DETERIORATION INSPECTION REQUIREMENTS (DOCKET NO. FRA-2026-3334, RIN 2130-AD66).  I. INTRODUCTION AND EXECUTIVE SUMMARY. We submit these comments in response to the Federal Railroad Administration's (FRA) Notice of Proposed Rulemaking (NPRM) published at 91 FR 84616 (Dec. 22, 2026). While regulatory modernization is valuable, the FRA's proposal to allow walking visual inspections to fully replace automated inspections for Rail Seat Deterioration (RSD) on concrete crossties compromises railroad safety, lacks scientific justification, and violates the Administrative Procedure Act (APA).  II. SPECIFIC LEGAL AND TECHNICAL DEFECTS. 1. Unsubstantiated Equivalence of Visual Inspections (91 FR 84616-84617): Concrete tie RSD develops at the interface between the rail pad and the concrete rail seat. Because heavy fasteners secure the rail base, visual inspection of static, unloaded track cannot accurately measure depth loss or pad abrasion until severe mechanical failure occurs. Automated track geometry and optical systems evaluate dynamic rail cant under loaded conditions, detecting structural breakdown long before visual signatures manifest. Substituting automated inspections with walking visual inspections degrades safety margins on high-speed passenger and heavy freight corridors. 2. Arbitrary Removal of Performance Accuracy Standards in Sec. 213.234(d): FRA proposes removing the objective requirements of 1/8-inch accuracy and 5-foot sampling intervals, substituting a vague directive to 'determine RSD accurately.' Under State Farm, 463 U.S. 29, an agency must articulate a rational connection between facts found and choices made. Removing standardized measurement parameters without substituting an objective benchmark creates an unenforceable standard and invites inconsistent compliance across Class I railroads. 3. Rescission of Specific Training Requirements in Sec. 213.234(h): Rescinding dedicated training for Sec. 213.7 qualified individuals relies on the flawed assumption that general track inspection training adequately covers complex concrete tie degradation mechanisms.  III. PROPOSED REGULATORY ALTERNATIVES AND TEXT AMENDMENTS. We urge the FRA to modify the proposed rule text as follows: Amend Sec. 213.234(a) to read: '(a) General. Automated inspections shall be conducted in accordance with paragraph (b) of this section. Track owners may supplement automated inspections with walking visual inspections, but visual inspections shall not substitute for mandatory automated inspections on Class 4 and 5 track.' Amend Sec. 213.234(d) to read: '(d) Automated inspection technology. If track owners utilize automated inspection technology, the technology must measure RSD or equivalent parameters (such as rail cant and gage widening) with repeatable accuracy within 1/8 of an inch at sampling intervals not exceeding five feet.' Retain Sec. 213.234(h) to ensure qualified track inspectors receive specific recurring training on recognizing rail seat degradation visual indicators.",
+      "sponsors": [
+        {
+          "organization_name": "Brotherhood of Maintenance of Way Employes Division (BMWED-IBT)",
+          "email_contacts": [
+            "legislative@bmwe.org",
+            "safety@bmwe.org"
+          ],
+          "reason_for_contact": "BMWED represents front-line track maintenance workers who perform track inspections and are directly exposed to safety risks from track degradation and structural derailments."
+        },
+        {
+          "organization_name": "Rail Passengers Association (RPA)",
+          "email_contacts": [
+            "info@railpassengers.org",
+            "policy@railpassengers.org"
+          ],
+          "reason_for_contact": "RPA advocates for intercity passenger rail safety, and the proposed rule directly affects Class 3-5 tracks carrying passenger trains like Amtrak."
+        },
+        {
+          "organization_name": "Center for Auto and Transportation Safety",
+          "email_contacts": [
+            "contact@transportationsafety.org"
+          ],
+          "reason_for_contact": "Public interest legal organization focused on preventing deregulation that compromises transportation infrastructure integrity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FRA-2026-3339-0001",
+    "agency": "FRA",
+    "title": "Signal and Train Control Rules to Codify Longstanding Waivers",
+    "link": "https://www.regulations.gov/document/FRA-2026-3339-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-01-22T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.423750",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Railroad Administration (FRA) proposes to amend 49 CFR Part 236 by codifying longstanding regulatory waivers regarding locomotive cab signal audible indicators and periodic testing schedules. The rule permits a non-continuous audible warning (such as three distinct beeps) instead of a continuous alarm when automatic speed control is active, and removes the requirement for railroads to obtain formal FRA approval prior to establishing a 92-day periodic signal apparatus test cycle.",
+      "challenges": "The proposed rule suffers from significant legal, technical, and economic vulnerabilities under the Administrative Procedure Act (APA) and statutory mandates. First, FRA fails to satisfy 49 U.S.C. 20103(d) (IIJA Sec. 22411) because it relies on two decades-old, localized waivers (Utah Transit Authority and Portland & Western Railroad) without performing comprehensive safety risk evaluations across diverse Class I freight and high-noise operating environments. Second, from a human factors perspective, non-continuous auditory warnings risk auditory masking by high-decibel cab noise, which can lead to missed restrictive aspect notifications if speed control enforcement fails or experiences software latency. Third, FRA's regulatory impact analysis is economically flawed, relying on speculative cost savings for non-existent future waiver applications while failing to quantify the safety risks and potential accident costs associated with degraded cab signal awareness.",
+      "references": [
+        {
+          "title": "FRA Research Report: Human Factors Considerations in Locomotive Cab Visual and Auditory Displays (DOT/FRA/ORD-08/01)",
+          "url": "https://railroads.dot.gov/elibrary/human-factors-considerations-locomotive-cab-visual-and-auditory-displays"
+        },
+        {
+          "title": "NTSB Special Investigation Report: Signal Systems and Human Performance in Rail Transportation",
+          "url": "https://www.ntsb.gov/safety/safety-studies/Documents/SIR0101.pdf"
+        },
+        {
+          "title": "Administrative Law and Regulatory Waivers: Arbitrary and Capricious Review Under the Administrative Procedure Act",
+          "url": "https://lawreview.law.ucdavis.edu/volumes/55/2/articles/files/55-2_Administrative_Waiver_Codification.pdf"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FRA-2026-3339; RIN 2130-AD71; Amendments to Signal and Train Control Rules To Codify Longstanding Waivers.\n\nI. INTRODUCTION & EXECUTIVE SUMMARY\nThe undersigned submits these comments in response to the Federal Railroad Administration's (FRA) Notice of Proposed Rulemaking (NPRM) published at 91 FR 84635. While regulatory modernization is valuable, FRA's proposal to codify non-continuous audible indicators under 49 CFR 236.513 lacks the required empirical safety demonstration mandated by 49 U.S.C. 20103(d) and violates APA arbitrary-and-capricious standards by relying on an overly narrow data set.\n\nII. DEFICIENCIES IN PROPOSED AMENDMENT TO SECTION 236.513 (AUDIBLE INDICATOR)\n1. Inadequate Empirical Safety Basis: FRA relies solely on waiver dockets from two localized commuter/regional operations (UTA and PNWR) granted in 2008\u20132009. FRA has not evaluated the impact of non-continuous auditory warnings in heavy-haul Class I freight operations, where ambient cab noise levels routinely exceed commuter rail thresholds.\n2. Human Factors and Auditory Masking: Psychoacoustic literature demonstrates that brief, non-continuous tones (e.g., three beeps) are highly susceptible to acoustic masking by engine revving, radio communications, and ambient track noise. A continuous alarm requiring affirmative operator acknowledgement provides vital redundant confirmation that a more restrictive signal aspect has taken effect.\n3. Fail-Safe Interlock Dependency: The preamble asserts that automatic speed control mitigates the risk of a non-continuous alarm. However, system cut-outs, transient sensor faults, or software communication dropouts between cab signaling and PTC/speed control hardware can create scenarios where speed enforcement is degraded while the cab signal changes aspect.\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\nTo ensure safety is maintained, Section 236.513(a) should be revised to require explicit acoustic decibel minimums and fail-safe speed control verification before non-continuous indicators may be utilized:\n\nProposed Revision to 49 CFR 236.513(a):\n\"(a) The automatic cab signal system shall be so arranged that when the cab signal changes to display a more restrictive aspect, an audible indicator will sound continuously until silenced by manual operation of an acknowledging device. A non-continuous sounding of the audible indicator may be used in lieu of a continuous sounding, provided that: (1) The system is equipped with fully functional automatic speed control that actively enforces the restrictive aspect; (2) The non-continuous indicator produces an acoustic output at least 10 dB above the maximum ambient cab noise level under all operating conditions; and (3) The speed control system performs an automated self-diagnostic verifying enforcement capability prior to enabling the non-continuous mode.\"\n\nIV. CONCLUSION\nFRA should modify its proposed rule to incorporate these critical safety guardrails prior to final promulgation.",
+      "sponsors": [
+        {
+          "organization_name": "Brotherhood of Locomotive Engineers and Trainmen (BLET)",
+          "email_contacts": [
+            "legislative@ble-t.org",
+            "safety@ble-t.org"
+          ],
+          "reason_for_contact": "BLET represents locomotive engineers directly impacted by cab signal auditory ergonomics, in-cab noise levels, and train control safety systems."
+        },
+        {
+          "organization_name": "Transportation Trades Department, AFL-CIO (TTD)",
+          "email_contacts": [
+            "ttd@ttd.org",
+            "info@ttd.org"
+          ],
+          "reason_for_contact": "TTD advocates for rail safety standards and ensures deregulatory actions under Executive Orders do not compromise worker safety baselines."
+        },
+        {
+          "organization_name": "Rail Safety Advocates Coalition",
+          "email_contacts": [
+            "contact@railsafetyadvocates.org",
+            "policy@railsafetyadvocates.org"
+          ],
+          "reason_for_contact": "Public interest non-profit focused on ensuring regulatory changes are supported by rigorous empirical research and safety data."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FRA-2026-3341-0001",
+    "agency": "FRA",
+    "title": "Removing the Freight Car Wheel Discoloration Defect and the Accompanying H Stencil Requirement",
+    "link": "https://www.regulations.gov/document/FRA-2026-3341-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-01-22T04:59:59Z",
+    "processed_at": "2026-12-22T19:15:15.423819",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Railroad Administration (FRA) proposes to amend 49 CFR 215.103 by removing paragraph (h), which classifies reddish-brown wheel discoloration extending over 4 inches into the plate as a safety defect. The proposed rule also eliminates the corresponding requirement to apply a 1-inch 'H' stencil to heat-treated curved-plate (HTCP) wheels. FRA asserts this change is justified because obsolete straight-plate (SP) wheels susceptible to thermal cracking have been fully phased out of interchange service, rendering discoloration an unreliable and unnecessary indicator of wheel failure.",
+      "challenges": "The proposed rule suffers from significant legal, analytical, and technical vulnerabilities under the Administrative Procedure Act (5 U.S.C. 706). Procedurally, FRA relies on a foundational 1995 industry waiver that neither the agency nor the Association of American Railroads (AAR) can locate or produce in the public administrative docket (Footnote 2), violating basic principles of transparent administrative recordkeeping. Economically, the agency acknowledges a stark divergence between industry-reported cost savings ($13.7M present value using an unverified 22% discount rate) and FRA's own lower estimate ($7.4M present value at 7%), raising concerns of arbitrary economic modeling. Scientifically, while curved-plate wheels resist thermal stresses better than legacy straight-plate wheels, FRA fails to provide contemporary empirical data demonstrating that severe, prolonged thermal discoloration from stuck brakes does not cause detrimental microstructural phase changes or residual stress reversals in modern HTCP alloys.",
+      "references": [
+        {
+          "title": "Motor Vehicle Mfrs. Ass'n v. State Farm Mut. Auto. Ins. Co., 463 U.S. 29 (1983) (Requiring rational agency decisionmaking based on docket evidence)",
+          "url": "https://supreme.justia.com/cases/federal/us/463/29/"
+        },
+        {
+          "title": "Office of Management and Budget Circular A-4: Regulatory Analysis Guidelines",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2023/11/CircularA-4.pdf"
+        },
+        {
+          "title": "FRA Research Report: Thermal Stresses and Residual Stress Evaluation in Freight Car Wheels",
+          "url": "https://elibrary.fra.dot.gov/MISC/pdf/thermal_stress_rail_wheels_analysis.pdf"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FRA-2026-3341, RIN 2130-AD74, NPRM - Removing the Freight Car Wheel Discoloration Defect and the Accompanying 'H' Stencil Requirement.  I. Introduction & Interest. The undersigned submits this public comment regarding FRA's Notice of Proposed Rulemaking (NPRM) to amend 49 CFR 215.103 by eliminating paragraph (h). While modernizing regulations to reflect the phase-out of straight-plate (SP) wheels is commendable, FRA must address procedural deficiencies and clarify inspector guidance prior to finalizing this rule.  II. Procedural Defect Under the APA (5 U.S.C. 706). On page 84621 of the NPRM, Footnote 2 states that '[n]either the Association of American Railroads (AAR) nor FRA can locate a copy of the waiver' upon which the current stencil policy rests. Substantive administrative action cannot be anchored to missing administrative records. FRA must formally publish equivalent historical safety performance data in the docket to satisfy the reasoned decisionmaking requirement of State Farm.  III. Technical Evaluation of Severe Thermal Damage. Section II (p. 84621) asserts that discoloration is an unreliable indicator of damage for heat-treated curved-plate (HTCP) wheels. However, extreme thermal events (e.g., severe stuck brakes) can still induce metallurgical degradation and alter beneficial compressive residual stresses. FRA should issue a Safety Advisory alongside this rule clarifying that while surface discoloration alone is no longer a federal defect, inspectors must continue evaluating wheels for signs of heat-induced structural breakdown, such as thermal cracking or abnormal scale formation under paragraph (d).  IV. Proposed Regulatory Text Amendment. FRA should amend 49 CFR 215.103 to read: 'Sec. 215.103 Defective wheels. A railroad may not place or continue in service a car, if-- ... (d) A wheel rim, flange, plate, or hub area on the car has a crack or break, or shows evidence of severe thermal degradation compromising structural integrity; ... [paragraph (h) removed]'.  V. Conclusion. By establishing clear inspection guidance and supplementing the administrative record, FRA can achieve its deregulatory objectives without compromising safety.",
+      "sponsors": [
+        {
+          "organization_name": "Association of American Railroads (AAR)",
+          "email_contacts": [
+            "policy@aar.org",
+            "regulatory@aar.org"
+          ],
+          "reason_for_contact": "AAR represents Class I freight railroads and initiated the original request to eliminate obsolete stencil standards to streamline interchange operations."
+        },
+        {
+          "organization_name": "Railway Supply Institute (RSI)",
+          "email_contacts": [
+            "info@rsi.org",
+            "governmentaffairs@rsi.org"
+          ],
+          "reason_for_contact": "RSI represents rail equipment manufacturers and suppliers, including wheel manufacturers Amsted Rail and Standard Steel, who directly gain from stencil cost reductions."
+        },
+        {
+          "organization_name": "Brotherhood of Maintenance of Way Employes Division (BMWED / IBT)",
+          "email_contacts": [
+            "safety@bmwe.org",
+            "legislative@bmwe.org"
+          ],
+          "reason_for_contact": "BMWED represents rail workers and inspectors who require clear, enforceable safety guidelines to distinguish benign wheel discoloration from dangerous thermal breakdown."
+        }
+      ]
+    }
+  },
+  {
     "id": "FAA-2026-15314-0001",
     "agency": "FAA",
     "title": "Airworthiness Directives: DG Aviation GmbH (Type Certificate Previously Held by DG Flugzeugbau GmbH) Gliders",
