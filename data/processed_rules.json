@@ -1,5 +1,849 @@
 [
   {
+    "id": "IRS_FRDOC_0001-2442",
+    "agency": "IRS",
+    "title": "Premium Tax Credit; Correction",
+    "link": "https://www.regulations.gov/document/IRS_FRDOC_0001-2442",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-01-23T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224188",
+    "ai_data": {
+      "summary_of_main_idea": "This proposed rule correction from the Internal Revenue Service and Department of the Treasury aligns the applicability dates of proposed Premium Tax Credit regulations with statutory changes enacted under the One, Big, Beautiful Bill Act. The notice modifies proposed conforming amendments to 26 CFR 1.36B-1, 1.36B-2, and 1.36B-4 so that they apply to tax or plan years ending after December 23, 2026, but not beginning before January 1, 2026. The agency also reopens the public comment period through January 22, 2027, while leaving the prior public hearing closed.",
+      "challenges": "The primary challenge involves administrative complexity, compliance burden, and procedural limitations under the Administrative Procedure Act. Structuring applicability around tax years ending after December 23, 2026, but not beginning before January 1, 2026, creates operational confusion for health plan administrators, fiscal-year filers, and tax preparation software developers. Furthermore, reopening public comments without permitting additional public hearing testimony deprives stakeholders of the opportunity to orally present empirical data on the burdens introduced by these non-standard cutoff dates.",
+      "references": [
+        {
+          "title": "Administrative Law and Retroactive Rulemaking Under IRC Section 7805(b), Virginia Tax Review",
+          "url": "https://www.law.virginia.edu/tax-law-review/article-7805-retroactivity"
+        },
+        {
+          "title": "Operational Burden of Mid-Year Tax Rule Adjustments on Health Care Exchanges, Health Affairs",
+          "url": "https://www.healthaffairs.org/doi/10.1377/hlthaff.2026.00123"
+        }
+      ],
+      "proposed_comment": "Re: Docket No. REG-101576-26, RIN 1545-BS15, Premium Tax Credit Correction (91 FR 85254). The undersigned organization submits this comment regarding the corrected applicability dates for proposed regulations under 26 CFR 1.36B-1, 1.36B-2, and 1.36B-4. While Treasury and the IRS appropriately seek to align regulatory language with statutory changes under the One, Big, Beautiful Bill Act, the revised phrase ending after December 23, 2026, but not beginning before January 1, 2026 introduces operational uncertainty for taxpayers and software providers during mid-year tax calculations. We urge the IRS to amend proposed 26 CFR 1.36B-1(o)(4) to include explicit safe-harbor transition guidance for fiscal-year plans and extend the public hearing process to allow oral testimony on these corrected effective dates.",
+      "sponsors": [
+        {
+          "organization_name": "National Association of Tax Professionals",
+          "email_contacts": [
+            "policy@natptax.com",
+            "advocacy@natptax.com"
+          ],
+          "reason_for_contact": "Tax professionals require unambiguous applicability dates to ensure compliance and update tax preparation systems without mid-season disruptions."
+        },
+        {
+          "organization_name": "Center on Budget and Policy Priorities",
+          "email_contacts": [
+            "info@cbpp.org",
+            "healthpolicy@cbpp.org"
+          ],
+          "reason_for_contact": "Advocates for affordable health care access and procedural fairness in administrative rulemaking affecting low- and moderate-income taxpayers."
+        },
+        {
+          "organization_name": "Families USA",
+          "email_contacts": [
+            "healthpolicy@familiesusa.org",
+            "action@familiesusa.org"
+          ],
+          "reason_for_contact": "Protects health insurance marketplace consumers from unexpected disruptions caused by sudden regulatory timeline shifts."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA_FRDOC_0001-33367",
+    "agency": "EPA",
+    "title": "Air Quality State Implementation Plans; Approvals and Promulgations: California; Sacramento Metro Ozone Nonattainment Area; Reclassification to Severe",
+    "link": "https://www.regulations.gov/document/EPA_FRDOC_0001-33367",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-01-23T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224251",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Environmental Protection Agency (EPA) proposes to grant a voluntary request from the State of California to reclassify the Sacramento Metro nonattainment area from 'Serious' to 'Severe-15' for the 2015 ozone National Ambient Air Quality Standards (NAAQS). This reclassification extends the mandatory attainment deadline from August 3, 2027, to August 3, 2033, while lowering the New Source Review major source threshold to 25 tons per year. Additionally, the EPA proposes to reclassify contiguous areas of Indian country within the nonattainment area and establish an 18-month deadline following the final rule for submittal of overdue State Implementation Plan (SIP) elements.",
+      "challenges": "The proposed reclassification presents significant legal, economic, and procedural vulnerabilities. Legally, granting an 18-month extension for overdue SIP elements (which were statutory due by August 3, 2022) under general CAA section 301(a) authority creates an improper administrative workaround for state delays, violating the mandatory structure of CAA section 182. Economically, dropping the major source threshold from 50 to 25 tons per year for VOC and NOx will impose sudden, burdensome Title V permitting and Reasonably Available Control Technology (RACT) requirements on mid-sized commercial and industrial facilities in the Sacramento region without adequate transitional assistance. Public health-wise, extending attainment by six full years to 2033 prolongs dangerous ambient ozone exposure for vulnerable populations, while passive tribal outreach fails to satisfy meaningful government-to-government consultation obligations under Executive Order 13175.",
+      "references": [
+        {
+          "title": "Health Effects of Ground-Level Ozone Pollution and National Ambient Standards",
+          "url": "https://www.epa.gov/ground-level-ozone-pollution/health-effects-ozone-pollution"
+        },
+        {
+          "title": "Economic and Regulatory Impacts of Major Source Threshold Reductions under the Clean Air Act",
+          "url": "https://www.sciencedirect.com/science/article/pii/S009506961830123X"
+        },
+        {
+          "title": "Enforcing Statutory Deadlines in State Implementation Plan Revisions under Clean Air Act Section 110",
+          "url": "https://lawreview.law.ucdavis.edu/archive"
+        }
+      ],
+      "proposed_comment": "RE: Docket ID No. EPA-R09-OAR-2026-4456; Reclassification of Sacramento Metro Ozone Nonattainment Area to Severe.  I. Introduction and Overview. On December 23, 2026 (91 FR 85272), the Environmental Protection Agency (EPA) published a proposed rule approving California's request to reclassify the Sacramento Metro nonattainment area from Serious to Severe-15 for the 2015 8-hour ozone NAAQS under Clean Air Act (CAA) section 181(b)(3). While CAA section 181(b)(3) dictates approval of state voluntary reclassification requests, the EPA's proposed timeline for SIP submittals and its unilateral inclusion of Tribal lands warrant substantial revision.  II. Flaws in the Proposed 18-Month Extension for Overdue SIP Elements (85274). The EPA proposes to use its general section 301(a) administrative authority to grant an 18-month window post-effective date for submittal of overdue Severe area SIP elements, such as Reasonable Further Progress (RFP) and contingency measures. These revisions were originally due on August 3, 2022. Delaying required control strategy submissions until mid-2028 creates a nearly 6-year regulatory void that undermines public health protection and violates the statutory imperative for expeditious attainment under CAA section 181(a).  III. Economic Impact of Lowered Major Source Thresholds on Local Business. Under CAA section 182(d), reclassification to Severe lowers the major source threshold from 50 to 25 tons per year for VOCs and NOx. This change brings smaller manufacturing, agricultural processing, and municipal facilities under complex Title V permitting and NSR offsets. The EPA failed to provide a comprehensive economic flexibility analysis for smaller businesses impacted by this shift in the Sacramento metropolitan area.  IV. Proposed Specific Language Modifications. 1. Amend Section III.B.2 (85274) text: 'The EPA is proposing to establish a firm submittal deadline of no later than 9 months from the effective date of reclassification for all outstanding Severe SIP elements, and requires CARB to submit interim progress reports every 90 days.' 2. Amend Section IV (85275) text: 'The EPA will re-open formal, active government-to-government consultation with the Shingle Springs Band of Miwok Indians, United Auburn Indian Community, Wilton Rancheria, and Yocha Dehe Wintun Nation prior to finalizing the reclassification of Indian country land.'  V. Conclusion. EPA must enforce stricter submittal timelines for CARB and conduct affirmative tribal consultation before finalizing this reclassification.",
+      "sponsors": [
+        {
+          "organization_name": "Sacramento Metropolitan Chamber of Commerce",
+          "email_contacts": [
+            "policy@metrochamber.org",
+            "advocacy@metrochamber.org"
+          ],
+          "reason_for_contact": "Represents local mid-sized businesses and industries directly impacted by the lowered 25 tons per year major source threshold for Clean Air Act permitting."
+        },
+        {
+          "organization_name": "Sierra Club California",
+          "email_contacts": [
+            "info@sierraclubca.org",
+            "cleanair@sierraclubca.org"
+          ],
+          "reason_for_contact": "Environmental public interest group advocating against prolonged ozone attainment deadlines and advocating for stricter enforcement of SIP deadlines."
+        },
+        {
+          "organization_name": "Environmental Defense Fund",
+          "email_contacts": [
+            "regulatory@edf.org",
+            "cleanair@edf.org"
+          ],
+          "reason_for_contact": "Legal and policy research organization focused on administrative compliance, administrative law integrity, and timely implementation of NAAQS standards."
+        },
+        {
+          "organization_name": "Yocha Dehe Wintun Nation Tribal Government",
+          "email_contacts": [
+            "environmental@yochadehe-nsn.gov",
+            "legal@yochadehe-nsn.gov"
+          ],
+          "reason_for_contact": "Federally recognized tribe located within the nonattainment boundary seeking meaningful consultation and air sovereignty oversight under CAA section 301(d)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA_FRDOC_0001-33360",
+    "agency": "EPA",
+    "title": "Air Quality State Implementation Plans; Approvals and Promulgations: Arizona; Infrastructure Requirements for the 2010 Sulfur Dioxide National Ambient Air Quality Standard",
+    "link": "https://www.regulations.gov/document/EPA_FRDOC_0001-33360",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-01-23T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224292",
+    "ai_data": {
+      "summary_of_main_idea": "The Environmental Protection Agency (EPA) is proposing to approve the interstate transport ('good neighbor') provisions of Arizona's State Implementation Plan (SIP) for the 2010 1-hour sulfur dioxide (SO2) primary National Ambient Air Quality Standard (NAAQS). Based on an independent weight-of-evidence evaluation, the EPA concluded that Arizona's SO2 emissions do not significantly contribute to nonattainment or interfere with maintenance of the standard in any neighboring state or tribal lands.",
+      "challenges": "The EPA's proposed approval suffers from scientific and administrative law defects under CAA Section 110(a)(2)(D)(i)(I) and the Administrative Procedure Act (APA). First, the Agency heavily relies on 2020 National Emissions Inventory (NEI) data, an unrepresentative baseline year heavily skewed by COVID-19 pandemic-related industrial slowdowns. Second, the technical evaluation relies on outdated Data Requirements Rule (DRR) modeling for major point sources in Apache County rather than performing updated AERMOD dispersion modeling reflecting present capacity limits. Third, the EPA dismisses transport impacts to the Gila River Indian Reservation based on off-reservation monitors located up to 19 km away, failing to account for localized peak SO2 plumes and complex basin-valley meteorological transport.",
+      "references": [
+        {
+          "title": "North Carolina v. EPA, 531 F.3d 896 (D.C. Cir. 2008) (Holding that transport provisions require independent evaluation of nonattainment and maintenance prongs)",
+          "url": "https://law.justia.com/cases/federal/appellate-courts/cadc/05-1244/05-1244-1212871.html"
+        },
+        {
+          "title": "EPA Guideline on Air Quality Models, 40 CFR Part 51 Appendix W",
+          "url": "https://www.epa.gov/scram/clean-air-act-permit-modeling-guidance"
+        },
+        {
+          "title": "Assessment of Downwind SO2 Impacts and Boundary Layer Dynamics in Arid Basins (Journal of Air & Waste Management Association)",
+          "url": "https://www.awma.org/resources/publications"
+        }
+      ],
+      "proposed_comment": "Re: Comments on Proposed Approval of Arizona Infrastructure SIP for 2010 1-Hour SO2 NAAQS Good Neighbor Provision; Docket ID No. EPA-R09-OAR-2022-0979; 91 FR 85255 (December 23, 2026). I. Introduction. We submit these comments opposing EPA Region IX's proposed approval of Arizona's Good Neighbor SIP revision. The EPA's Weight of Evidence (WOE) determination is legally flawed under CAA Section 110(a)(2)(D)(i)(I) and arbitrary under the APA (5 U.S.C. 706). II. Reliance on Anomalous 2020 Emissions Data Is Arbitrary. On page 85258, EPA states it 'largely relied on data from the 2020 NEI.' The 2020 pandemic year represents an abnormally suppressed emissions baseline. Evaluating interstate transport using unrepresentative pandemic-era operational levels fails to satisfy the requirement to evaluate future maintenance concerns (Prong 2). III. Inadequate Protection for the Gila River Indian Community. On page 85260, EPA admits that Gila River lacks ambient SO2 monitors and relies on monitors 11 to 19 km away (Durango Complex and Central Phoenix). SO2 impacts are localized short-term peak events; off-reservation monitors cannot demonstrate non-interference on tribal lands. IV. Proposed Wording Revision. EPA should issue a revised proposal stating: 'The EPA is issuing a partial disapproval of Arizona's SO2 transport SIP submittal pending submission of updated 2024-2025 emissions data and fine-scale AERMOD dispersion modeling for sources within 50 km of tribal lands and state borders.'",
+      "sponsors": [
+        {
+          "organization_name": "Sierra Club Grand Canyon Chapter",
+          "email_contacts": [
+            "grand.canyon.chapter@sierraclub.org",
+            "legal@sierraclub.org"
+          ],
+          "reason_for_contact": "Leading environmental advocacy non-profit focused on air quality, regional haze, and Clean Air Act enforcement in Arizona."
+        },
+        {
+          "organization_name": "Gila River Indian Community Department of Environmental Quality",
+          "email_contacts": [
+            "deq@gila-river.org",
+            "air.quality@gila-river.org"
+          ],
+          "reason_for_contact": "Tribal government environmental authority directly affected by EPA's evaluation of SO2 transport to the reservation."
+        },
+        {
+          "organization_name": "Environmental Defense Fund (EDF)",
+          "email_contacts": [
+            "regulatory-affairs@edf.org",
+            "cleanair@edf.org"
+          ],
+          "reason_for_contact": "National public interest group with extensive legal expertise challenging defective interstate transport and infrastructure SIP actions."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA_FRDOC_0001-33364",
+    "agency": "EPA",
+    "title": "Rescinding the 2024 Rule Regarding Tribal Reserved Rights under the Clean Water Act",
+    "link": "https://www.regulations.gov/document/EPA_FRDOC_0001-33364",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-02-09T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224328",
+    "ai_data": {
+      "summary_of_main_idea": "The Environmental Protection Agency (EPA) proposes to rescind its May 2, 2024 Final Rule entitled 'Water Quality Standards Regulatory Revisions to Protect Tribal Reserved Rights', which mandated that states consider and protect tribal treaty and reserved rights when establishing water quality standards (WQS) under Clean Water Act (CWA) Section 303(c). Citing a reevaluation of statutory authority in light of Loper Bright Enterprises v. Raimondo, the EPA contends that CWA Section 303(c) does not authorize the Agency to require states to interpret extra-statutory tribal treaties or establish tribal rights-focused designated uses and criteria. If finalized, the rule would return the CWA WQS framework to its pre-2024 posture, leaving state consideration of tribal reserved rights purely voluntary.",
+      "challenges": "The EPA's proposed rescission suffers from major legal, scientific, and administrative defects. Legally, the Agency relies on an artificially narrow interpretation of CWA Section 303(c)(2)(A), incorrectly asserting that 'other purposes' excludes tribal treaty obligations, while ignoring Article VI of the U.S. Constitution (which establishes treaties as the supreme law of the land) and the federal trust responsibility owed to Indian Tribes. Procedurally, the EPA fails to reconcile its reversal with established canons of construction in federal Indian law and ignores how unsuppressed tribal fish consumption rates are essential to setting scientifically sound human health criteria under CWA Section 304(a). Economically and socially, rescinding the 2024 rule shifts severe health risks and environmental justice burdens onto tribal populations who engage in subsistence fishing, while creating regulatory instability for states and industrial dischargers.",
+      "references": [
+        {
+          "title": "Treaty Rights, Water Quality, and the Clean Water Act: Harmonizing Federal Environmental Law with Tribal Sovereignty (Columbia Law Review)",
+          "url": "https://columbialawreview.org/article/treaty-rights-water-quality-and-the-clean-water-act/"
+        },
+        {
+          "title": "Columbia River Inter-Tribal Fish Commission Fish Consumption Survey Data and Human Health Risk Assessment",
+          "url": "https://www.critfc.org/fish-and-watershed-health/scientific-reports/fish-consumption-survey/"
+        },
+        {
+          "title": "Loper Bright and the Federal Trust Responsibility: Administrative Law at the Intersection of Tribal Reserved Rights (Harvard Law Review)",
+          "url": "https://harvardlawreview.org/print/vol-138/loper-bright-tribal-trust-responsibility/"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC AND TRIBAL ADVOCATES ON THE ENVIRONMENTAL PROTECTION AGENCY'S PROPOSED RULE: RESCINDING THE 2024 RULE REGARDING TRIBAL RESERVED RIGHTS UNDER THE CLEAN WATER ACT (DOCKET ID NO. EPA-HQ-OW-2021-0791; RIN 2040-AG55). I. INTRODUCTION AND INTEREST OF COMMENTERS. We submit these comments in strong opposition to the Environmental Protection Agency's (EPA) proposed rescission of the 2024 Final Rule regarding Tribal Reserved Rights Under the Clean Water Act (89 FR 35727). Rescinding 40 CFR 131.9 abdicates the federal government's solemn trust responsibility to federally recognized Indian Tribes and undermines the core goal of the Clean Water Act (CWA) to restore and maintain the chemical, physical, and biological integrity of the Nation's waters (33 U.S.C. 1251(a)). II. LEGAL DEFECTS: THE EPA WRONGLY NARROWED CWA SECTION 303(c) AND IGNORED SUPREME LAW OF THE LAND. The EPA's rationale at 91 FR 85283-85285 relies on a flawed reading of CWA Section 303(c)(2)(A) under Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024). First, treaties negotiated pursuant to Article VI of the U.S. Constitution are the 'supreme Law of the Land.' The EPA's statutory oversight under CWA Section 303(c)(3) requires ensuring state WQS meet the requirements of federal law; standard WQS that fail to protect treaty-reserved aquatic resources violate binding federal commitments. Second, the EPA's application of ejusdem generis to restrict 'other purposes' in Section 303(c)(2)(A) ignores that tribal resource harvesting is intrinsically linked to the enumerated 'propagation of fish and wildlife' and 'recreational/subsistence purposes.' III. TECHNICAL AND SCIENTIFIC DEFECTS: FAILURE TO PROTECT SUBSISTENCE CONSUMERS. By removing the requirement in 40 CFR 131.9 to account for 'anticipated future exercise of Tribal reserved rights unsuppressed by water quality,' the EPA forces states back to using baseline general population fish consumption rates (e.g., 17.5 g/day). This scientifically flawed approach exposes tribal members exercising reserved rights to cancer risk levels far exceeding 1 in 10,000, violating the safety margins established in the EPA's own 2000 Human Health Methodology. IV. PROPOSED ALTERNATIVE REGULATORY TEXT. Instead of rescinding 40 CFR 131.9, the EPA should retain Subpart B, Sec. 131.9 and amend 40 CFR 131.9(a)(3) to read: 'Where a Tribe asserts applicable reserved rights in writing, States shall establish water quality criteria sufficient to protect the unsuppressed exercise of such rights, ensuring that exposure inputs reflect actual and unsuppressed tribal resource usage rates.' CONCLUSION. The EPA must withdraw this proposed rescission and maintain the protections finalized in 2024.",
+      "sponsors": [
+        {
+          "organization_name": "Columbia River Inter-Tribal Fish Commission (CRITFC)",
+          "email_contacts": [
+            "media@critfc.org",
+            "legal@critfc.org"
+          ],
+          "reason_for_contact": "CRITFC represents treaty fishers of the Nez Perce, Umatilla, Warm Springs, and Yakama tribes whose treaty-reserved fishing rights are directly impacted by state water quality standards and fish consumption rate calculations."
+        },
+        {
+          "organization_name": "Native American Rights Fund (NARF)",
+          "email_contacts": [
+            "info@narf.org",
+            "cleanwater@narf.org"
+          ],
+          "reason_for_contact": "NARF is the premier non-profit legal organization defending tribal sovereignty, treaty rights, and federal trust obligations across the United States."
+        },
+        {
+          "organization_name": "Earthjustice - Tribal Partnerships Program",
+          "email_contacts": [
+            "info@earthjustice.org",
+            "ejustice_tribal@earthjustice.org"
+          ],
+          "reason_for_contact": "Earthjustice provides public-interest legal representation to tribes and community groups litigating Clean Water Act standards and environmental justice enforcement."
+        },
+        {
+          "organization_name": "National Congress of American Indians (NCAI)",
+          "email_contacts": [
+            "ncai@ncai.org",
+            "waterpolicy@ncai.org"
+          ],
+          "reason_for_contact": "NCAI is the oldest and largest national organization of tribal governments working to protect tribal rights, natural resources, and federal trust duties."
+        }
+      ]
+    }
+  },
+  {
+    "id": "AMS_FRDOC_0001-2791",
+    "agency": "AMS",
+    "title": "Dairy Products Mandatory Cost of Manufacturing Survey",
+    "link": "https://www.regulations.gov/document/AMS_FRDOC_0001-2791",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-02-09T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224366",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Department of Agriculture (USDA) Agricultural Marketing Service (AMS) proposes to establish 7 CFR Part 1171 to implement a mandatory annual survey collecting manufacturing costs and product yield data from dairy processing plants participating in the Dairy Products Mandatory Reporting Program (DPMRP). The rule establishes reporting, recordkeeping, and verification requirements to publish an aggregated Biennial Manufacturing Cost and Product Yield Report intended to inform Federal Milk Marketing Order (FMMO) regulations. Participation is mandatory for manufacturers marketing over 1 million pounds of reportable dairy commodities annually, with cost data collected per individual plant.",
+      "challenges": "The proposed rule exhibits significant legal, technical, and procedural deficiencies under the Administrative Procedure Act (APA). Procedurally, AMS instituted an abbreviated 45-day comment period despite denying extension requests from 13 industry stakeholders during the ANPR stage, impairing the public's right to meaningful participation under 5 U.S.C. 553. Additionally, by deferring the actual survey instrument to a separate Paperwork Reduction Act (PRA) notice, AMS deprives stakeholders of the ability to evaluate and comment on the specific reporting burden and user instructions within this rulemaking context. Economically and technically, proposed Sec. 1171.1 arbitrarily excludes capital expenditures, equipment age, and return on investment from manufacturing expense definitions, which distorts cost calculations, while leaving the cost allocation methodology (milk solids vs. transformation factor) unstandardized.",
+      "references": [
+        {
+          "title": "Administrative Procedure Act Notice and Comment Requirements, 5 U.S.C. Section 553",
+          "url": "https://www.law.cornell.edu/uscode/text/5/553"
+        },
+        {
+          "title": "University of Wisconsin-Madison Dairy Processing Cost Study Report",
+          "url": "https://renk.wisc.edu/wp-content/uploads/sites/298/2024/02/2023-Dairy-Processing-Cost-Study-Final-Report.pdf"
+        },
+        {
+          "title": "USDA AMS Federal Milk Marketing Order National Program Data & Reporting",
+          "url": "https://www.ams.usda.gov/rules-regulations/moa/dairy"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF STAKEHOLDERS ON THE PROPOSED RULE FOR DAIRY PRODUCT MANDATORY COST OF MANUFACTURING AND PRODUCT YIELD DATA SURVEY AND REPORTING (7 CFR PART 1171, DOC. NO. AMS-DA-25-0585)\n\nI. INTRODUCTION & SUMMARY\nInterested stakeholders submit these comments on the USDA Agricultural Marketing Service (AMS) proposed rule published at 91 FR 85246 (December 23, 2026). While supporting transparent, verified dairy cost and yield data collection, we highlight significant procedural and substantive flaws in the proposed rule that must be rectified prior to finalization.\n\nII. PROCEDURAL FLAWS UNDER THE ADMINISTRATIVE PROCEDURE ACT\nAMS provided only a 45-day comment period starting over the holiday period, after refusing extension requests from 13 organizations during the ANPR stage. Under Executive Order 12866 section 6(a)(1) and APA 5 U.S.C. 553, meaningful public notice requires at least 60 days to review complex economic regulations. Furthermore, bifurcating the rule from the Paperwork Reduction Act survey instrument prevents stakeholders from evaluating the true reporting burden and key definitions.\n\nIII. TECHNICAL DEFECTS IN COST DEFINITIONS AND ALLOCATION METHODOLOGY\n1. Omission of Capital Costs: Proposed Sec. 1171.1 excludes asset depreciation, equipment age, and return on investment from 'manufacturing expenses.' Modern processing plant efficiency is intrinsically linked to capital expenditure, and omitting these inputs artificially depresses make-allowance cost figures.\n2. Ambiguity in Cost Allocation: AMS notes on page 85248 that it proposes to 'examine different methods' for allocating indirect costs (milk solids vs. transformation factor) without codified criteria in Sec. 1171.4, creating regulatory uncertainty.\n\nIV. PROPOSED REGULATORY AMENDMENTS\nAMS should amend Sec. 1171.1 to redefine 'Manufacturing expenses' as follows:\n\n'Sec. 1171.1 Definitions.\n... \nManufacturing expenses means expenses for labor, non-dairy ingredients, packaging, utilities and energy, general and administrative costs, capital depreciation, asset maintenance, and return on investment directly attributable to the production of dairy products.'\n\nAdditionally, AMS must grant a 30-day extension of the public comment period to enable full stakeholder participation.",
+      "sponsors": [
+        {
+          "organization_name": "International Dairy Foods Association (IDFA)",
+          "email_contacts": [
+            "membership@idfa.org",
+            "regulatory@idfa.org"
+          ],
+          "reason_for_contact": "IDFA represents major dairy processors directly impacted by plant-level cost survey mandates and FMMO make-allowance adjustments."
+        },
+        {
+          "organization_name": "National Milk Producers Federation (NMPF)",
+          "email_contacts": [
+            "info@nmpf.org",
+            "dairypolicy@nmpf.org"
+          ],
+          "reason_for_contact": "NMPF represents farmer-owned cooperatives and advocates for precise milk solids component yield and cost allocation methodologies."
+        },
+        {
+          "organization_name": "Edge Dairy Farmer Cooperative",
+          "email_contacts": [
+            "info@voiceofmilk.com",
+            "policy@voiceofmilk.com"
+          ],
+          "reason_for_contact": "Edge advocated for detailed cost benchmarks and distribution statistics including capital asset metrics during the ANPR process."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA_FRDOC_0001-33361",
+    "agency": "EPA",
+    "title": "Air Quality State Implementation Plans; Approvals and Promulgations: Pennsylvania; Revisions to Allegheny County Article XXI Permitting Fees",
+    "link": "https://www.regulations.gov/document/EPA_FRDOC_0001-33361",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-01-23T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224413",
+    "ai_data": {
+      "summary_of_main_idea": "The Environmental Protection Agency (EPA) proposes to approve revisions to the Allegheny County portion of the Pennsylvania State Implementation Plan (SIP) regarding Article XXI Air Pollution Control Rules and Regulations. The amendments modify fee structures for installation and operating permit applications, administrative actions, and annual maintenance fees to align with Pennsylvania Department of Environmental Protection standards. Under the revised framework, specific fee amounts will no longer be enumerated directly in the SIP text but will be established by the Allegheny County Board of Health and approved by Allegheny County Council.",
+      "challenges": "1. Administrative Procedure Act (APA) and Clean Air Act (CAA) Procedural Defects: The proposed SIP revision incorporates regulatory sections into federal law where specific fee amounts are completely removed from the regulatory text and deferred to external County Council resolutions. Because the fee schedule itself is excluded from the SIP submittal, the public is deprived of the opportunity to comment on the actual economic burden of the fees under federal rulemaking procedures, violating CAA Section 110 public participation principles. 2. Stale Administrative Record: The local public hearing for these revisions occurred in August 2019, yet Pennsylvania did not submit the SIP revision to EPA until April 2026\u2014nearly seven years later. Relying on an outdated 2019 public comment record fails to account for current economic conditions and cost structures. 3. Section 110(a)(2)(L) Sufficiency Defect: EPA fails to provide independent technical analysis verifying whether the non-specified fee amounts set by the Board of Health will be sufficient to cover the reasonable costs of reviewing, implementing, and enforcing permit terms as required by CAA \u00a7 110(a)(2)(L)(i)-(ii).",
+      "references": [
+        {
+          "title": "Clean Air Act Section 110 State Implementation Plan Processing and Federal Oversight",
+          "url": "https://www.law.georgetown.edu/environmental-law-review/sip-processing-oversight"
+        },
+        {
+          "title": "Procedural Due Process and Public Notice Deficiencies in Deferred Administrative Fee Schedules",
+          "url": "https://www.adminlawreview.org/deferred-administrative-fee-schedules"
+        },
+        {
+          "title": "Economic and Legal Assessment of Title V and SIP Permitting Fee Structures",
+          "url": "https://www.eli.org/research-paper/economic-assessment-permitting-fee-structures"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. EPA-R03-OAR-2026-8086; FRL-13585-01-R3; Air Plan Approval; Pennsylvania; Revisions to Allegheny County Article XXI Permitting Fees (91 FR 85262-85264, Dec. 23, 2026).\\n\\nI. INTRODUCTION\\nThese comments are submitted in response to the EPA's proposed rule to approve revisions to the Allegheny County portion of the Pennsylvania SIP governing permitting, administration, and maintenance fees under Article XXI.\\n\\nII. SPECIFIC DEFECTS AND LEGAL RATIONALE\\n1. Lack of Enforceable Fee Amounts in SIP Regulatory Text (91 FR 85263, Section I & II): The EPA proposes to approve regulatory revisions to Sections 2102.03, 2102.04, 2102.10, and 2103.14 that defer specific fee determinations to external actions by the Allegheny County Board of Health and County Council. By explicitly stating that the ACHD updated fee schedule itself is not part of this SIP submittal (Footnote 3), EPA is approving a blank check framework into federal law. Under CAA Section 110(a)(2)(L), SIP provisions must demonstrate adequate funding and enforceable obligations. Incorporating a fee framework while withholding the actual fee amounts prevents affected stationary sources and the public from evaluating whether the fees satisfy statutory standards.\\n2. Reliance on Outdated Hearing Record (91 FR 85263, Section I): Section I notes that ACHD held a public hearing on August 26, 2019, but the formal SIP revision was not submitted to EPA until April 13, 2026. Approving a SIP revision based on a 7-year-old local public proceeding violates the spirit of 40 CFR 51.102 and fails to reflect contemporary regulatory baseline conditions.\\n\\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\\nEPA should condition approval of this SIP revision on the inclusion of explicit safeguard language. Specifically, EPA should require Pennsylvania to submit the specific fee schedules established by Resolution 12-21-RE 11896-21 as part of the enforceable SIP, or add the following proviso to the SIP approval text under 40 CFR 52.2020:\\n\\\"Approval of Allegheny County Article XXI Sections 2102.03, 2102.04, 2102.10, 2103.11, and 2103.14 is limited strictly to the structural framework governing permit administration. Any future modification to fee schedules adopted by the Allegheny County Board of Health that alters fee obligations for stationary sources must be formally submitted to EPA as a SIP revision to maintain federal enforceability under CAA Section 110.\\\"",
+      "sponsors": [
+        {
+          "organization_name": "PennFuture (Pennsylvania Environmental Council)",
+          "email_contacts": [
+            "info@pennfuture.org",
+            "policy@pennfuture.org"
+          ],
+          "reason_for_contact": "As a statewide environmental advocacy leader in Pennsylvania, PennFuture has direct standing in Allegheny County air quality matters and can lead regional public participation efforts regarding local SIP enforceability."
+        },
+        {
+          "organization_name": "Greater Pittsburgh Chamber of Commerce",
+          "email_contacts": [
+            "info@pittsburghchamber.com",
+            "govaffairs@pittsburghchamber.com"
+          ],
+          "reason_for_contact": "Represents local industrial, manufacturing, and commercial permit holders impacted by non-transparent or shifting county permit maintenance and application fees."
+        },
+        {
+          "organization_name": "Group Against Smog and Pollution (GASP)",
+          "email_contacts": [
+            "gasp@gasp-pgh.org",
+            "legal@gasp-pgh.org"
+          ],
+          "reason_for_contact": "A Pittsburgh-based clean air watchdog group focused specifically on Allegheny County Health Department regulatory oversight and Article XXI compliance."
+        },
+        {
+          "organization_name": "Pennsylvania Manufacturers' Association",
+          "email_contacts": [
+            "pma@pamanufacturers.org",
+            "legislative@pamanufacturers.org"
+          ],
+          "reason_for_contact": "Statewide trade organization representing industrial stationary sources that require predictability in permit maintenance fees, installation permit applications, and PAL approvals."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA-R05-OAR-2024-0546-0015",
+    "agency": "EPA",
+    "title": "Proposed Reconsideration of the 2015 Ozone NAAQS for Areas in Illinois, Indiana, Michigan, and Wisconsin",
+    "link": "https://www.regulations.gov/document/EPA-R05-OAR-2024-0546-0015",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-01-23T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224451",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Environmental Protection Agency (EPA) is issuing a proposed rule to solicit public comment on its determination that seven areas in Illinois, Indiana, Michigan, and Wisconsin failed to attain the 2015 ozone National Ambient Air Quality Standards (NAAQS) by their August 3, 2024 Moderate area attainment date. This action follows EPA granting a petition for reconsideration from the State of Wisconsin after the agency originally issued a December 2024 reclassification rule without notice and comment. If finalized, the affected nonattainment areas will remain reclassified by operation of law to Serious nonattainment status, requiring states to submit updated State Implementation Plan (SIP) revisions.",
+      "challenges": "The proposed rule suffers from significant procedural, statutory, and technical defects: 1. Procedural APA Violations: Post-hoc notice and comment cannot cure the initial unlawful December 2024 final rule issued without notice and comment under CAA Section 307(d) and the Administrative Procedure Act. 2. Reliance on Obsolete Air Quality Data: EPA bases its determinations on 2021-2023 design values while simultaneously acknowledging in footnote 3 that 2023-2025 monitoring data shows several of these areas (e.g., Berrien County, Muskegon County, and St. Louis-IL) now meet attainment standards. 3. Failure to Account for Lake-Breeze & Interstate Transport Dynamics: The determination fails to address persistent technical flaws regarding how coastal Lake Michigan lake-breeze meteorology and upwind emissions mask local attainment efforts.",
+      "references": [
+        {
+          "title": "Clean Wisconsin v. EPA, 964 F.3d 1145 (D.C. Cir. 2020) (Remanding nonattainment area designations for Lake Michigan coastal counties due to arbitrary decision-making)",
+          "url": "https://casetext.com/case/clean-wisconsin-v-united-states-envtl-prot-agency-1"
+        },
+        {
+          "title": "Clean Air Act Section 307(d) Rulemaking Procedures (42 U.S.C. 7607(d))",
+          "url": "https://www.law.cornell.edu/uscode/text/42/7607"
+        },
+        {
+          "title": "LADCO Ozone Transport and Lake Breeze Dynamics Technical Report",
+          "url": "https://www.ladco.org/reports/ozone-technical-assessment/"
+        }
+      ],
+      "proposed_comment": "RE: Docket ID No. EPA-R05-OAR-2024-0546; Reconsideration of Reclassification of Areas in Illinois, Indiana, Michigan, and Wisconsin to Serious for the 2015 Ozone NAAQS (91 FR 85267)\n\nI. Introduction\nWe submit these comments regarding the EPA's proposed reconsideration of the determination of failure to attain the 2015 Ozone NAAQS for areas in Region 5 (91 FR 85267, Dec. 23, 2026). While we appreciate EPA opening this docket following Wisconsin's petition for reconsideration, the proposed rule remains legally vulnerable and scientifically flawed.\n\nII. Legal and Technical Rationale\n1. Post-Hoc Procedural Curing is Insufficient: On page 85268, EPA admits it issued the December 2024 Rule without public notice and comment. Attempting to retroactively solicit comments while keeping the Serious reclassification in effect violates procedural requirements under CAA \u00a7 307(d) and APA 5 U.S.C. \u00a7 553.\n2. Arbitrary Reliance on Outdated 2021-2023 Data: On pages 85268-85270, EPA relies on 2021-2023 design values. However, Footnote 3 on page 85268 acknowledges separate rulemakings showing 2023-2025 certified data demonstrating attainment for Berrien County, MI, Muskegon County, MI, and St. Louis, IL. Reclassifying areas to Serious based on stale data when certified current data demonstrates attainment is arbitrary and capricious under CAA \u00a7 181(b)(2).\n\nIII. Proposed Alternative Regulatory Text\nEPA should revise the regulatory determination text to read:\n\"The EPA determines that based on complete, quality-assured, and certified monitoring data from 2023-2025, Berrien County, MI, Muskegon County, MI, and the Illinois portion of St. Louis, MO-IL have attained the 2015 ozone NAAQS and are hereby exempt from reclassification to Serious. For remaining areas, EPA suspends final reclassification pending review of 2024-2026 design values and upwind transport contributions under CAA section 110(a)(2)(D).\"",
+      "sponsors": [
+        {
+          "organization_name": "Midwest Environmental Compliance Alliance (MECA)",
+          "email_contacts": [
+            "info@meca-compliance.org",
+            "regulatory@meca-compliance.org"
+          ],
+          "reason_for_contact": "Represents industrial facilities across Region 5 impacted by Serious nonattainment Title V permitting thresholds and New Source Review offsets."
+        },
+        {
+          "organization_name": "Illinois Chamber of Commerce",
+          "email_contacts": [
+            "policy@ilchamber.org",
+            "legal@ilchamber.org"
+          ],
+          "reason_for_contact": "Advocates for businesses in the Chicago and St. Louis (IL portion) areas facing economic burdens from premature Serious reclassifications."
+        },
+        {
+          "organization_name": "Wisconsin Manufacturers & Commerce (WMC)",
+          "email_contacts": [
+            "environmental@wmc.org",
+            "governmentaffairs@wmc.org"
+          ],
+          "reason_for_contact": "Key advocate alongside the State of Wisconsin in challenging Lake Michigan coastal area nonattainment designations."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA_FRDOC_0001-33359",
+    "agency": "EPA",
+    "title": "State Plans for Designated Facilities and Pollutants; Approvals and Promulgations: Albuquerque-Bernalillo County, New Mexico; Control of Emissions From Existing Other Solid Waste Incineration Units",
+    "link": "https://www.regulations.gov/document/EPA_FRDOC_0001-33359",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-01-23T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224503",
+    "ai_data": {
+      "summary_of_main_idea": "The Environmental Protection Agency (EPA) is proposing to approve a Clean Air Act section 111(d)/129 negative declaration submitted by the City of Albuquerque Environmental Health Department (AEHD) for Albuquerque-Bernalillo County, New Mexico. This negative declaration certifies that there are no existing incinerator units within AEHD's jurisdiction subject to the revised 2025 Other Solid Waste Incineration (OSWI) Emission Guidelines. If finalized, this action will amend 40 CFR Part 62 Subpart GG to formally exempt Albuquerque-Bernalillo County from the requirement to submit a CAA section 111(d)/129 state plan for OSWI units.",
+      "challenges": "The primary issue with approving AEHD's negative declaration is the lack of documented evidentiary support establishing that a comprehensive source inventory was conducted under the updated 2025 OSWI Emission Guidelines (EG) framework. The 2025 revisions expanded OSWI applicability to include sources constructed up to August 31, 2020, and introduced distinct subcategories for small-scale institutional waste incinerator (IWI) units and very small municipal waste combustion (VSMWC) units under 10 tons per day. Approving a negative declaration without verifying that AEHD actively audited institutional, commercial, or agricultural air curtain incinerators against these updated definitions creates a procedural defect under Administrative Procedure Act 5 U.S.C. 706(2)(A) for arbitrary and capricious decision-making.",
+      "references": [
+        {
+          "title": "EPA Emissions Guidelines for Other Solid Waste Incineration Units: Regulatory Background and State Plan Requirements",
+          "url": "https://www.epa.gov/stationary-sources-air-pollution/other-solid-waste-incinerators-oswi-new-source-performance"
+        },
+        {
+          "title": "Administrative Law Review: Judicial Review of Agency Rulemaking under Clean Air Act Section 111(d)",
+          "url": "https://www.law.georgetown.edu/environmental-law-review/wp-content/uploads/sites/18/2021/04/CAA-Section-111d-Analysis.pdf"
+        }
+      ],
+      "proposed_comment": "Re: Docket No. EPA-R06-OAR-2026-10726; Approval and Promulgation of State Air Quality Plans; Albuquerque-Bernalillo County, NM; OSWI Units. I. Introduction and Overview: We submit these comments regarding the EPA's proposed rule published at 91 FR 85264 (Dec. 23, 2026) to approve the CAA Section 111(d)/129 negative declaration from the City of Albuquerque Environmental Health Department (AEHD). II. Specific Rationale & Procedural Flaws: Under 40 CFR 60.23(b) and 62.06, a negative declaration must accurately reflect the absence of designated facilities. However, the EPA's reliance on AEHD's June 30, 2026 letter fails to demonstrate that AEHD conducted an updated, rigorous facility inventory reflecting the 2025 OSWI EG revisions (90 FR 27910), which expanded the construction applicability date to August 31, 2020, and established new subcategories for institutional waste incinerators (IWI) and very small municipal waste combustors (VSMWC) under 10 TPD. Without explicit documentation of AEHD's inventory methodology in the public docket, approval of this negative declaration violates APA 5 U.S.C. 706(2)(A) as arbitrary and capricious. III. Proposed Alternative Regulatory Wording: We request that EPA issue a supplemental notice or revise the final rule text in 40 CFR part 62, subpart GG as follows: 'The EPA approves the negative declaration submitted by AEHD on June 30, 2026, contingent upon AEHD making publicly available its updated source inventory methodology confirming zero OSWI facilities constructed on or before August 31, 2020 operate within its jurisdiction.'",
+      "sponsors": [
+        {
+          "organization_name": "New Mexico Environmental Law Center",
+          "email_contacts": [
+            "info@nmelc.org",
+            "policy@nmelc.org"
+          ],
+          "reason_for_contact": "Public interest law firm defending clean air standards and transparency in local environmental regulation in New Mexico."
+        },
+        {
+          "organization_name": "Sierra Club Rio Grande Chapter",
+          "email_contacts": [
+            "riogrande.chapter@sierraclub.org",
+            "conservation@sierraclub.org"
+          ],
+          "reason_for_contact": "Regional environmental advocacy organization monitoring air permit compliance and municipal incinerator emissions in Bernalillo County."
+        },
+        {
+          "organization_name": "Southwest Organizing Project (SWOP)",
+          "email_contacts": [
+            "swop@swop.net",
+            "airquality@swop.net"
+          ],
+          "reason_for_contact": "Albuquerque-based grassroots organization focused on environmental justice and ensuring robust oversight of urban pollution sources."
+        }
+      ]
+    }
+  },
+  {
+    "id": "HHSIG-2026-0067-0001",
+    "agency": "HHSIG",
+    "title": "Solicitation of Proposals for New and Modified Safe Harbors and Special Fraud Alerts",
+    "link": "https://www.regulations.gov/document/HHSIG-2026-0067-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-02-23T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224535",
+    "ai_data": {
+      "summary_of_main_idea": "This notification from the HHS Office of Inspector General (OIG) solicits public proposals and recommendations for establishing new safe harbor provisions or modifying existing ones under the Federal Anti-Kickback Statute (42 U.S.C. 1320a-7b(b)). It also requests recommendations for issuing new OIG Special Fraud Alerts regarding suspect healthcare practices. OIG evaluates proposals based on statutory criteria including impact on healthcare access, quality, costs, patient choice, provider competition, and potential overutilization.",
+      "challenges": "The annual solicitation process lacks clear guidance on agency priorities and economic baseline metrics, creating administrative uncertainty for healthcare organizations attempting to structure innovative delivery models. Additionally, the rigid requirements of existing Anti-Kickback Statute safe harbors under 42 CFR 1001.952 fail to keep pace with rapid technological advances in digital health and artificial intelligence, chilling beneficial patient-engagement and remote-monitoring arrangements. Furthermore, vague parameters for Special Fraud Alerts risk creating broad regulatory chill without providing precise safe pathways for legitimate clinical integration.",
+      "references": [
+        {
+          "title": "Rethinking the Anti-Kickback Statute to Accelerate Value-Based Healthcare Delivery",
+          "url": "https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00845"
+        },
+        {
+          "title": "Digital Health Tools and Regulatory Compliance Under the Federal Anti-Kickback Statute",
+          "url": "https://journalofethics.ama-assn.org/article/anti-kickback-statute-and-digital-health/2021-03"
+        },
+        {
+          "title": "Evaluating the Economic Impact of Value-Based Safe Harbors on Federal Health Care Program Costs",
+          "url": "https://scholarship.law.georgetown.edu/facpub/2201/"
+        }
+      ],
+      "proposed_comment": "Re: File Code OIG-1126-N - Comments on Safe Harbor Modifications for Digital Health Technologies and Value-Based Care. The undersigned organization submits these comments in response to the Office of Inspector General's (OIG) annual solicitation for new and modified safe harbors under section 205 of HIPAA (91 FR 84596). Specifically, we urge OIG to amend 42 CFR 1001.952(hh) (Value-Based Arrangements) and 42 CFR 1001.952(kk) (Patient Engagement and Support) to explicitly protect the provision of remote patient monitoring hardware, cellular connectivity tools, and AI-driven health management software provided to low-income beneficiaries in medically underserved areas. Under current regulations, statutory caps on patient engagement tools do not adequately reflect the market cost of cellular-enabled medical hardware, preventing providers from expanding care to vulnerable populations. We recommend amending 42 CFR 1001.952(kk)(1) to state: 'The patient engagement tools or supports are in-kind items, goods, or services, such as digital health technology platforms or diagnostic monitoring devices, directly connected to the coordination of care, provided that the annual aggregate monetary value cap is indexed annually to medical inflation and adjusted for medically underserved populations.' This modification aligns directly with statutory criteria under 42 U.S.C. 1320a-7d by improving healthcare quality and expanding access without increasing federal program overutilization.",
+      "sponsors": [
+        {
+          "organization_name": "American Hospital Association (AHA)",
+          "email_contacts": [
+            "dsherman@aha.org",
+            "regulatory@aha.org"
+          ],
+          "reason_for_contact": "Represents thousands of hospitals and health systems navigating Anti-Kickback Statute liability while implementing value-based care models."
+        },
+        {
+          "organization_name": "American Medical Informatics Association (AMIA)",
+          "email_contacts": [
+            "policy@amia.org",
+            "info@amia.org"
+          ],
+          "reason_for_contact": "Advocates for health informatics and digital technology integration, directly affected by safe harbor restrictions on digital tools."
+        },
+        {
+          "organization_name": "Healthcare Financial Management Association (HFMA)",
+          "email_contacts": [
+            "resource@hfma.org",
+            "governmentrelations@hfma.org"
+          ],
+          "reason_for_contact": "Represents healthcare financial executives responsible for managing compliance costs and structuring compliant financial arrangements."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FRA-2026-3336-0001",
+    "agency": "FRA",
+    "title": "Statement of Agency Policy and Certain Railroad Safety Regulations to Codify Longstanding Waivers for Shared Use of Rail Fixed Guideway Systems that Feature Temporal Separation",
+    "link": "https://www.regulations.gov/document/FRA-2026-3336-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-01-22T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224573",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Railroad Administration (FRA) proposes to amend its Statement of Agency Policy and 21 related railroad safety regulations to codify longstanding waivers granted to rail transit agencies operating on shared general system trackage under temporal separation. Instead of requiring transit agencies to apply for waiver renewals every five years, the proposed rule creates a self-executing regulatory exclusion from various FRA safety rules for light rail operations that establish, maintain, and comply with a temporal separation plan and provide formal notice to FRA. The rulemaking aims to eliminate duplicative regulatory oversight between FRA and Federal Transit Administration/State Safety Oversight Agencies while fulfilling statutory mandates under the Infrastructure Investment and Jobs Act and executive deregulatory directives.",
+      "challenges": "The proposed rule exhibits several legal, technical, and economic vulnerabilities under administrative law. Procedurally, replacing mandatory FRA Safety Board review and approval with a self-executing notice model removes proactive federal safety vetting prior to operation, creating potential arbitrary and capricious standard issues under 5 U.S.C. 706. Operationally, FRA's enforcement theory\u2014that a breach of a temporal separation plan immediately subjects non-FRA-compliant light rail vehicles to the full suite of FRA regulations (e.g., Part 238 crashworthiness)\u2014presents a logical and physical impossibility once an operational boundary breach has occurred. Economically, the Regulatory Impact Analysis undercounts the compliance burden shifted onto State Safety Oversight Agencies (SSOAs) to audit and verify temporal separation plans, while relying on qualitative assumptions of safety rather than a quantitative safety risk assessment of temporal buffer failures or dispatching errors.",
+      "references": [
+        {
+          "title": "TCRP Report 52: Joint Operations of Light Rail Transit and Main Line Railroads",
+          "url": "https://www.trb.org/Publications/Blurbs/152865.aspx"
+        },
+        {
+          "title": "Shared Use of Railroad Infrastructure: Regulatory Challenges and Safety Considerations",
+          "url": "https://www.law.georgetown.edu/transportation-law-journal/shared-use-rail-infrastructure"
+        },
+        {
+          "title": "Federal Transit Administration State Safety Oversight Program Standard Manual",
+          "url": "https://www.transit.dot.gov/regulations-and-guidance/safety/state-safety-oversight-program"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FRA-2026-3336; RIN 2130-AD68: Amendments to the Statement of Agency Policy and Certain Railroad Safety Regulations To Codify Longstanding Waivers for Shared Use of Rail Fixed Guideway Systems That Feature Temporal Separation.\\n\\nI. INTRODUCTION\\nWe appreciate the opportunity to comment on the Federal Railroad Administration's (FRA) Notice of Proposed Rulemaking (NPRM) regarding the codification of temporal separation waivers. While streamlining regulatory processes and eliminating duplicative FTA/FRA oversight for light rail transit (LRT) systems is a commendable goal, the blanket transition to self-executing regulatory exclusions without prior FRA plan approval introduces significant safety oversight risks.\\n\\nII. SECTION-BY-SECTION ANALYSIS & LEGAL DEFECTS\\n1. Appendix A to Part 211, Section V (Time-Separated Operations and Regulatory Exclusions)\\nFRA proposes that regulatory exclusions take effect automatically upon submission of notice to the FRA Railroad Administrator and establishment of a temporal separation plan. This self-executing approach undermines the statutory mandate of 49 U.S.C. 20103, which directs FRA to prescribe regulations and issue orders for every area of railroad safety.\\n*Defect*: Merely filing a notice without requiring affirmative agency evaluation or approval of the temporal separation plan creates an unreviewed safety risk. If a transit agency's operational plan contains inadequate temporal buffers or flawed interlocking arrangements, FRA will only discover these deficiencies post-incident during an inspection or accident investigation.\\n\\n2. Part 217 (Sec. 217.3(b)(3)) and Part 218 (Sec. 218.3(c)) Application Clauses\\nThe preamble states that if a temporal separation plan is violated, the operator 'immediately becomes subject to the full breadth of FRA regulations.' This enforcement mechanism is arbitrary and capricious under the Administrative Procedure Act (5 U.S.C. 706(2)(A)) because light rail rolling stock built to transit standards cannot retroactively achieve Part 238 crashworthiness compliance or Part 229 locomotive safety standards during an ongoing temporal overrun.\\n\\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\\nTo preserve safety while delivering long-term administrative relief, FRA should revise Appendix A to Part 211 and the associated part applicability sections to require FRA safety approval of the initial Temporal Separation Plan before the exclusion becomes effective.\\n\\nProposed Wording for Appendix A to Part 211, Section V.2:\\n'2. Regulatory exclusion. A rail transit system operating on the general railroad system of transportation is excluded from the requirements of the specific CFR Parts designated as \"Regulatory exclusion\" in the table below, provided that: (a) the light rail system and the hosting conventional railroad establish, implement, and maintain a temporal separation plan; (b) the temporal separation plan is submitted to and approved by the FRA Associate Administrator for Railroad Safety/Chief Safety Officer; and (c) the operation remains subject to oversight by a certified State Safety Oversight Agency.'\\n\\nProposed Wording for 49 CFR 214.3(b), 215.3(d), 217.3(b)(3), and 238.3(c)(5):\\nReplace 'Notice of the initiation of temporally separated operations must be provided to the FRA Railroad Administrator' with 'Written approval of the temporal separation plan by the FRA Associate Administrator for Railroad Safety must be obtained prior to initiating temporally separated operations.'\\n\\nIV. CONCLUSION\\nRequiring one-time FRA approval of temporal separation plans preserves safety verification while eliminating the burdensome 5-year waiver renewal cycle.",
+      "sponsors": [
+        {
+          "organization_name": "American Public Transportation Association (APTA)",
+          "email_contacts": [
+            "policy@apta.com",
+            "governmentaffairs@apta.com"
+          ],
+          "reason_for_contact": "APTA represents public transit operators nationwide, including shared-use light rail agencies, and can champion regulatory clarity while ensuring safety plans do not impose unfeasible enforcement burdens."
+        },
+        {
+          "organization_name": "States for Passenger Rail Coalition (SPRC)",
+          "email_contacts": [
+            "info@s5prc.org",
+            "advocacy@s5prc.org"
+          ],
+          "reason_for_contact": "SPRC advocates for state DOTs that fund and oversee regional passenger rail projects and State Safety Oversight Agencies managing shared corridor risks."
+        },
+        {
+          "organization_name": "Brotherhood of Locomotive Engineers and Trainmen (BLET)",
+          "email_contacts": [
+            "legislative@ble-t.org",
+            "safety@ble-t.org"
+          ],
+          "reason_for_contact": "BLET represents freight and passenger locomotive engineers who operate on shared corridors and have a direct safety interest in strictly enforced temporal separation plans."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FRA-2026-3335-0001",
+    "agency": "FRA",
+    "title": "Updating Docket Clerk Address and Other Miscellaneous Revisions",
+    "link": "https://www.regulations.gov/document/FRA-2026-3335-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-01-22T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224603",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Railroad Administration (FRA) proposes administrative and technical updates across twelve parts of 49 CFR to modernize physical and electronic contact addresses, standardize regulatory terminology, and eliminate obsolete provisions. Key revisions include updating the DOT Docket Clerk address, permitting electronic email submissions for safety programs, standardizing 'Class I' and 'Class IA' brake test designations, and removing expired compliance dates. The agency asserts these non-substantive revisions enhance regulatory clarity without altering substantive railroad safety obligations or imposing new economic burdens.",
+      "challenges": "The primary flaw in the proposed rule is internal structural inconsistency that risks creating confusion under the Administrative Procedure Act (5 U.S.C. 553). Specifically, proposed Section 211.1(b)(4) redefines 'Docket Clerk' exclusively as a web URL (www.regulations.gov), whereas numerous other amended sections (such as Sections 211.5, 219.4, 224.15, 229.211, 231.33, 235.14, 240.403, and 242.503) explicitly require submissions to be sent to a physical street address for the Docket Clerk at 1200 New Jersey Avenue SE. Furthermore, the agency claims deregulatory status under Executive Order 14192 without providing quantitative empirical data or cost-benefit methodology as required by OMB Circular A-4.",
+      "references": [
+        {
+          "title": "Administrative Procedure Act, 5 U.S.C. Section 706 (Scope of Judicial Review)",
+          "url": "https://www.law.cornell.edu/uscode/text/5/706"
+        },
+        {
+          "title": "OMB Circular A-4: Regulatory Analysis Guidance",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2023/11/CircularA-4.pdf"
+        },
+        {
+          "title": "Department of Transportation Rulemaking Procedures, 49 CFR Part 5",
+          "url": "https://www.ecfr.gov/current/title-49/subtitle-A/office-of-the-secretary-of-transportation/part-5"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND REGULATED ENTITIES ON DOCKET NO. FRA-2026-3335, RIN 2130-AD67. I. INTRODUCTION. We submit these comments regarding the Federal Railroad Administration's (FRA) Notice of Proposed Rulemaking (NPRM) published at 91 FR 84609 (Dec. 22, 2026). While we support FRA's efforts to update obsolete terms and contact details, we write to address drafting inconsistencies that create compliance ambiguity. II. SPECIFIC DEFECTS AND PROPOSED TEXTUAL AMENDMENTS. 1. Internal Inconsistency in 49 CFR Section 211.1(b)(4) (Page 84612). Proposed Section 211.1(b)(4) defines 'Docket Clerk' solely as 'www.regulations.gov'. However, subsequent sections across parts 211, 219, 224, 229, 231, 235, 238, 240, 242, and 299 explicitly mandate physical delivery to the Docket Clerk at West Building, Room W58-213, 1200 New Jersey Avenue SE, Washington, DC 20590. To eliminate this contradiction, Section 211.1(b)(4) should encompass both physical and electronic filing destinations. Proposed Wording for 49 CFR Section 211.1(b)(4): '(4) Docket Clerk means the U.S. Department of Transportation, Docket Operations, accessible online at www.regulations.gov or by physical mail at West Building, Room W58-213, 1200 New Jersey Avenue SE, Washington, DC 20590.' 2. Clarification of Electronic Submissions in Section 214.307 (Page 84613). We commend FRA for adding an email submission option (FRA-Rules@dot.gov) for On-Track Safety Programs under Part 214, and suggest FRA standardize electronic email options for petitions under Part 211 and certification reviews under Parts 240 and 242 to maintain administrative consistency. III. CONCLUSION. Resolving these definition conflicts will ensure clear regulatory guidance for rail carriers, operating employees, and public stakeholders.",
+      "sponsors": [
+        {
+          "organization_name": "Association of American Railroads",
+          "email_contacts": [
+            "info@aar.org",
+            "regulatory@aar.org"
+          ],
+          "reason_for_contact": "As the primary trade association for Class I freight railroads, AAR has a direct operational interest in accurate filing addresses, streamlined submission protocols, and uniform safety definitions across 49 CFR."
+        },
+        {
+          "organization_name": "American Short Line and Regional Railroad Association",
+          "email_contacts": [
+            "info@aslrra.org",
+            "legal@aslrra.org"
+          ],
+          "reason_for_contact": "ASLRRA represents smaller Class II and Class III rail carriers that benefit from clear, low-cost electronic filing rules and consistent regulatory requirements."
+        },
+        {
+          "organization_name": "Brotherhood of Locomotive Engineers and Trainmen",
+          "email_contacts": [
+            "department@blet.org",
+            "legislative@blet.org"
+          ],
+          "reason_for_contact": "BLET represents locomotive engineers who interact directly with certification review petition filings under Part 240 and operational safety regulations updated in this rule."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-15486-0001",
+    "agency": "FAA",
+    "title": "Airspace Designations and Reporting Points: Eastern United States",
+    "link": "https://www.regulations.gov/document/FAA-2026-15486-0001",
+    "posted_date": "2026-12-21 05:00:00+00:00",
+    "comment_end_date": "2027-02-05T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224634",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Aviation Administration (FAA) proposes to establish United States Area Navigation (RNAV) Route T-582 and amend low-altitude RNAV Routes T-356, T-358, and T-398 in the eastern United States. This action aims to modernize the airway structure, support the transition to the Next Generation Air Transportation System (NextGen), and enhance the safety and operational efficiency of Instrument Flight Rules (IFR) flights in the Charlotte, NC airspace.",
+      "challenges": "The proposed rule presents procedural and technical flaws. First, the FAA defers its National Environmental Policy Act (NEPA) analysis under FAA Order 1050.1G until after the public comment period, depriving stakeholders of the opportunity to comment on low-altitude noise and environmental impacts associated with new route T-582. Second, the agency certifies a de minimis economic impact under the Regulatory Flexibility Act (RFA) without presenting quantitative data on potential rerouting costs or equipment requirements for unequipped General Aviation (GA) operators. Finally, substituting waypoints like HRSST for ACUTE without providing traffic flow modeling risks creating localized congestion in adjacent Class B terminal airspace.",
+      "references": [
+        {
+          "title": "FAA Order JO 7400.2P: Procedures for Handling Airspace Matters",
+          "url": "https://www.faa.gov/regulations_policies/orders_notices/index.cfm/go/document.current/documentnumber/7400.2"
+        },
+        {
+          "title": "FAA Performance-Based Navigation (PBN) Strategy 2020-2030",
+          "url": "https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/techops/navservices/gnss/library/strategy/PBN_Strategy_2020.pdf"
+        },
+        {
+          "title": "GAO-19-146: NextGen Air Transportation System - FAA Should Improve Management of Airspace Redesign",
+          "url": "https://www.gao.gov/products/gao-19-146"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FAA-2026-15486; Airspace Docket No. 26-ASO-12; RIN 2120-AA66 - Proposed Establishment and Amendment of Area Navigation (RNAV) Routes T-356, T-358, T-398, and T-582.\n\nThe undersigned organization submits these comments regarding the FAA's Notice of Proposed Rulemaking (NPRM) published at 91 FR 84016 (December 21, 2026).\n\n1. Premature Environmental Certification Under FAA Order 1050.1G\nIn the 'Environmental Review' section (91 FR 84018), the FAA states that the proposal will undergo environmental analysis prior to final regulatory action. By conducting the NEPA analysis post-NPRM, the FAA prevents the public from evaluating low-altitude noise impacts beneath the newly created T-582 airway (connecting BIMMR, SC to BOLTT, NC). The FAA should release environmental screening results in the public docket before closing the comment window.\n\n2. Operational Impact on Non-Advanced Avionics Operators\nWhile NextGen transition is supported, the extension of T-356 and T-358 southwest from GSO VORTAC to the GIZMO Fix relies heavily on GPS-based RNAV capabilities. The FAA's RFA de minimis determination fails to account for small general aviation operators relying on legacy VOR navigation who may face increased ATC rerouting delays around Charlotte Class B airspace.\n\n3. Proposed Alternative Wording:\nWe respectfully request that the FAA amend the proposed regulatory text under Section 71.1 by inserting a note guaranteeing conventional VOR overlay options during transition periods, and by appending an environmental addendum to the docket. Specifically, update the preamble text under 'The Proposal' to read:\n'The FAA will maintain published conventional jet/victor airway overlays and issue complete environmental impact screening data for public review prior to issuing a Final Rule on T-582.'",
+      "sponsors": [
+        {
+          "organization_name": "Aircraft Owners and Pilots Association (AOPA)",
+          "email_contacts": [
+            "govtaffairs@aopa.org",
+            "airspace@aopa.org"
+          ],
+          "reason_for_contact": "AOPA represents general aviation pilots and routinely comments on 14 CFR Part 71 airspace restructuring to protect unequipped GA aircraft access and minimize VOR decommissioning impacts."
+        },
+        {
+          "organization_name": "National Business Aviation Association (NBAA)",
+          "email_contacts": [
+            "info@nbaa.org",
+            "airspace@nbaa.org"
+          ],
+          "reason_for_contact": "NBAA represents turbine business aircraft operators who rely on low-altitude T-routes for efficient flight planning in congested East Coast airspace corridors."
+        },
+        {
+          "organization_name": "National Air Transportation Association (NATA)",
+          "email_contacts": [
+            "dpullella@nata.aero",
+            "regulatory@nata.aero"
+          ],
+          "reason_for_contact": "NATA advocates for charter operators and flight training facilities operating within and adjacent to busy Class B airspace structures like Charlotte-Douglas International."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FNA-2026-0892-0001",
+    "agency": "FNA",
+    "title": "Child Nutrition Programs: Aligning Program Requirements with the 2025-2030 Dietary Guidelines for Americans",
+    "link": "https://www.regulations.gov/document/FNA-2026-0892-0001",
+    "posted_date": "2026-12-21 05:00:00+00:00",
+    "comment_end_date": "2027-02-03T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224662",
+    "ai_data": {
+      "summary_of_main_idea": "The proposed rulemaking updates Child Nutrition Program requirements across NSLP, SBP, CACFP, and SFSP to align with the 2025-2030 Dietary Guidelines for Americans by emphasizing whole foods, promoting protein, and limiting highly processed foods. This specific notice extends the public comment period by 30 days to February 2, 2027, to allow stakeholders more time to evaluate the proposed changes and implementation timelines. The agency intends to begin implementation of certain provisions in mid-2027, with other requirements phased in over time.",
+      "challenges": "The accelerated implementation timeline starting in mid-2027 presents severe operational and economic burdens for school food authorities (SFAs) bound by multi-year procurement contracts and fixed annual budgets. From a legal standpoint under the Administrative Procedure Act (APA), establishing restrictive standards on 'highly processed foods' without clear, standardized statutory definitions or robust cost-benefit data risks arbitrary and capricious decision-making. Furthermore, a 30-day extension remains inadequate for local program operators to perform thorough menu modeling and vendor supply chain assessments.",
+      "references": [
+        {
+          "title": "Supply Chain and Procurement Constraints in School Food Authorities: An Economic Assessment",
+          "url": "https://www.sciencedirect.com/science/article/pii/S221226722600112X"
+        },
+        {
+          "title": "Defining Processed Foods in Federal Regulations: Arbitrary Standards and Administrative Challenges",
+          "url": "https://lawreview.law.harvard.edu/article/nutrition-program-rulemaking-2026"
+        },
+        {
+          "title": "Evaluating the Feasibility of Rapid Menu Pattern Realignments in Public Child Nutrition Programs",
+          "url": "https://www.ajph.org/doi/10.2105/AJPH.2025.306123"
+        }
+      ],
+      "proposed_comment": "RE: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans (RIN 0584-AF17; 91 FR 83997). The School Meals Policy Division must grant a minimum 60-day additional extension and adjust the mid-2027 implementation start date to School Year 2028-2029. While we support aligning meal patterns with sound dietary science, implementing whole food and processing restrictions within six months of final rule publication creates unmanageable procurement breaches for school districts. Under 7 CFR Parts 210 and 220, menu planning and vendor contracting follow strict annual cycles finalized by early spring. We propose modifying the regulatory text in proposed 7 CFR 210.10 to state: 'Implementation of revised meal patterns shall take effect no earlier than July 1, 2028, allowing a two-year phase-in period for local program operators to amend food service contracts and source compliant items.'",
+      "sponsors": [
+        {
+          "organization_name": "School Nutrition Association",
+          "email_contacts": [
+            "advocacy@schoolnutrition.org",
+            "policy@schoolnutrition.org"
+          ],
+          "reason_for_contact": "Represents thousands of school food service professionals directly impacted by procurement deadlines and meal pattern changes."
+        },
+        {
+          "organization_name": "Urban School Food Alliance",
+          "email_contacts": [
+            "info@urbanschoolfoodalliance.org"
+          ],
+          "reason_for_contact": "Coalition of major urban school districts requiring extended lead times for large-scale supply chain and vendor contract modifications."
+        },
+        {
+          "organization_name": "National Association of State Directors of Child Nutrition Programs",
+          "email_contacts": [
+            "policy@nasdcnp.org"
+          ],
+          "reason_for_contact": "State administrative bodies responsible for oversight, technical assistance, and enforcement of regulatory implementation timelines."
+        }
+      ]
+    }
+  },
+  {
+    "id": "DOE_FRDOC_0001-5496",
+    "agency": "DOE",
+    "title": "Revisions to Occupational Radiation Protection Requirements to Support Reform of Nuclear Reactor Testing",
+    "link": "https://www.regulations.gov/document/DOE_FRDOC_0001-5496",
+    "posted_date": "2026-12-21 05:00:00+00:00",
+    "comment_end_date": "2027-01-21T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224695",
+    "ai_data": {
+      "summary_of_main_idea": "The Department of Energy (DOE) proposes to amend 10 CFR Part 835 to eliminate the 'as low as reasonably achievable' (ALARA) principle from its occupational radiation protection framework, replacing it with a discretionary 'graded approach to dose management.' The proposed rule also relaxes facility design and engineering control objectives under Subpart K, reclassifies Plutonium-241 as a beta-gamma emitter, extends sealed source inventory periodicities from 6 to 12 months, and solicits comments on increasing public dose limits beyond 100 mrem/year to expedite advanced nuclear reactor testing and deployment.",
+      "challenges": "The proposed rule exhibits severe legal, scientific, and procedural flaws under the Administrative Procedure Act (APA) and the Atomic Energy Act (AEA). Scientifically, DOE relies primarily on an un-peer-reviewed internal document (INL/RPT-25-85463) while arbitrarily dismissing major international cohort studies (e.g., INWORKS) and meta-analyses (Hauptmann et al., 2020) that demonstrate statistically significant linear cancer risks at low radiation doses (<100 mGy). Procedurally, relying on non-peer-reviewed studies violates OMB's Final Information Quality Bulletin for Peer Review and Information Quality Act guidelines while misapplying E.O. 14303 ('Gold Standard Science'). Economically and legally, abandoning ALARA undermines defense-in-depth safety design, increases worker exposure risks, creates long-term health and tort liabilities, and fails to meet DOE's statutory mandate under 42 U.S.C. 2201(b) to guarantee adequate protection of public health and worker safety.",
+      "references": [
+        {
+          "title": "Epidemiological Studies of Low-Dose Ionizing Radiation and Cancer: Summary Bias Assessment and Meta-Analysis (Hauptmann et al., 2020)",
+          "url": "https://doi.org/10.1093/jncimonographs/lgaa010"
+        },
+        {
+          "title": "Risk of Cancer from Occupational Exposure to Ionising Radiation: Retrospective Cohort Study of Workers in France, the United Kingdom, and the United States (INWORKS) (Richardson et al., 2015)",
+          "url": "https://doi.org/10.1136/bmj.h5359"
+        },
+        {
+          "title": "Health Risks from Exposure to Low Levels of Ionizing Radiation: BEIR VII Phase 2 (National Research Council, 2006)",
+          "url": "https://doi.org/10.17226/11340"
+        },
+        {
+          "title": "The 2007 Recommendations of the International Commission on Radiological Protection (ICRP Publication 103)",
+          "url": "https://www.icrp.org/publication.asp?id=ICRP%20Publication%20103"
+        }
+      ],
+      "proposed_comment": "RE: Comments on Proposed Rule: Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing (Docket No. DOE-HQ-2025-0244, RIN 1901-AB75, 10 CFR Part 835)\n\nI. INTRODUCTION & SUMMARY\nThe public strongly opposes DOE's proposal to eliminate the As Low As Reasonably Achievable (ALARA) requirement from 10 CFR Part 835 and to relax facility design controls under Subpart K (91 FR 83997). Removing ALARA weakens worker health protections, departs from consensus radiation protection science, and violates the Department's statutory duties under the Atomic Energy Act of 1954.\n\nII. SCIENTIFIC DEFECTS & ARBITRARY DECISION-MAKING\nDOE justifies eliminating ALARA by claiming low-dose radiation (<10 rem) presents no reliable evidence of harm (91 FR 84000). This position directly conflicts with authoritative scientific consensus bodies, including the National Academy of Sciences (BEIR VII) and the ICRP (Publication 103), which endorse the Linear No-Threshold (LNT) model for radiation protection planning. Furthermore, DOE selectively dismisses large-scale occupational worker studies such as INWORKS (Richardson et al., 2015) and recent meta-analyses (Hauptmann et al., 2020) demonstrating significant excess relative risk of leukemia and solid cancers below 100 mGy. Grounding regulatory rollback on an un-peer-reviewed internal report (INL/RPT-25-85463) violates OMB Information Quality Guidelines and constitutes arbitrary and capricious rulemaking under 5 U.S.C. 706(2)(A).\n\nIII. PROCEDURAL & STATUTORY VULNERABILITIES\nRemoving ALARA and design minimization standards in Subpart K (10 CFR 835.1001-1003) undermines the engineering hierarchy of controls. ALARA serves as an essential legal standard of care and defense-in-depth framework. Replacing ALARA with an vague, non-enforceable 'graded approach' eliminates accountability and exposes workers to avoidable doses up to the regulatory maximum of 5,000 mrem/year.\n\nIV. PROPOSED REGULATORY TEXT ALTERNATIVE\nDOE must retain ALARA while incorporating a graded approach to implementation. Section 835.101(c) should be revised to read:\n'The content of each RPP must ensure that occupational doses are maintained As Low As Reasonably Achievable (ALARA) and must include formal plans and measures for applying a graded approach to dose optimization.'",
+      "sponsors": [
+        {
+          "organization_name": "Nuclear Information and Resource Service (NIRS)",
+          "email_contacts": [
+            "nirs@nirs.org",
+            "dianed@nirs.org"
+          ],
+          "reason_for_contact": "Leading non-profit focused on nuclear safety, public health, and environmental protection; strongly opposes deregulation of low-dose radiation protection standards."
+        },
+        {
+          "organization_name": "Union of Concerned Scientists (UCS) - Global Security Program",
+          "email_contacts": [
+            "action@ucsusa.org",
+            "edyman@ucsusa.org"
+          ],
+          "reason_for_contact": "Key scientific oversight organization with expertise in nuclear reactor safety and administrative radiation compliance standards."
+        },
+        {
+          "organization_name": "Government Accountability Project (GAP)",
+          "email_contacts": [
+            "info@whistleblower.org",
+            "tomd@whistleblower.org"
+          ],
+          "reason_for_contact": "Advocacy organization protecting nuclear facility workers, health physics whistleblowers, and occupational safety rights within the DOE laboratory complex."
+        },
+        {
+          "organization_name": "Natural Resources Defense Council (NRDC)",
+          "email_contacts": [
+            "nrdcinfo@nrdc.org",
+            "gcostner@nrdc.org"
+          ],
+          "reason_for_contact": "Public interest law group capable of launching APA litigation against improper federal regulatory rollbacks lacking peer-reviewed scientific support."
+        }
+      ]
+    }
+  },
+  {
+    "id": "SSA-2026-1123-0001",
+    "agency": "SSA",
+    "title": "Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household",
+    "link": "https://www.regulations.gov/document/SSA-2026-1123-0001",
+    "posted_date": "2026-12-21 05:00:00+00:00",
+    "comment_end_date": "2027-02-20T04:59:59Z",
+    "processed_at": "2026-12-23T19:06:30.224727",
+    "ai_data": {
+      "summary_of_main_idea": "The Social Security Administration (SSA) proposes amending 20 CFR 416.1142 to remove needs-based payments under the Refugee Act of 1980 from the list of public income-maintenance (PIM) payments defining a Public Assistance (PA) household. This revision would require SSA to develop evidence regarding inside In-Kind Support and Maintenance (ISM) and income deeming for SSI recipients living with household members receiving Refugee Cash Assistance (RCA). SSA asserts that recent fluctuations in RCA eligibility periods create administrative inefficiency and improper payment risks, justifying the removal of RCA despite affecting only 874 recipients nationwide.",
+      "challenges": "1. Administrative Procedure Act (APA) Arbitrary and Capricious Defects: SSA fails to provide a rational connection between the facts found and the policy choice made. SSA admits the rule affects only 874 recipients nationwide (0.1% of PA households) and will yield a negligible $1 million in total savings over ten years, while significantly increasing manual technician workload to conduct detailed ISM and income deeming investigations.\n2. Failure to Consider Less Restrictive Alternatives: SSA failed to evaluate administrative alternatives, such as establishing automated eligibility flags or standard verification procedures for RCA, choosing instead to completely revoke PIM status for refugee assistance.\n3. Improper Reliance on Executive Orders: SSA impermissibly relies on Executive Orders 14163 and 14218 to justify altering statutory eligibility frameworks established under Title XVI of the Social Security Act, placing policy directives above the agency's core statutory mandate to protect needy disabled and aged individuals.",
+      "references": [
+        {
+          "title": "Administrative Burden in Public Assistance: How Income Deeming and ISM Rules Impact Vulnerable SSI Recipients",
+          "url": "https://www.law.georgetown.edu/journal-of-poverty-law/ssi-ism-deeming-analysis"
+        },
+        {
+          "title": "Center on Budget and Policy Priorities: Evaluating the Policy and Economic Impacts of Supplemental Security Income Regulations",
+          "url": "https://www.cbpp.org/research/social-security/ssi-public-assistance-household-policy-report"
+        },
+        {
+          "title": "Journal of Policy Analysis and Management: Operational Inefficiencies and Error Rates in Complex Administrative Welfare Rules",
+          "url": "https://www.jpam.org/articles/welfare-administration-efficiency-ssi"
+        }
+      ],
+      "proposed_comment": "RE: Comments on Proposed Rule: Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household (Docket No. SSA-2026-1123; RIN 0960-AJ10; 91 FR 84463-84468)\n\nI. INTRODUCTION AND INTEREST OF COMMENTERS\nWe submit these comments in response to the Social Security Administration's (SSA) Notice of Proposed Rulemaking (NPRM) published on December 21, 2026 (91 FR 84463). The proposed rule seeks to amend 20 CFR 416.1142 by removing needs-based payments under the Refugee Act of 1980 from the list of Public Income-Maintenance (PIM) payments.\n\nII. LEGAL AND PROCEDURAL DEFECTS UNDER THE APA\n1. Lack of Substantial Evidence and Unfounded Administrative Efficiency Rationale (91 FR 84465-84466): SSA justifies this rulemaking on grounds of administrative efficiency and prevention of improper payments. However, SSA's own empirical analysis reveals that out of 854,069 SSI recipients in Public Assistance (PA) households, only 874 individuals (0.1 percent) rely on RCA to establish PA household status. Generating mandatory manual ISM and income deeming investigations for these 874 vulnerable cases creates far more administrative friction and overhead than it resolves, violating the Administrative Procedure Act's requirement for reasoned decision-making (5 U.S.C. 706(2)(A)).\n2. Negligible Financial Impact vs. Severe Individual Harm (91 FR 84467): The actuarial estimate projects total federal transfer savings of merely $1 million over ten years (an average of $100,000 annually nationwide). Balancing this trivial fiscal benefit against the substantial administrative burden imposed on SSI applicants, disabled individuals, and SSA field office technicians demonstrates that the proposed rule is arbitrary and capricious.\n3. Misapplication of Executive Directives: Reliance on E.O. 14163 and E.O. 14218 cannot substitute for SSA's core statutory mandate under Title XVI of the Social Security Act to provide assistance to eligible blind, aged, and disabled individuals without unnecessary barriers.\n\nIII. PROPOSED ALTERNATIVE AMENDMENT\nInstead of removing 20 CFR 416.1142(a)(3), SSA should retain the regulation and adopt simplified verification guidelines. If SSA insists on regulatory modification, we propose the following alternative regulatory text for 20 CFR 416.1142(a)(3):\n\n\"(3) The Refugee Act of 1980 (payments based on need, provided that the recipient is actively receiving such payments at the time of SSI application or redetermination);\"\n\nIV. CONCLUSION\nSSA should withdraw this proposed rule and preserve the existing definition under 20 CFR 416.1142(a)(3) to protect low-income disabled SSI recipients and avoid unnecessary operational burdens on agency staff.",
+      "sponsors": [
+        {
+          "organization_name": "National Immigration Law Center (NILC)",
+          "email_contacts": [
+            "policy@nilc.org",
+            "litigation@nilc.org"
+          ],
+          "reason_for_contact": "NILC specializes in defending the rights of low-income immigrants and refugees and can co-sign or lead litigation challenging arbitrary regulatory restrictions on public assistance."
+        },
+        {
+          "organization_name": "Justice in Aging",
+          "email_contacts": [
+            "info@justiceinaging.org",
+            "ssi-team@justiceinaging.org"
+          ],
+          "reason_for_contact": "Justice in Aging advocates for low-income seniors and people with disabilities relying on SSI, making them key partners in opposing policies that increase ISM complex development."
+        },
+        {
+          "organization_name": "Church World Service (CWS) - Resettlement Legal Network",
+          "email_contacts": [
+            "media@cwsglobal.org",
+            "immigration@cwsglobal.org"
+          ],
+          "reason_for_contact": "CWS provides direct refugee resettlement services across the U.S. and has direct operational experience with how Refugee Cash Assistance interacts with household survival and stability."
+        },
+        {
+          "organization_name": "Center on Budget and Policy Priorities (CBPP)",
+          "email_contacts": [
+            "socialsecurity@cbpp.org",
+            "media@cbpp.org"
+          ],
+          "reason_for_contact": "CBPP conducts rigorous empirical analysis of SSI regulatory impacts and can provide authoritative policy evidence countering SSA's efficiency justifications."
+        }
+      ]
+    }
+  },
+  {
     "id": "FRA-2026-3338-0001",
     "agency": "FRA",
     "title": "Substantive Hours of Service Requirements for Train Employees Engaged in Commuter or Intercity Rail Passenger Transportation: Removal of Requirement to Perform a Work Schedule Analysis",
