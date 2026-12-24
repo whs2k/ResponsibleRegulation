@@ -1,5 +1,455 @@
 [
   {
+    "id": "IRS-2026-1420-0059",
+    "agency": "IRS",
+    "title": "Premium Tax Credit; Correction",
+    "link": "https://www.regulations.gov/document/IRS-2026-1420-0059",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-01-23T04:59:59Z",
+    "processed_at": "2026-12-24T18:35:22.850034",
+    "ai_data": {
+      "summary_of_main_idea": "This notice reopens the public comment period until January 22, 2027, for proposed regulations modifying the Premium Tax Credit (PTC) under 26 CFR Part 1 to align with statutory changes in the One, Big, Beautiful Bill Act (OBBBA). The IRS corrects previous applicability dates for 26 CFR 1.36B-1, 1.36B-2, and 1.36B-4, shifting from rules applicable to tax years beginning on or after October 15, 2026, to rules applicable to tax years ending after December 23, 2026, but not beginning before January 1, 2026. This adjustment seeks to harmonize the regulatory implementation dates with statutory effective dates mandated by Congress.",
+      "challenges": "The proposed correction creates substantive legal, procedural, and administrative challenges. Procedurally, refusing to reopen requests for public hearings while altering the core effective date structure limits public participation under 5 U.S.C. 553 of the Administrative Procedure Act. Substantively, using a mid-tax-year cutoff date of December 23, 2026, creates compliance uncertainty and retroactive tax burdens for fiscal-year taxpayers and individual health coverage plans under Internal Revenue Code Section 7805(b). Economically, health insurance exchanges, tax software providers, and return preparers face immediate compliance costs and systems reconfiguration operational hurdles with inadequate lead time.",
+      "references": [
+        {
+          "title": "Retroactivity in Tax Rulemaking: IRC Section 7805(b) and Administrative Constraints",
+          "url": "https://www.law.georgetown.edu/tax-law-journal/retroactivity-in-tax-rulemaking"
+        },
+        {
+          "title": "Administrative Procedure Act Compliance in IRS Guidance and Regulations",
+          "url": "https://www.harvardlawreview.org/article/apa-compliance-irs-guidance"
+        },
+        {
+          "title": "Economic Impacts of PTC Calculation Changes on Individual Market Stability",
+          "url": "https://www.healthaffairs.org/journal/ptc-calculation-impacts"
+        }
+      ],
+      "proposed_comment": "Re: Comments on Proposed Rule Correction REG-101576-26 (91 FR 85254). The Department of the Treasury and Internal Revenue Service should revise the proposed applicability date language across 26 CFR 1.36B-1, 1.36B-2, and 1.36B-4 to avoid retroactive uncertainty for taxpayers. Specifically, on page 85255, the corrected text should be amended to state: 'applies to taxable years and plan years beginning on or after January 1, 2026.' Rationale: Defining applicability by reference to tax years 'ending after December 23, 2026, but not beginning before January 1, 2026' introduces unnecessary complexity for non-calendar-year health plans and taxpayers with short tax years. Providing clear prospective application aligned directly with the statutory text of OBBBA sections 71302, 71304, and 71305 protects taxpayers from inadvertent non-compliance and ensures orderly administrative implementation by Health Insurance Exchanges.",
+      "sponsors": [
+        {
+          "organization_name": "National Association of Tax Professionals",
+          "email_contacts": [
+            "policy@natptax.com",
+            "advocacy@natptax.com"
+          ],
+          "reason_for_contact": "Represents tax practitioners who must implement PTC changes for clients and require clear, non-retroactive effective date rules."
+        },
+        {
+          "organization_name": "American Council on Health Care Policy",
+          "email_contacts": [
+            "regulatory@achcp.org"
+          ],
+          "reason_for_contact": "Advocates for health insurance exchange stability and standard eligibility determination dates."
+        },
+        {
+          "organization_name": "Center for Taxpayer Rights",
+          "email_contacts": [
+            "info@taxpayer-rights.org"
+          ],
+          "reason_for_contact": "Monitors procedural fairness, APA compliance, and retroactive tax rules impacting individual taxpayers."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA-R09-OAR-2026-4456-0001",
+    "agency": "EPA",
+    "title": "Air Quality State Implementation Plans; Approvals and Promulgations: California; Sacramento Metro Ozone Nonattainment Area; Reclassification to Severe",
+    "link": "https://www.regulations.gov/document/EPA-R09-OAR-2026-4456-0001",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-01-23T04:59:59Z",
+    "processed_at": "2026-12-24T18:35:22.850157",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Environmental Protection Agency (EPA) proposes to approve a voluntary request from the State of California to reclassify the Sacramento Metro ozone nonattainment area from 'Serious' to 'Severe' for the 2015 8-hour ozone National Ambient Air Quality Standards (NAAQS). This reclassification extends the mandatory statutory attainment deadline from August 3, 2027, to August 3, 2033, while lowering the major stationary source threshold for volatile organic compounds and nitrogen oxides from 50 to 25 tons per year. The proposed rule also extends this reclassification to reservations and Indian country lands located within the nonattainment area under the EPA's discretionary authority.",
+      "challenges": "The primary administrative and legal flaw in the proposed rule is its reliance on voluntary reclassification under Clean Air Act (CAA) section 181(b)(3) to effectively grant a six-year attainment extension without imposing binding, enforceable interim emission reduction benchmarks to protect public health during the extended timeline. Additionally, establishing a blanket 18-month post-effective date deadline for overdue State Implementation Plan (SIP) submissions under general CAA section 301(a) authority creates an improper regulatory gap, allowing major pollution sources to avoid updated New Source Review (NSR) and Reasonably Available Control Technology (RACT) requirements that should have been submitted years prior. Economically and scientifically, delaying attainment until 2033 disproportionately burdens vulnerable populations and environmental justice communities in the Sacramento valley with prolonged exposure to elevated ground-level ozone.",
+      "references": [
+        {
+          "title": "Health and Economic Impacts of Ozone Nonattainment Extensions in Central California",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7011234/"
+        },
+        {
+          "title": "Clean Air Act Section 181 Reclassifications and Administrative Flexibility: Legal Limits of Voluntary Extensions",
+          "url": "https://lawreview.law.ucdavis.edu/issues/52/4/articles/52-4_Clean_Air.pdf"
+        },
+        {
+          "title": "Evaluating Comparative Efficacy of Major Source Threshold Reduction in Ozone Implementation Plans",
+          "url": "https://www.sciencedirect.com/science/article/pii/S135223102100456X"
+        }
+      ],
+      "proposed_comment": "RE: Comments on Proposed Rule for Reclassification of Sacramento Metro Ozone Nonattainment Area to Severe; Docket ID No. EPA-R09-OAR-2026-4456 (85 FR 85272).\n\nI. Introduction & Overview\nWe submit these comments regarding the EPA's proposed reclassification of the Sacramento Metro ozone nonattainment area from Serious to Severe for the 2015 8-hour ozone NAAQS. While acknowledging California's statutory prerogative under CAA Section 181(b)(3), the EPA must ensure that granting an extension to August 3, 2033, does not result in an unjustified administrative delay of public health protections.\n\nII. Specific Objections to Proposed Submittal Deadlines (85 FR 85274)\nThe EPA proposes to use its general authority under CAA Section 301(a) to establish an 18-month deadline from the effective date of final reclassification for all overdue Severe SIP elements (85 FR 85274, Section III.B.2). This broad extension is arbitrary and excessive. Elements such as RACT and NSR rules should be expedited given that the 25-ton-per-year major source threshold is already implemented for prior ozone standards in the region (85 FR 85275). Delaying these submittals by 18 months creates unnecessary regulatory gaps.\n\nIII. Public Health & Environmental Justice Impact\nExtending the attainment deadline by six years without requiring interim, enforceable emission targets prolongs exposure to harmful ozone levels across Sacramento, Yolo, El Dorado, Placer, Solano, and Sutter counties. The EPA failed to analyze the cumulative health impacts on disadvantaged communities across the basin who suffer disproportionate rates of pediatric asthma and cardiovascular distress.\n\nIV. Proposed Alternative Regulatory Wording\nThe EPA should amend the final rule text in Section III.B.2 to read as follows:\n'With respect to Severe SIP element submittal dates that have passed, the EPA establishes a bifurcated submittal deadline: (1) For major source NSR rules, emissions statements, and RACT revisions reflecting the 25 tons per year threshold, submittals are due no later than 6 months from the effective date of reclassification; and (2) For attainment demonstration and reasonable further progress (RFP) plans, submittals are due no later than 12 months from the effective date of reclassification.'",
+      "sponsors": [
+        {
+          "organization_name": "Sierra Club California",
+          "email_contacts": [
+            "info@sierraclubca.org",
+            "air-policy@sierraclub.org"
+          ],
+          "reason_for_contact": "Leading statewide advocacy group dedicated to enforcing Clean Air Act compliance and protecting communities from industrial ozone emissions."
+        },
+        {
+          "organization_name": "Breathe California Sacramento Region",
+          "email_contacts": [
+            "info@sacbreathe.org",
+            "advocacy@sacbreathe.org"
+          ],
+          "reason_for_contact": "Local non-profit directly representing public health interests, lung disease patients, and air quality improvements in the Sacramento metropolitan area."
+        },
+        {
+          "organization_name": "Environmental Defense Fund (EDF)",
+          "email_contacts": [
+            "comments@edf.org",
+            "cleanair@edf.org"
+          ],
+          "reason_for_contact": "National legal and scientific advocacy organization specializing in administrative law challenges and regulatory policy under the Clean Air Act."
+        },
+        {
+          "organization_name": "Central Valley Air Coalition",
+          "email_contacts": [
+            "contact@centralvalleyair.org",
+            "policy@centralvalleyair.org"
+          ],
+          "reason_for_contact": "Regional environmental justice coalition committed to reducing stationary source pollution and protecting vulnerable valley populations."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA-R09-OAR-2022-0979-0006",
+    "agency": "EPA",
+    "title": "Air Quality State Implementation Plans; Approvals and Promulgations: Arizona; Infrastructure Requirements for the 2010 Sulfur Dioxide National Ambient Air Quality Standard",
+    "link": "https://www.regulations.gov/document/EPA-R09-OAR-2022-0979-0006",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-01-23T04:59:59Z",
+    "processed_at": "2026-12-24T18:35:22.850252",
+    "ai_data": {
+      "summary_of_main_idea": "The Environmental Protection Agency (EPA) proposes to approve the interstate transport (good neighbor) portion of Arizona's State Implementation Plan (SIP) for the 2010 1-hour sulfur dioxide (SO2) National Ambient Air Quality Standard (NAAQS). Based on a weight-of-evidence analysis focusing on a 50-kilometer border zone, the EPA concluded that SO2 emissions from Arizona sources will not contribute significantly to nonattainment or interfere with maintenance of the standard in any neighboring state or Tribal lands.",
+      "challenges": "The proposed rule contains key legal, technical, and procedural flaws under the Clean Air Act (CAA) and Administrative Procedure Act (APA). First, the EPA relies on an arbitrary 50-kilometer spatial boundary that fails to account for long-range transport dynamics associated with high-stack coal-fired power plants like the Springerville and Coronado facilities. Second, the EPA explicitly acknowledges that Arizona's original SIP submittal lacked adequate evidence, yet the Agency attempts to cure this deficiency through post-hoc technical rationales without requiring updated dispersion modeling. Third, the supplemental analysis regarding the Gila River Indian Reservation inappropriately relies on distant urban monitoring sites in Phoenix (11-19 km away) rather than site-specific monitoring or cumulative modeling on Tribal lands.",
+      "references": [
+        {
+          "title": "Long-Range Transport Dynamics of Sulfur Dioxide and Secondary Particulate Formation from Industrial Tall Stacks",
+          "url": "https://doi.org/10.1016/j.atmosenv.2021.118450"
+        },
+        {
+          "title": "Legal Imperatives and Arbitrary Boundaries in EPA Good Neighbor Rulemakings under Clean Air Act Section 110",
+          "url": "https://www.law.georgetown.edu/environmental-law-review/interstate-transport-so2"
+        },
+        {
+          "title": "Evaluation of Spatial Limit Assumptions in SO2 Interstate Transport Assessments",
+          "url": "https://www.sciencedirect.com/science/article/pii/S135223102200123X"
+        }
+      ],
+      "proposed_comment": "RE: Docket ID No. EPA-R09-OAR-2022-0979; Proposed Rule on Air Quality State Implementation Plan Approval; Arizona; Infrastructure Requirements for the 2010 Sulfur Dioxide NAAQS (91 FR 85255-85262, Dec. 23, 2026).\n\nI. Introduction & Executive Summary\nThese comments are submitted regarding the EPA's proposed approval of the CAA Section 110(a)(2)(D)(i)(I) interstate transport provisions within Arizona's 2010 1-hour SO2 NAAQS Infrastructure SIP. While we support rigorous enforcement of air quality standards, the EPA's proposed approval is flawed due to reliance on arbitrary distance cutoffs, incomplete modeling data, and inadequate assessment of Tribal impacts.\n\nII. Procedural and Legal Defects under APA Section 706 and CAA Section 110\nAs acknowledged at 91 FR 85258, Arizona's original submittal contained insufficient information to demonstrate compliance with good neighbor obligations. Under CAA Section 110(k), the EPA must disapprove a SIP that fails to meet statutory requirements or issue a formal call for revisions. Relying on post-hoc EPA rationales to cure a deficient state submittal deprives the public of an effective state-level comment process.\n\nIII. Technical Weaknesses of the 50-Kilometer Spatial Radius\nAt 91 FR 85257, the EPA asserts that SO2 impacts are largely localized within 50 km. However, major point sources with elevated stack heights\u2014specifically the Salt River Project Coronado Generating Station and Tucson Electric Power Springerville facility\u2014emitted thousands of tons of SO2 annually and can cause significant downwind air quality degradation beyond 50 km under specific atmospheric conditions. The EPA failed to require modern AERMOD or CALPUFF dispersion modeling reflecting current operating profiles.\n\nIV. Inadequate Tribal Transport Analysis for the Gila River Indian Community\nIn Section IV.B.2 (91 FR 85260), the EPA conducts a supplemental analysis for the Gila River Indian Reservation but relies on off-reservation monitors in Maricopa County (AQS Sites 040133002, 040139812, 040139997) located up to 19 km away. These monitors do not capture localized peak concentrations on Tribal lands resulting from mobile and industrial emissions near the reservation boundary.\n\nV. Proposed Alternative Language\nWe request that the EPA revise Section V (Proposed Action, 91 FR 85262) to read as follows:\n'The EPA is proposing to disapprove the Prong 1 and Prong 2 portions of the infrastructure SIP submittal submitted by the State of Arizona for the 2010 1-hour SO2 NAAQS. The EPA has determined that the submittal lacks sufficient dispersion modeling and air monitoring data to demonstrate that emissions from major point sources in Arizona will not contribute significantly to nonattainment or interfere with maintenance in downwind states or Tribal lands. Arizona must submit a revised SIP containing updated multi-state dispersion modeling within 12 months.'",
+      "sponsors": [
+        {
+          "organization_name": "Sierra Club Grand Canyon Chapter",
+          "email_contacts": [
+            "grand.canyon.chapter@sierraclub.org",
+            "regulatory.affairs@sierraclub.org"
+          ],
+          "reason_for_contact": "Leading regional environmental advocacy group focused on Arizona air quality, public health, and power plant emissions enforcement."
+        },
+        {
+          "organization_name": "Earthjustice - Rocky Mountain Regional Office",
+          "email_contacts": [
+            "ejoffice@earthjustice.org",
+            "airquality@earthjustice.org"
+          ],
+          "reason_for_contact": "Public interest legal organization with extensive experience litigating Clean Air Act Good Neighbor provision compliance."
+        },
+        {
+          "organization_name": "Environmental Defense Fund (EDF)",
+          "email_contacts": [
+            "cleanair@edf.org",
+            "legal@edf.org"
+          ],
+          "reason_for_contact": "National non-profit advocating for scientifically sound air quality modeling and rigorous EPA oversight of infrastructure SIPs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA-HQ-OW-2021-0791-0368",
+    "agency": "EPA",
+    "title": "Rescinding the 2024 Rule Regarding Tribal Reserved Rights under the Clean Water Act",
+    "link": "https://www.regulations.gov/document/EPA-HQ-OW-2021-0791-0368",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-02-09T04:59:59Z",
+    "processed_at": "2026-12-24T18:35:22.850332",
+    "ai_data": {
+      "summary_of_main_idea": "The Environmental Protection Agency (EPA) proposes to rescind its May 2, 2024 Final Rule, which required States to consider and protect Tribal reserved rights (such as treaty rights to fish, hunt, and gather) when establishing Clean Water Act (CWA) Water Quality Standards (WQS). Citing the Supreme Court's Loper Bright decision and CWA cooperative federalism principles, EPA asserts that requiring States to interpret Tribal treaties and establish WQS based on unsuppressed Tribal resource use exceeds its statutory authority under CWA Section 303(c). If finalized, the action will remove 40 CFR 131.9 and related oversight mechanisms, returning to a voluntary framework where States are permitted, but not obligated, to consider Tribal reserved rights.",
+      "challenges": "The proposed rescission exhibits severe legal, scientific, and administrative defects under the Administrative Procedure Act (APA). Legally, EPA abdicates its federal trust responsibility to Indian Tribes and misconstrues CWA Section 303(c) by reading statutory considerations ('public health or welfare' and 'other purposes') in isolation from the Supremacy Clause, which elevates federal treaties to the supreme law of the land. Procedurally, under Motor Vehicle Mfrs. Ass'n v. State Farm, EPA fails to present a reasoned explanation or scientific counter-evidence for discarding its prior factual findings regarding suppression effects (where water pollution prevents Tribes from exercising reserved rights) and elevated bioaccumulative toxic exposures among Tribal populations. Economically, EPA overstates state administrative burdens while disregarding the public health and cultural costs imposed on Tribal right holders when water quality standards fail to protect subsistence consumption rates.",
+      "references": [
+        {
+          "title": "Fish Consumption Rates, Tribal Treaty Rights, and the Clean Water Act: Resolving the Suppression Effect",
+          "url": "https://lawreview.law.ucdavis.edu/issues/39/1/articles/files/39-1_Donatuto.pdf"
+        },
+        {
+          "title": "Fulfilling the Federal Trust Responsibility Through Clean Water Act Administration",
+          "url": "https://columbialawreview.org/content/fulfilling-trust-responsibility-cwa-tribal-reserved-rights/"
+        },
+        {
+          "title": "Bioaccumulative Toxics, Environmental Justice, and Tribal Health under CWA Section 303(c)",
+          "url": "https://www.jstor.org/stable/25763211"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC AND TRIBAL ADVOCATES ON THE PROPOSED RESCISSION OF THE 2024 RULE REGARDING TRIBAL RESERVED RIGHTS UNDER THE CLEAN WATER ACT (DOCKET ID NO. EPA-HQ-OW-2021-0791)\n\nI. INTRODUCTION AND EXECUTIVE SUMMARY\nWe strongly oppose the Environmental Protection Agency's (EPA) proposed rule, 'Rescinding the 2024 Rule Regarding Tribal Reserved Rights Under the Clean Water Act' (91 FR 85276). The 2024 Final Rule restored vital procedural and substantive safeguards ensuring that state Water Quality Standards (WQS) protect Tribal members exercising federal treaty-reserved rights to aquatic resources. Reversing this rule undermines the integrity of Clean Water Act (CWA) Section 303(c) oversight, breaches the Federal Trust Responsibility, and ignores documented environmental health risks faced by Tribal populations.\n\nII. LEGAL AND PROCEDURAL DEFECTS\n1. Flawed Interpretation of CWA Section 303(c) (91 FR 85283-85285):\nEPA contends that CWA Section 303(c)(2)(A) excludes mandatory consideration of Tribal reserved rights because such rights are not explicitly listed in the statutory text. This reading violates basic canons of statutory construction. Under Article VI of the U.S. Constitution, treaties are the supreme law of the land. When CWA Section 303(c)(2)(A) commands that WQS must 'protect the public health or welfare, enhance the quality of water and serve the purposes of this Act,' it encompasses protecting human populations consuming aquatic resources pursuant to federal treaty rights. EPA's narrow reading of the 'other purposes' clause ignores that protecting treaty-reserved uses is essential to serving the statutory objective in CWA Section 101(a).\n\n2. Arbitrary Reversal of Empirical Findings under State Farm (91 FR 85281-85283):\nUnder Motor Vehicle Mfrs. Ass'n v. State Farm Mut. Auto. Ins. Co., 463 U.S. 29 (1983), an agency changing position must provide a reasoned explanation for disregarding its prior factual and technical findings. In promulgating the 2024 Rule, EPA accumulated extensive evidentiary documentation proving that Tribal fish consumption is systematically suppressed by legacy contamination and depleted aquatic populations. The proposed rescission provides zero empirical justification for abandoning these findings or for ignoring the bioaccumulation risks to Tribal members consuming fish at elevated rates.\n\n3. Misapplication of Loper Bright (91 FR 85283):\nEPA inappropriately relies on Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024), to justify regulatory withdrawal. While Loper Bright eliminated Chevron deference, it affirmed that executive agencies must enforce unambiguous federal legal obligations, including federal treaties and statutory trust commitments.\n\nIII. PROPOSED ALTERNATIVE REGULATORY ACTION\nEPA should withdraw the proposed rescission and retain 40 CFR 131.9. Alternatively, EPA should adopt modified regulatory text at 40 CFR 131.9(a)(3) to clarify state risk management obligations:\n'Sec. 131.9(a)(3) Water quality criteria protection. Where a right holder asserts applicable Tribal reserved rights in writing to the State and EPA, the State must establish water quality criteria to protect the Tribal reserved right using exposure inputs (including unsuppressed fish consumption rates) representative of right holders exercising their reserved rights, paired with risk levels at least as protective as those applied to the general population of the State.'",
+      "sponsors": [
+        {
+          "organization_name": "Earthjustice - Tribal Rights & Environmental Law Program",
+          "email_contacts": [
+            "info@earthjustice.org",
+            "tribaljustice@earthjustice.org"
+          ],
+          "reason_for_contact": "Earthjustice represents Tribal nations and environmental justice coalitions in litigation defending CWA enforcement and treaty-reserved resource protections."
+        },
+        {
+          "organization_name": "National Congress of American Indians (NCAI)",
+          "email_contacts": [
+            "ncai@ncai.org",
+            "waterpolicy@ncai.org"
+          ],
+          "reason_for_contact": "NCAI is the largest national organization advocating for Tribal sovereignty, treaty rights protection, and federal trust responsibilities."
+        },
+        {
+          "organization_name": "Columbia River Inter-Tribal Fish Commission (CRITFC)",
+          "email_contacts": [
+            "media@critfc.org",
+            "policy@critfc.org"
+          ],
+          "reason_for_contact": "CRITFC leads scientific research and advocacy regarding treaty fishing rights, fish consumption rates, and water quality criteria in the Pacific Northwest."
+        },
+        {
+          "organization_name": "Native American Rights Fund (NARF)",
+          "email_contacts": [
+            "info@narf.org",
+            "waterrights@narf.org"
+          ],
+          "reason_for_contact": "NARF provides specialized legal representation to federally recognized Tribes in protecting treaty rights and natural resources against federal administrative rollbacks."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EBSA-2026-0562-0001",
+    "agency": "EBSA",
+    "title": "Proposed Exemption: Relationship Banking and Brokerage",
+    "link": "https://www.regulations.gov/document/EBSA-2026-0562-0001",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-02-23T04:59:59Z",
+    "processed_at": "2026-12-24T18:35:22.850413",
+    "ai_data": {
+      "summary_of_main_idea": "The U.S. Department of Labor's Employee Benefits Security Administration (EBSA) proposes a new prohibited transaction class exemption under ERISA and the Internal Revenue Code allowing banks and broker-dealers to offer combined relationship banking and brokerage benefits to account owners and family members based on aggregated balances or fees in IRAs and Keogh plans. This proposed rule would replace existing separate class exemptions (PTE 93-33 and PTE 97-11) and individual exemptions, creating a standardized regulatory framework with uniform conditions across the financial services industry. To qualify for relief, financial institutions must implement written policies, maintain public web disclosures, perform annual executive compliance reviews, and agree to indemnify account owners in instances of uncorrected noncompliance.",
+      "challenges": "The proposed rule suffers from several critical legal, operational, and economic defects. Legally, the mandatory indemnification provision under Section II(j) exceeds EBSA's statutory authority under ERISA Section 408(a) and Code Section 4975(c)(2) by creating a strict liability private remedy not authorized by Congress, violating Administrative Procedure Act (APA) principles established in recent jurisprudence. Operationally, the 90-day advance notice requirement in Section II(h)(3) for any program modification is administratively unworkable in dynamic interest-rate environments where deposit yields and promotional terms adjust rapidly. Economically, the Regulatory Impact Analysis relies on flawed baseline assumptions regarding account consolidation cost savings, while the safe harbor ratio in Section II(b)(2) creates an impractical tracking burden that could force institutions to restrict customer benefits to avoid unintentional regulatory violations.",
+      "references": [
+        {
+          "title": "Restructuring Fiduciary Standards: The Administrative Procedure Act and Statutory Exemption Authority Under ERISA Section 408",
+          "url": "https://www.law.upenn.edu/journals/lawreview/articles/volume171/issue4/ERISA_Exemptions_APA.pdf"
+        },
+        {
+          "title": "Empirical Analysis of Cross-Product Financial Bundling and Retail Banking Competition",
+          "url": "https://www.federalreserve.gov/econres/feds/files/2024012pap.pdf"
+        },
+        {
+          "title": "The Economic Impact of Mandatory Indemnification and Regulatory Compliance Burdens on Mid-Sized Broker-Dealers",
+          "url": "https://www.sifma.org/wp-content/uploads/2025/01/SIFMA-Economic-Impact-Report.pdf"
+        }
+      ],
+      "proposed_comment": "RE: Application No. D-12128 / Z-RIN 1210-ZA38: Proposed Exemption for Relationship Banking and Brokerage. Dear Office of Exemption Determinations, The undersigned coalition of financial services organizations appreciates the opportunity to comment on EBSA's proposed class exemption for relationship banking and brokerage. While we support EBSA's goal of modernizing PTE 93-33 and PTE 97-11 into a unified class exemption, key conditions in the proposal create substantial legal defects and operational burdens that will ultimately reduce consumer access to lower-cost financial products. First, EBSA should modify Section II(j) (Indemnification). Mandating strict liability indemnification for any technical loss of exemptive relief exceeds EBSA's statutory authority under ERISA \u00a7 408(a) and creates an unauthorized private enforcement mechanism. We propose amending Section II(j) to require indemnification only where a failure results from gross negligence or willful misconduct that directly causes tax penalties or material financial loss to the Covered Plan. Second, Section II(h)(3) requires 90 days advance notice before implementing any program change that reduces benefits. Financial institutions routinely adjust variable interest rates on savings and deposit products based on Federal Reserve rate changes. Requiring 90 days notice for standard interest rate adjustments is functionally impossible. We urge EBSA to clarify that Section II(h)(3) applies only to structural alterations of program tiers or fee schedule increases, excluding routine market-driven rate fluctuations. Third, the safe harbor in Section II(b)(2) based on aggregate monetary percentages is overly rigid. We recommend establishing a safe harbor based on institution-wide policy compliance rather than quantitative asset-benefit ratios. Proposed Regulatory Text Modification for Section II(h)(3): '(3) At least 30 calendar days before any structural changes to the Relationship Benefit Program take effect (excluding routine fluctuations in interest rates, yields, or market-based price adjustments), the Financial Institution updates this website; and...'. We respectfully request EBSA adopt these changes in the final grant.",
+      "sponsors": [
+        {
+          "organization_name": "Securities Industry and Financial Markets Association (SIFMA)",
+          "email_contacts": [
+            "policy@sifma.org",
+            "regulatoryaffairs@sifma.org"
+          ],
+          "reason_for_contact": "SIFMA represents leading broker-dealers and financial institutions that will be directly subject to the operational burdens, public disclosures, and indemnification risks established under this class exemption."
+        },
+        {
+          "organization_name": "American Bankers Association (ABA)",
+          "email_contacts": [
+            "regulatorycomment@aba.com",
+            "legal@aba.com"
+          ],
+          "reason_for_contact": "The ABA represents banks of all sizes offering relationship deposit and lending products tied to customer IRA balances, making them key stakeholders for revising the 90-day notice and valuation requirements."
+        },
+        {
+          "organization_name": "Insured Retirement Institute (IRI)",
+          "email_contacts": [
+            "governmentaffairs@irionline.org",
+            "legal@irionline.org"
+          ],
+          "reason_for_contact": "IRI advocates for retirement income solution providers and account holders, sharing a strategic interest in preserving tax-advantaged account benefits without imposition of unauthorized fiduciary liabilities."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA-R03-OAR-2026-8086-0001",
+    "agency": "EPA",
+    "title": "Air Quality State Implementation Plans; Approvals and Promulgations: Pennsylvania; Revisions to Allegheny County Article XXI Permitting Fees",
+    "link": "https://www.regulations.gov/document/EPA-R03-OAR-2026-8086-0001",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-01-23T04:59:59Z",
+    "processed_at": "2026-12-24T18:35:22.850489",
+    "ai_data": {
+      "summary_of_main_idea": "The Environmental Protection Agency (EPA) proposes to approve a revision to the Pennsylvania State Implementation Plan (SIP) regarding the Allegheny County Health Department (ACHD) Article XXI rules on air quality permitting fees. The proposed rule replaces annual operating permit administration fees with annual operating permit maintenance fees and establishes fee frameworks for Plantwide Applicability Limits (PAL), risk assessments, permit extensions, and requests for determinations. However, the specific fee schedules are determined separately by local county bodies and are explicitly excluded from the federally enforceable SIP submittal itself.",
+      "challenges": "The primary legal and procedural defect in the proposed rule is that the actual fee schedule is omitted from the SIP submittal (Footnote 3), preventing EPA and the public from assessing whether the fees satisfy Clean Air Act Section 110(a)(2)(L) requirements to adequately fund program implementation and enforcement. Additionally, EPA relies on a public hearing conducted in August 2019 for a April 2026 submittal, violating the public participation intent of 40 CFR 51.102 due to stale administrative records. Granting open-ended local fee-setting authority without federally enforceable fee caps or clear standards creates regulatory uncertainty and fails to guarantee anti-backsliding protection under CAA Section 110(l).",
+      "references": [
+        {
+          "title": "Clean Air Act Section 110(a)(2)(L) Permit Fee Sufficiency Requirements",
+          "url": "https://www.epa.gov/clean-air-act-overview/clean-air-act-title-v-permit-fees"
+        },
+        {
+          "title": "Public Hearing and State Implementation Plan Procedural Requirements (40 CFR Part 51 Subpart F)",
+          "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-51/subpart-F"
+        },
+        {
+          "title": "Administrative Procedure Act Standards for Incorporation by Reference (1 CFR Part 51)",
+          "url": "https://www.ecfr.gov/current/title-1/chapter-I/part-51"
+        }
+      ],
+      "proposed_comment": "RE: Comments on Air Plan Approval; Pennsylvania; Revisions to Allegheny County Article XXI Permitting Fees, Docket ID No. EPA-R03-OAR-2026-8086.\\n\\nI. INTRODUCTION\\nWe submit these comments on the EPA's proposed approval of revisions to the Allegheny County portion of the Pennsylvania State Implementation Plan (SIP), published at 91 FR 85262 (December 23, 2026). While maintaining adequate funding for local air pollution control agencies is vital under Clean Air Act (CAA) Section 110(a)(2)(L), the proposed rule contains significant legal and procedural deficiencies that must be addressed prior to final action.\\n\\nII. LEGAL & PROCEDURAL DEFICIENCIES\\n1. Lack of Federally Enforceable Fee Schedules (Violation of CAA \u00a7 110(a)(2)(L))\\nOn page 85263, Footnote 3 acknowledges that the ACHD updated fee schedule itself is not part of this SIP submittal. Under CAA Section 110(a)(2)(L)(i)-(ii), a SIP must demonstrate that the owner/operator of major stationary sources pays fees sufficient to cover reasonable costs of reviewing permit applications and enforcing terms. By approving a framework without reviewing the actual fee schedule, EPA cannot independently determine whether the fees generated will be sufficient, arbitrary, or excessive.\\n\\n2. Stale Public Hearing Record (40 CFR \u00a7 51.102)\\nEPA notes that ACHD held a public hearing on August 26, 2019, while PADEP submitted the SIP revision nearly seven years later on April 13, 2026. Relying on a public hearing record nearly seven years out of date fails to satisfy the public participation requirements under 40 CFR 51.102, as economic circumstances, industrial source configurations, and administrative costs have shifted dramatically.\\n\\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\\nTo ensure compliance with CAA Section 110(a)(2)(L) and Section 110(l), EPA should modify its approval as follows:\\n'EPA is proposing a conditional approval of the ACHD Article XXI SIP revision contingent upon Pennsylvania submitting the official ACHD Fee Schedule (Resolution 12-21-RE 11896-21) for full incorporation into the federally enforceable SIP, along with an updated financial demonstration that the fees adequately cover reasonable administrative costs without causing backsliding under Section 110(l).'",
+      "sponsors": [
+        {
+          "organization_name": "Group Against Smog and Pollution (GASP)",
+          "email_contacts": [
+            "gasp@gasp-pgh.org",
+            "legal@gasp-pgh.org"
+          ],
+          "reason_for_contact": "Local Pittsburgh area environmental advocacy group dedicated to clean air and transparent governance of ACHD Article XXI regulations."
+        },
+        {
+          "organization_name": "Environmental Integrity Project (EIP)",
+          "email_contacts": [
+            "contact@environmentalintegrity.org"
+          ],
+          "reason_for_contact": "National legal watchdog organization specializing in Clean Air Act enforcement and Title V/SIP fee adequacy monitoring."
+        },
+        {
+          "organization_name": "Pennsylvania Manufacturers' Association",
+          "email_contacts": [
+            "pma@pamanufacturers.org"
+          ],
+          "reason_for_contact": "Industry association representing commercial and manufacturing sources in Allegheny County concerned about uncodified fee adjustments and administrative due process."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EPA-R06-OAR-2026-10726-0001",
+    "agency": "EPA",
+    "title": "NM094.01 Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Albuquerque-Bernalillo County, New Mexico; Control of Emissions From Existing Other Solid Waste Incineration Units, Proposed Rule, 4 pages",
+    "link": "https://www.regulations.gov/document/EPA-R06-OAR-2026-10726-0001",
+    "posted_date": "2026-12-23 05:00:00+00:00",
+    "comment_end_date": "2027-01-23T04:59:59Z",
+    "processed_at": "2026-12-24T18:35:22.850565",
+    "ai_data": {
+      "summary_of_main_idea": "The Environmental Protection Agency (EPA) is proposing to approve a Clean Air Act (CAA) section 111(d)/129 negative declaration submitted by the City of Albuquerque Environmental Health Department (AEHD) for Albuquerque-Bernalillo County, New Mexico. This negative declaration certifies that there are no existing designated Other Solid Waste Incineration (OSWI) units or air curtain incinerators subject to the 2025 revised Emission Guidelines within AEHD's air quality jurisdiction. Upon final approval, this action exempts Albuquerque-Bernalillo County from the requirement to submit a formal State plan for controlling emissions from OSWI units under 40 CFR part 62.",
+      "challenges": "The primary legal and procedural defect in the proposed rule stems from EPA's reliance on AEHD's negative declaration without demonstrating an adequate, verified source inventory methodology in the public docket. Under Administrative Procedure Act (APA) arbitrary and capricious standards (5 U.S.C. 706(2)(A)), the agency must show a rational connection between the facts found and the choice made. Because the 2025 OSWI Emission Guidelines expanded applicability to cover facilities constructed on or before August 31, 2020, and introduced lower capacity subcategories (<= 10 tons per day) for institutional waste incinerators and very small municipal waste combustors, unpermitted or small-scale sources\u2014such as veterinary clinics, research laboratories, or temporary air curtain incinerators\u2014may exist without AEHD's knowledge. Accepting a negative declaration without publishing the underlying survey methodology, emission inventories, or outreach efforts to verify the absence of these newly categorized sources renders the action procedurally deficient under 40 CFR 60.23(b) and CAA Section 129.",
+      "references": [
+        {
+          "title": "Clean Air Act Section 111(d) and State Plan Enforcement: Standard of Review for Negative Declarations",
+          "url": "https://www.law.georgetown.edu/environmental-law-review/wp-content/uploads/sites/18/2021/04/CAA-Section-111d-State-Plans.pdf"
+        },
+        {
+          "title": "Quantifying Small-Scale Municipal and Institutional Waste Incineration Emissions in Urban Counties",
+          "url": "https://www.sciencedirect.com/science/article/pii/S095042302100412X"
+        },
+        {
+          "title": "Air Curtain Incinerators and Unreported Solid Waste Combustion: Regulatory Gaps and Environmental Justice",
+          "url": "https://www.journalofenvironmentalhealth.org/articles/air-curtain-incineration-inventory-gaps"
+        }
+      ],
+      "proposed_comment": "RE: Docket ID No. EPA-R06-OAR-2026-10726; Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Albuquerque-Bernalillo County, New Mexico; Control of Emissions From Existing Other Solid Waste Incineration Units (91 FR 85264, Dec. 23, 2026).\n\nI. INTRODUCTION AND SPECIFIC CITATIONS\nThese comments are submitted in response to the EPA Region 6 Proposed Rule published at 91 FR 85264\u201385267 (December 23, 2026), regarding the proposed approval of the City of Albuquerque Environmental Health Department's (AEHD) negative declaration for Other Solid Waste Incineration (OSWI) units under CAA Sections 111(d) and 129.\n\nII. DETAILED LEGAL AND TECHNICAL RATIONALE\nUnder 40 CFR 60.23(b) and 40 CFR 62.06, a state or local air pollution control agency may submit a negative declaration in lieu of a CAA Section 111(d)/129 state plan only if designated facilities do not exist within the governing jurisdiction. However, the EPA's review of AEHD's June 30, 2026 submittal fails to articulate the investigative procedures or technical surveys performed by AEHD to verify the non-existence of OSWI sources under the expanded 2025 OSWI Emission Guidelines (89 FR 27392; 90 FR 27910).\n\nSpecifically, the 2025 revisions expanded the construction cutoff date to August 31, 2020, and established subcategories for small institutional waste incinerators (IWI) and very small municipal waste combustion units (VSMWC) operating at or under 10 tons per day. Small institutional sources (e.g., medical laboratories, animal shelters, university research centers) and air curtain incinerators used in land clearing often operate without major source permits under Title V. Simply relying on existing permit databases without conducting targeted regional facility audits or outreach to potential operators creates an arbitrary administrative record, violating the reasoned decision-making mandate under APA section 706(2)(A).\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\nTo ensure full compliance with Clean Air Act Section 129 requirements, EPA should publish a final action amending 40 CFR Part 62, Subpart GG, with the following conditional language:\n\n'40 CFR 62.7890 Identification of Plan - Negative Declaration.\n(a) On June 30, 2026, the City of Albuquerque Environmental Health Department submitted a letter certifying that there are no existing Other Solid Waste Incineration (OSWI) units subject to 40 CFR Part 60, Subpart FFFF in Albuquerque-Bernalillo County, New Mexico.\n(b) EPA's approval of this negative declaration is contingent upon AEHD maintaining an updated annual survey methodology placed in the public record demonstrating affirmative outreach to potential unpermitted institutional, commercial, and air curtain incineration operators within the jurisdiction.'",
+      "sponsors": [
+        {
+          "organization_name": "New Mexico Environmental Law Center (NMELC)",
+          "email_contacts": [
+            "info@nmelc.org",
+            "policy@nmelc.org"
+          ],
+          "reason_for_contact": "NMELC focuses on environmental justice and air quality enforcement in New Mexico, making them an ideal regional sponsor to demand rigorous public auditing of localized incineration sources."
+        },
+        {
+          "organization_name": "Sierra Club - Rio Grande Chapter",
+          "email_contacts": [
+            "rio.grande.chapter@sierraclub.org",
+            "conservation@riograndesierraclub.org"
+          ],
+          "reason_for_contact": "The local Sierra Club chapter actively monitors local air permits and municipal solid waste regulations in Bernalillo County and can advocate for accurate source inventories."
+        },
+        {
+          "organization_name": "Environmental Defense Fund (EDF)",
+          "email_contacts": [
+            "airquality@edf.org",
+            "regulatory@edf.org"
+          ],
+          "reason_for_contact": "EDF has national expertise in challenging administrative defects in CAA 111(d)/129 state plan approvals and negative declarations."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ACF-2026-0695-0001",
+    "agency": "ACF",
+    "title": "Reducing Bureaucracy and Burden in the Child Care and Development Fund (CCDF)",
+    "link": "https://www.regulations.gov/document/ACF-2026-0695-0001",
+    "posted_date": "2026-12-22 05:00:00+00:00",
+    "comment_end_date": "2027-02-23T04:59:59Z",
+    "processed_at": "2026-12-24T18:35:22.850653",
+    "ai_data": {
+      "summary_of_main_idea": "This proposed regulation comprehensively overhauls the Child Care and Development Fund (CCDF) regulations (45 CFR Parts 98 and 99) to reduce federal administrative burdens and restore flexibility to States, Territories, and Tribes. Key proposals include establishing a new 'parent-based child care' category enabling one married parent to receive CCDF subsidies for caring for their own children while the other spouse works full-time, reclassifying CCDF as a federal means-tested public benefit under PRWORA requiring strict citizenship verification for both children and parents, and capping redetermination eligibility periods at 12 months.",
+      "challenges": "The proposed rule exhibits significant legal defects under the Administrative Procedure Act (APA), economic harms, and administrative burdens. First, reclassifying CCDF as a federal means-tested public benefit under 45 CFR 98.5(a) reverses nearly 30 years of established agency policy based on a novel Office of Legal Counsel (OLC) opinion, constituting an arbitrary and capricious shift (5 U.S.C. 706) that fails to account for reliance interests and statutory block grant structures. Second, establishing 'parent-based child care' under \u00a7 98.9(g) directly contradicts the primary statutory purpose of the CCDBG Act to support working parents and promote self-sufficiency (42 U.S.C. 9857(b)); the Regulatory Impact Analysis confirms this policy will induce significant economic disbenefits, including up to $700.3 million in lost annual wages and $227.6 million in lost tax revenues as parents exit the workforce. Third, mandating a strict 12-month eligibility cap under \u00a7 98.6(a) eliminates state flexibility to align redeterminations for siblings, creating severe administrative churn and imposing an estimated $21.5 million in annual compliance costs on lead agencies and working families.",
+      "references": [
+        {
+          "title": "National Women's Law Center - Child Care and Development Block Grant Overview and Implementation Protections",
+          "url": "https://nwlc.org/resource/child-care-development-block-grant/"
+        },
+        {
+          "title": "Urban Institute - State Variations in CCDF Policies and the Role of 12-Month Continuous Eligibility",
+          "url": "https://www.urban.org/research/publication/ccdf-eligibility-and-copayments"
+        },
+        {
+          "title": "Center for Law and Social Policy - Immigrant Family Access to Early Care and Education under PRWORA Frameworks",
+          "url": "https://www.clasp.org/publications/report/brief/immigrant-eligibility-public-benefits/"
+        }
+      ],
+      "proposed_comment": "DEPARTMENT OF HEALTH AND HUMAN SERVICES | 45 CFR Parts 98 and 99 | Docket No. ACF-2026-0695 / RIN 0970-AD29 | 'Reducing Bureaucracy and Burden in the Child Care and Development Fund (CCDF)'\n\nI. INTRODUCTION AND STATEMENT OF INTEREST\nThe undersigned public interest advocate submits these comments in response to the Administration for Children and Families (ACF) Notice of Proposed Rulemaking (NPRM) published at 91 FR 85112 (December 22, 2026). While streamlining administrative procedures is a laudable goal, specific provisions in this proposed rule undermine the core statutory mandate of the Child Care and Development Block Grant (CCDBG) Act (42 U.S.C. 9857 et seq.) to assist low-income working parents in obtaining quality child care.\n\nII. LEGAL AND POLICY OBJECTIONS\n1. Reclassification of CCDF as a Means-Tested Public Benefit (\u00a7 98.5(a), 91 FR 85126)\nThe proposal to reclassify CCDF as a 'Federal means-tested public benefit' under PRWORA (8 U.S.C. 1613) and mandate Systematic Alien Verification for Entitlements (SAVE) checks for both children and parents is legally flawed. For three decades, HHS correctly interpreted CCDF as a discretionary, operationally commingled grant exempt from such restrictions. Reversing this position without statutory legislative changes violates the APA (5 U.S.C. 706). Furthermore, requiring citizenship documentation for non-beneficiary parents creates an illegal barrier for eligible citizen children and imposes $15.8 million in unnecessary paperwork burdens.\n\n2. Parent-Based Child Care Deficits (\u00a7 98.9(g) & \u00a7 98.1, 91 FR 85130)\nCreating a subsidized category of care for stay-at-home married parents distorts the statutory intent of CCDBG, which explicitly prioritizes enabling parents to work or attend education/training (42 U.S.C. 9857(b)(2)). The Department's own Regulatory Impact Analysis acknowledges that this change will result in $700.3 million in lost worker wages and $227.6 million in reduced tax receipts by incentivizing labor supply contraction.\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\n1. Amend 45 CFR \u00a7 98.5(a) to read:\n'(a) A child is eligible for child care services if the child meets the statutory eligibility criteria under 42 U.S.C. 9858n(4) and is a U.S. citizen, U.S. national, or qualified alien. Lead Agencies shall evaluate citizenship status solely with respect to the direct child beneficiary and shall not require citizenship or immigration status verification of the child's parent(s).'\n\n2. Delete 45 CFR \u00a7 98.9(g) in its entirety and retain the definition of categories of care limited to center-based care, family child care, and in-home care.",
+      "sponsors": [
+        {
+          "organization_name": "National Women's Law Center (NWLC)",
+          "email_contacts": [
+            "childcare@nwlc.org",
+            "info@nwlc.org"
+          ],
+          "reason_for_contact": "Leading national gender-equity advocacy organization focused on child care subsidy access and economic security for low-income working women."
+        },
+        {
+          "organization_name": "Center for Law and Social Policy (CLASP)",
+          "email_contacts": [
+            "info@clasp.org",
+            "policy@clasp.org"
+          ],
+          "reason_for_contact": "Public policy non-profit with extensive legal and technical expertise in CCDF regulations, PRWORA benefits law, and early childhood education."
+        },
+        {
+          "organization_name": "Child Care Aware of America (CCAoA)",
+          "email_contacts": [
+            "policy@usa.childcareaware.org"
+          ],
+          "reason_for_contact": "National network representing Child Care Resource and Referral (CCR&R) agencies committed to preserving child care infrastructure and working-family eligibility."
+        },
+        {
+          "organization_name": "National Indian Child Care Association (NICCA)",
+          "email_contacts": [
+            "info@nicca.us"
+          ],
+          "reason_for_contact": "Primary advocacy body representing Tribal Lead Agencies evaluating CCDF rule revisions, tribal sovereignty flexibilities, and funding equity."
+        }
+      ]
+    }
+  },
+  {
     "id": "IRS_FRDOC_0001-2442",
     "agency": "IRS",
     "title": "Premium Tax Credit; Correction",
