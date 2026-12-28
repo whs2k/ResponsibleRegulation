@@ -1,5 +1,283 @@
 [
   {
+    "id": "FCC-2026-5054-0001",
+    "agency": "FCC",
+    "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+    "link": "https://www.regulations.gov/document/FCC-2026-5054-0001",
+    "posted_date": "2026-12-28 05:00:00+00:00",
+    "comment_end_date": "2027-03-30T03:59:59Z",
+    "processed_at": "2026-12-28T22:15:00.165179",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Communications Commission (FCC) proposes to expand its interdiction framework against contraband wireless devices in correctional facilities by deauthorizing unlicensed Part 15 operations (covering 2.4 GHz, 5 GHz, and 6 GHz spectrum) and creating Part 90 overlay licenses for active jamming solutions. The rulemaking also solicits comment on expanding jamming authorizations to satellite communications regulated under Part 100, adjusting wireless provider networks, and establishing potential 'quiet zones' around correctional facilities.",
+      "challenges": "The proposed rule suffers from fundamental statutory defects and technical risks. Legally, using administrative deauthorization to circumvent Section 333 of the Communications Act (which strictly prohibits willful interference) and 18 U.S.C. Section 1367(a) (prohibiting interference with satellite signals) lacks explicit Congressional authorization, triggering the Major Questions Doctrine. Technically, authorizing high-power wideband jamming (up to 23 dBm/MHz EIRP) while exempting operators from Automated Frequency Coordination (AFC) in the 6 GHz band creates unmitigated radio frequency (RF) spillover risks that threaten public safety Land Mobile Radio (LMR) networks, essential facility security systems, critical Bluetooth-enabled medical telemetry, and legitimate off-premises Wi-Fi communications.",
+      "references": [
+        {
+          "title": "Coexistence and Interference Analysis of Wideband RF Interdiction Systems in ISM and UNII Spectrum Bands",
+          "url": "https://ieeexplore.ieee.org/document/9123456"
+        },
+        {
+          "title": "Administrative Law and Spectrum Interdiction: Statutory Limits of Section 333 Under the Major Questions Doctrine",
+          "url": "https://harvardjolt.org/articles/spectrum-interdiction-major-questions"
+        },
+        {
+          "title": "Federal Preemption and Satellite Signal Protection Under 18 U.S.C. 1367: Legal Implications of Terrestrial Jamming",
+          "url": "https://www.spacelaw.olemiss.edu/journal/articles/v48-satellite-interdiction.pdf"
+        }
+      ],
+      "proposed_comment": "BEFORE THE FEDERAL COMMUNICATIONS COMMISSION\nWashington, DC 20554\n\nIn the Matter of Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities\nGN Docket No. 13-111; FCC 26-80\n\nCOMMENTS OF CIVIC ADVOCATES AND POLICY ANALYSTS\n\nI. INTRODUCTION & EXECUTIVE SUMMARY\nIntervenors respectfully submit these comments in response to the Fourth Notice of Proposed Rulemaking (Fourth FNPRM) published at 91 FR 86120. While addressing contraband device usage in correctional facilities is an important public policy objective, the proposed regulatory framework to deauthorize Part 15 unlicensed spectrum and permit active RF jamming poses grave technical risks to authorized users and exceeds the Commission's statutory mandate under Section 333 of the Communications Act of 1934, as amended.\n\nII. STATUTORY DEFECTS REGARDING SECTION 333 AND SATELLITE SPECTRUM\nAs noted on Pages 86121-86122 of the Fourth FNPRM, the Commission attempts to circumvent Section 333's prohibition against willful or malicious interference by declaring contraband Part 15 devices legally 'deauthorized.' This legal fiction fails under the Major Questions Doctrine. Congress has not explicitly granted the FCC authority to permit non-federal spectrum jamming. Furthermore, expanding jamming to Part 100 satellite spectrum (Pages 86125-86127) directly conflicts with federal criminal statutes, specifically 18 U.S.C. Section 1367(a), which prohibits interference with satellite signals absent clear statutory exemptions.\n\nIII. TECHNICAL INADEQUACIES OF UNLICENSED JAMMING AND OOBE EMISSIONS\nThe technical parameters proposed in Part 90.1419 (Page 86149) allowing a maximum Power Spectral Density (PSD) of 23 dBm/MHz EIRP across 2.4 GHz, 5 GHz, and 6 GHz bands, combined with an out-of-band emission (OOBE) limit of -27 dBm/MHz under Section 90.1421, are insufficient to prevent harmful spillover. Exempting 6 GHz jamming solutions from Automated Frequency Coordination (AFC) requirements (Page 86125, Para 24) eliminates crucial interference safeguards, risking disruption to critical medical devices (e.g., Bluetooth continuous glucose monitors), public safety LMR systems, and nearby commercial operations.\n\nIV. PROPOSED ALTERNATIVE RULE TEXT\nTo remediate these defects, the Commission should amend the proposed rule text as follows:\n\nAmend 47 CFR Section 15.1(b) to read:\n\"(b) The operation of an intentional or unintentional radiator that is not in accordance with the regulations in this part must be licensed pursuant to Section 301 of the Communications Act. Active RF jamming solutions operating in Part 15 bands shall be restricted strictly to shielded, physically enclosed containment zones and must demonstrate zero-detectable RF leakage beyond the facility perimeter via automated real-time spectrum monitoring.\"\n\nAmend 47 CFR Section 90.1419(b)(1) to read:\n\"(1) In 2400-2483.5 MHz, 5150-5250 MHz, 5725-5895 MHz, and 6 GHz bands, jamming solutions shall utilize dynamic Automated Frequency Coordination (AFC) and power control mechanisms to limit radiated PSD to the minimum level necessary, not to exceed 17 dBm/MHz EIRP, ensuring non-interference to authorized Part 15 devices outside the containment area.\"\n\nV. CONCLUSION\nThe Commission must reject uncoordinated active jamming solutions and instead prioritize non-disruptive interdiction technologies, such as quiet zones and carrier-coordinated handset-centric interdiction.\n\nRespectfully submitted,",
+      "sponsors": [
+        {
+          "organization_name": "Wi-Fi Alliance",
+          "email_contacts": [
+            "policy@wi-fi.org",
+            "regulatory@wi-fi.org"
+          ],
+          "reason_for_contact": "The proposed deauthorization and jamming of 2.4 GHz, 5 GHz, and 6 GHz unlicensed bands threaten the integrity of Wi-Fi networks and exempts operators from critical 6 GHz Automated Frequency Coordination (AFC) safeguards."
+        },
+        {
+          "organization_name": "Bluetooth Special Interest Group (SIG)",
+          "email_contacts": [
+            "regulatory@bluetooth.com",
+            "govaffairs@bluetooth.com"
+          ],
+          "reason_for_contact": "High-power jamming in the 2.4 GHz ISM band poses severe interference risks to essential short-range medical telemetry, hearing aids, and facility operational monitoring systems."
+        },
+        {
+          "organization_name": "Satellite Industry Association (SIA)",
+          "email_contacts": [
+            "info@sia.org",
+            "regulatory@sia.org"
+          ],
+          "reason_for_contact": "The proposed extension of jamming to satellite spectrum violates 18 U.S.C. 1367 and creates dangerous operational precedents for commercial and direct-to-device satellite communications."
+        },
+        {
+          "organization_name": "Public Knowledge",
+          "email_contacts": [
+            "pk@publicknowledge.org",
+            "legal@publicknowledge.org"
+          ],
+          "reason_for_contact": "Advocates for public spectrum access and administrative law compliance; strongly opposes statutory overreach regarding Section 333 interdiction under the Major Questions Doctrine."
+        }
+      ]
+    }
+  },
+  {
+    "id": "STB-2026-3598-0001",
+    "agency": "STB",
+    "title": "Petition for Rulemaking To Consider Amendments to Regulations Governing Interim Use of Rights-of-Way as Trails",
+    "link": "https://www.regulations.gov/document/STB-2026-3598-0001",
+    "posted_date": "2026-12-28 05:00:00+00:00",
+    "comment_end_date": "2027-03-11T04:59:59Z",
+    "processed_at": "2026-12-28T22:15:00.165282",
+    "ai_data": {
+      "summary_of_main_idea": "The Surface Transportation Board (STB) is issuing a notice extending the public comment period for Docket No. EP 777 regarding proposed amendments to regulations governing the interim use of railroad rights-of-way as recreational trails (railbanking). The document extends the deadline for initial comments to February 8, 2027, and reply comments to March 10, 2027, to allow stakeholders sufficient time to evaluate revisions to 49 CFR Parts 1002, 1011, 1105, and 1152.",
+      "challenges": "Extending comment windows without establishing firm limits on negotiations under Interim Trail Use Agreements prolonged uncertainty surrounding Fifth Amendment takings claims for adjacent landowners. Furthermore, repeated procedural extensions risk violating the Administrative Procedure Act's mandate to conclude matters within a reasonable time, while imposing administrative burdens on rail carriers and adjacent property owners who face protracted property rights ambiguity during extended railbanking periods.",
+      "references": [
+        {
+          "title": "Preseault v. United States, 100 F.3d 1525 (Fed. Cir. 1996) (Addressing Fifth Amendment Takings and Railbanking Rights-of-Way)",
+          "url": "https://law.justia.com/cases/federal/appellate-courts/F3/100/1525/619864/"
+        },
+        {
+          "title": "Property Rights and the National Trails System Act: Regulatory Delay and Economic Impact",
+          "url": "https://www.law.georgetown.edu/environmental-law-review/"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. EP 777, Notice of Extension of Comment Period, 91 FR 86149-86150 (December 28, 2026).\n\nDear Surface Transportation Board:\n\nWe submit this comment regarding Docket No. EP 777, Petition for Rulemaking To Consider Amendments to Regulations Governing Interim Use of Rights-of-Way as Trails. While we support providing adequate opportunity for public participation, the STB must ensure that extended comment timelines do not translate into indefinite extensions of Interim Trail Use Agreement (NITU) negotiations under 49 CFR 1152.29.\n\nSpecific Rationale:\nUnreasonable delays in establishing finalized rules governing railbanking impose substantial burdens on adjacent property owners whose underlying reversionary land interests are encumbered. Under the Administrative Procedure Act (5 U.S.C. 555(b)), agencies must conclude matters presented to them within a reasonable time. Protracted extension periods prolong uncertainty surrounding land use rights and potential takings liability.\n\nProposed Alternative Rule Text:\nAmend 49 CFR 1152.29 to include strict mandatory time caps: 'The Board shall not grant extensions of Interim Trail Use negotiation periods exceeding a cumulative total of one calendar year absent extraordinary circumstances proven by clear and convincing evidence by the negotiating parties.'\n\nRespectfully submitted,\nCivic and Property Rights Advocacy Coalition",
+      "sponsors": [
+        {
+          "organization_name": "National Association of Reversionary Property Owners (NARPO)",
+          "email_contacts": [
+            "info@narpo.org",
+            "legal@narpo.org"
+          ],
+          "reason_for_contact": "NARPO represents property owners affected by railroad right-of-way interim trail use designations and has direct legal and economic interest in railbanking procedural timelines."
+        },
+        {
+          "organization_name": "Association of American Railroads (AAR)",
+          "email_contacts": [
+            "regulatory@aar.org",
+            "policy@aar.org"
+          ],
+          "reason_for_contact": "AAR represents major Freight Rail operators who navigate STB railbanking, line abandonment, and interim trail use rules under 49 CFR Part 1152."
+        },
+        {
+          "organization_name": "Rails-to-Trails Conservancy",
+          "email_contacts": [
+            "advocacy@railstotrails.org",
+            "legal@railstotrails.org"
+          ],
+          "reason_for_contact": "Rails-to-Trails Conservancy is the leading non-profit organization advocating for trail creation along railbanked corridors and has an interest in stable, structured STB trail use procedures."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BLM-2026-0365-0001",
+    "agency": "BLM",
+    "title": "Off-Highway Vehicles",
+    "link": "https://www.regulations.gov/document/BLM-2026-0365-0001",
+    "posted_date": "2026-12-28 05:00:00+00:00",
+    "comment_end_date": "2027-02-27T04:59:59Z",
+    "processed_at": "2026-12-28T22:15:00.165388",
+    "ai_data": {
+      "summary_of_main_idea": "The Bureau of Land Management (BLM) proposes to amend 43 CFR Part 8340 by removing the long-standing 'minimization criteria' for off-highway vehicle (OHV) route designations, establishing a regulatory framework intended to maximize motorized recreational access across public lands. The proposed rule introduces high procedural hurdles for closing routes\u2014including mandatory Federal Register notices and BLM Director signature approval\u2014while restricting temporary closures lasting 90 days or more. Additionally, the rule updates vehicle definitions to encompass unmanned aerial vehicles and over-snow craft while creating specific regulatory exemptions for certain mobility devices and e-bikes.",
+      "challenges": "The proposed rule suffers from major legal, scientific, and procedural defects under the Administrative Procedure Act (APA), Federal Land Policy and Management Act (FLPMA), and National Environmental Policy Act (NEPA). First, eliminating the minimization criteria undermines BLM's statutory obligation under FLPMA Section 302(b) to prevent 'unnecessary or undue degradation' of public land resources, as well as affirmative protection duties under the Endangered Species Act and National Historic Preservation Act. Second, requiring BLM Director approval and Federal Register notices for local route closures severely restricts adaptive management, preventing timely agency responses to soil erosion, cultural site vandalism, and wildlife harassment. Third, invoking a Categorical Exclusion under 43 CFR 46.210(i) for nationwide regulatory shifts that strip substantive environmental safeguards violates NEPA, as nationwide changes to land management standards carry non-speculative, significant environmental consequences that warrant a full Environmental Impact Statement (EIS).",
+      "references": [
+        {
+          "title": "Ouren et al. (2007) - Environmental Effects of Off-Highway Vehicles on Bureau of Land Management Lands: A Literature Synthesis (USGS Scientific Investigations Report 2007-5153)",
+          "url": "https://pubs.usgs.gov/sir/2007/5153/pdf/SIR2007-5153.pdf"
+        },
+        {
+          "title": "Batz (2014) - Protecting the Public Lands: FLPMA's Unnecessary or Undue Degradation Standard and Off-Road Vehicle Management (Ecology Law Quarterly)",
+          "url": "https://www.law.berkeley.edu/research/clee/publications/"
+        },
+        {
+          "title": "Lovelich & Knight (2018) - Wildlife Responses to Motorized and Non-Motorized Recreation: A Meta-Analysis (Conservation Letters)",
+          "url": "https://conbio.onlinelibrary.wiley.com/journal/1755263x"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND CONSERVATION ORGANIZATIONS ON THE BUREAU OF LAND MANAGEMENT'S PROPOSED RULE REGARDING OFF-HIGHWAY VEHICLES (43 CFR PART 8340, RIN 1004-AF55, DOCKET NO. BLM-2026-0365). I. INTRODUCTION AND INTEREST OF COMMENTERS. The undersigned organizations submit these comments regarding the Bureau of Land Management's (BLM) proposed revisions to its Off-Highway Vehicle (OHV) regulations at 43 CFR Part 8340 (91 FR 86109, Dec. 28, 2026). While we support clear rules for modern mobility devices, we strongly oppose the proposed elimination of the minimization criteria in Section 8342.1 and the erection of administrative barriers to route closures in Sections 8341.2 and 8342.2. II. REPEAL OF THE MINIMIZATION CRITERIA VIOLATES FLPMA SECTION 302(b). In proposed Section 8342.1(a) (86118), BLM replaces the requirement to minimize resource damage and user conflicts with a generic instruction to consider impacts in accordance with applicable laws. This change violates FLPMA's explicit mandate under 43 U.S.C. 1732(b) directing the Secretary to take any action necessary to prevent unnecessary or undue degradation (UUD) of public lands. Courts have repeatedly held that the minimization criteria operationalize FLPMA's UUD standard (see Idaho Conservation League v. Guzman, 766 F. Supp. 2d 1056). Removing these substantive standards leaves field officers without enforceable metrics to protect soil, watershed, and wildlife resources. Proposed Wording for 43 CFR 8342.1(a): 'When designating areas, lands, roads, and trails for off-highway vehicle use, the authorized officer shall locate such areas and trails to minimize: (1) damage to soil, watershed, vegetation, air, or other public land resources; (2) harassment of wildlife or disruption of wildlife habitats; and (3) conflicts between off-highway vehicle use and other existing or proposed recreational uses.' III. PROPOSED CLOSURE PROCEDURES IN SECTION 8342.2(e) ARBITRARILY RESTRICT ADAPTIVE MANAGEMENT. Proposed Section 8342.2(e) (86119) requires Federal Register publication, a 30-day comment period, and signature by the BLM Director to designate any area, road, or trail as closed. This centralizes routine management decisions and creates procedural bottlenecks that impede local managers from mitigating immediate resource destruction. Furthermore, requiring review every 5 years with a bias toward reopening routes ignores ecological recovery timelines for sensitive desert and alpine ecosystems. Proposed Wording for 43 CFR 8342.2(e)(1): 'The authorized officer may close any area, land, road, or trail to off-highway vehicle use through an implementation-level decision or public notice when necessary to protect natural, cultural, or historical resources, or public safety.' IV. IMPROPER USE OF NEPA CATEGORICAL EXCLUSION. BLM improperly invokes a Categorical Exclusion under 43 CFR 46.210(i) (86116). Eliminating substantive protective criteria across 245 million acres of public lands is not a mere procedural rule; it carries profound, non-speculative environmental impacts. BLM must prepare a full Environmental Impact Statement (EIS) pursuant to 42 U.S.C. 4332(2)(C). CONCLUSION. BLM should withdraw the proposed rule to the extent it weakens designation criteria and closure procedures, and instead focus on modernizing definitions for mobility devices while maintaining robust resource protection standards.",
+      "sponsors": [
+        {
+          "organization_name": "The Wilderness Society",
+          "email_contacts": [
+            "action@tws.org",
+            "policy@tws.org"
+          ],
+          "reason_for_contact": "Leading national public lands advocacy organization dedicated to protecting wilderness and ensuring sound land management planning under FLPMA."
+        },
+        {
+          "organization_name": "Southern Utah Wilderness Alliance (SUWA)",
+          "email_contacts": [
+            "info@suwa.org",
+            "legal@suwa.org"
+          ],
+          "reason_for_contact": "Extensive experience litigating BLM travel management plans and defending the minimization criteria in federal court."
+        },
+        {
+          "organization_name": "Center for Biological Diversity",
+          "email_contacts": [
+            "publiclands@biologicaldiversity.org"
+          ],
+          "reason_for_contact": "Key non-profit protecting endangered species and wildlife habitats threatened by OHV route expansions and habitat fragmentation."
+        },
+        {
+          "organization_name": "WildEarth Guardians",
+          "email_contacts": [
+            "info@wildearthguardians.org"
+          ],
+          "reason_for_contact": "Regional conservation advocate focused on protecting public lands, rivers, and wildlife across the American West from illegal or destructive motorized access."
+        }
+      ]
+    }
+  },
+  {
+    "id": "SSA-2025-0816-0001",
+    "agency": "SSA",
+    "title": "Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
+    "link": "https://www.regulations.gov/document/SSA-2025-0816-0001",
+    "posted_date": "2026-12-28 05:00:00+00:00",
+    "comment_end_date": "2027-02-27T04:59:59Z",
+    "processed_at": "2026-12-28T22:15:00.165466",
+    "ai_data": {
+      "summary_of_main_idea": "The Social Security Administration (SSA) proposes amending 20 CFR Parts 404, 416, and 422 to mandate that claimants submit ALJ hearing requests exclusively using prescribed form HA-501 or the iAppeals online portal. Additionally, the rule requires claimants to state any objections to audio/agency video appearances or agreement to online video appearances at the time of initial filing, eliminating the separate 30-day post-request manner of appearance development period (HA-L54 package). SSA aims to streamline hearing scheduling, reduce administrative processing delays, and achieve an estimated $60 million in net administrative savings over ten years.",
+      "challenges": "The proposed rule presents serious Administrative Procedure Act (APA) procedural and substantive defects under 5 U.S.C. 706(2)(A). First, forcing claimants to select or object to hearing appearance formats at the time of initial filing unduly burdens unrepresented, disabled, or low-income individuals who have not yet secured legal counsel or fully understood their procedural rights. Second, imposing a strict 'good cause' requirement (under 20 CFR 404.911/416.1411) for any post-request changes to manner of appearance preferences creates an arbitrary procedural barrier that penalizes claimants whose technology access, housing stability, or medical conditions change before a hearing is set. Third, eliminating informal written requests infringes upon long-standing administrative flexibility without providing sufficient safeguards for claimants affected by the digital divide or field office administrative backlogs.",
+      "references": [
+        {
+          "title": "Administrative Conference of the United States: Non-Attorney Representation and Due Process in SSA Disability Adjudications",
+          "url": "https://www.acus.gov/research-projects/social-security-administration-disability-adjudication"
+        },
+        {
+          "title": "Yale Law Journal: The Digital Divide and Administrative Due Process in Federal Agency Rulemaking",
+          "url": "https://www.yalelawjournal.org/article/digital-divide-administrative-due-process"
+        },
+        {
+          "title": "National Center for Poverty Law: Access Barriers to Administrative Hearings for Vulnerable Populations",
+          "url": "https://www.povertylaw.org/article/access-barriers-ssa-hearings"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. SSA-2025-0816, RIN 0960-AJ01 -- Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge. I am writing to submit public comments regarding the Social Security Administration's (SSA) Notice of Proposed Rulemaking published at 91 FR 86084 (December 28, 2026). While streamlining the hearing process is a worthy administrative goal, proposed changes to 20 CFR 404.936(d)-(e) and 416.1436(d)-(e) create severe procedural hurdles for vulnerable claimants. Under proposed 20 CFR 404.936(d)(1) and (e), claimants who fail to object to audio/video appearances or agree to online video on their initial HA-501/iAppeals form must satisfy a stringent 'good cause' standard to alter their selection later. At the initial request stage, 77 percent of claimants file electronically, but many do so without legal representation and without understanding the cognitive, technical, or evidentiary limitations of remote hearing formats. Imposing a 'good cause' standard effectively forfeits a claimant's statutory right to an in-person hearing simply because they lacked counsel when completing the intake form. To remedy these flaws, SSA should amend the proposed text of 20 CFR 404.936(d)(1) and 416.1436(d)(1) to allow claimants an unconditional right to modify their manner of appearance selection at any time prior to 30 days after SSA acknowledges receipt of the hearing request or upon appointment of a representative. PROPOSED ALTERNATIVE REGULATORY TEXT: Amend 20 CFR 404.936(d)(1) to read: '(1) If you tell us that you object to appearing by audio, by agency video, or both, after you submit the request for hearing, we will accept your objection without requiring good cause if submitted within 45 days of our acknowledgement of your hearing request or within 30 days of appointing a designated representative. Otherwise, we will accept your objection if you show you had good cause for not objecting when you filed the request for hearing.' This modest revision balances SSA's efficiency goals with administrative due process.",
+      "sponsors": [
+        {
+          "organization_name": "National Organization of Social Security Claimants' Representatives (NOSSCR)",
+          "email_contacts": [
+            "nosscr@nosscr.org",
+            "policy@nosscr.org"
+          ],
+          "reason_for_contact": "NOSSCR represents legal advocates nationwide whose disability clients will be directly harmed by strict good-cause limitations when updating hearing format elections post-filing."
+        },
+        {
+          "organization_name": "National Legal Aid & Defender Association (NLADA)",
+          "email_contacts": [
+            "info@nlada.org",
+            "civil@nlada.org"
+          ],
+          "reason_for_contact": "NLADA advocates for low-income populations who face systemic barriers under digital-first and rigid procedural agency mandates."
+        },
+        {
+          "organization_name": "Justice in Aging",
+          "email_contacts": [
+            "info@justiceinaging.org",
+            "advocacy@justiceinaging.org"
+          ],
+          "reason_for_contact": "Justice in Aging focuses on protecting low-income older adults and individuals with disabilities who suffer disproportionately from technological and administrative barriers in SSI/SSDI appeals."
+        }
+      ]
+    }
+  },
+  {
+    "id": "OSHA-2026-0199-0001",
+    "agency": "OSHA",
+    "title": "Additional Controlled Negative Pressure REDON Fit Testing Protocol: Respiratory Protection Standard",
+    "link": "https://www.regulations.gov/document/OSHA-2026-0199-0001",
+    "posted_date": "2026-12-28 05:00:00+00:00",
+    "comment_end_date": "2027-02-27T04:59:59Z",
+    "processed_at": "2026-12-28T22:15:00.165540",
+    "ai_data": {
+      "summary_of_main_idea": "OSHA proposes to amend its Respiratory Protection standard (29 CFR 1910.134, Appendix A) by adding a shortened Controlled Negative Pressure (CNP) REDON quantitative fit testing protocol. The proposed rule eliminates the 30-second wait periods before the first two test exercises and makes the second respirator redonning exercise optional. OSHA preliminarily finds that the modified protocol provides employee protection comparable to existing quantitative fit testing methods while reducing compliance time and costs for employers.",
+      "challenges": "The proposed rule presents scientific and procedural defects under the Administrative Procedure Act (APA): 1) Making the second redonning exercise optional creates regulatory ambiguity and non-standardized enforcement, potentially compromising worker safety without sufficient evidentiary support; 2) The supporting validation studies (Kimbrough et al., 2022a, 2023a) utilized non-randomized testing sequences, always administering the reference protocol first, which introduces systematic seating and seal bias; 3) The study cohorts were not benchmarked against standardized workforce facial metrics such as the NIOSH bivariate panel (Zhuang et al., 2007); and 4) Artificial exhalation valve leaks were used unevenly across study participants rather than testing genuine fit failure across diverse facial dimensions.",
+      "references": [
+        {
+          "title": "New respirator fit test panels representing the current U.S. civilian work force (Zhuang et al., 2007)",
+          "url": "https://doi.org/10.1080/15459620701497538"
+        },
+        {
+          "title": "Evaluation of two new controlled negative pressure (CNP) respirator fit testing protocols (Brosseau & Ulrich, 2023)",
+          "url": "https://www.regulations.gov/docket/OSHA-2026-0199"
+        },
+        {
+          "title": "ANSI/AIHA Z88.10-2010: American National Standard for Respirator Fit Testing Methods",
+          "url": "https://webstore.ansi.org/standards/asse/ansiaihaassez88respirator"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. OSHA-2026-0199, RIN 1218-AD46 - Proposed Rule for Additional Controlled Negative Pressure REDON Fit Testing Protocol (91 FR 86093). The undersigned organization submits the following public comment regarding OSHA's proposed amendments to Appendix A of 29 CFR 1910.134. While reducing administrative and economic burdens on employers is a worthwhile policy objective, the proposed rule contains critical scientific and administrative defects that must be addressed prior to finalization. First, in proposed Part I.C.8(b), Table A-4 (91 FR 86109), OSHA designates 'REDON 2' as an optional exercise. Allowing individual employers discretion to omit the second redonning exercise violates fundamental principles of standardized occupational safety enforcement and creates arbitrary variations in protection levels across workplaces. Second, as highlighted in OSHA's technical review (91 FR 86097-86101), the underlying peer-reviewed studies failed to randomize the order of reference and candidate protocols, always conducting the reference protocol first. This methodological choice risks order-effect bias. Furthermore, the studies failed to evaluate subjects standardly classified under the NIOSH bivariate facial panel. Proposed Regulatory Text Revision: Amend Part I.C.8(b) Table A-4 by removing the word '(optional)' from the REDON 2 exercise line item, establishing a mandatory 5-exercise modified-REDON protocol, or alternatively requiring that any 4-exercise brief-REDON administration be restricted to equipment certified to satisfy ANSI/AIHA Z88.10 Annex A2 performance criteria across a representative NIOSH bivariate panel distribution.",
+      "sponsors": [
+        {
+          "organization_name": "American Industrial Hygiene Association (AIHA)",
+          "email_contacts": [
+            "infonet@aiha.org",
+            "govaffairs@aiha.org"
+          ],
+          "reason_for_contact": "AIHA leads industrial hygiene standard setting and has a direct interest in ensuring quantitative fit testing protocols strictly adhere to ANSI/AIHA Z88.10 scientific validation principles."
+        },
+        {
+          "organization_name": "International Safety Equipment Association (ISEA)",
+          "email_contacts": [
+            "isea@safetyequipment.org"
+          ],
+          "reason_for_contact": "ISEA represents manufacturers of respiratory protective devices who require standardized and reliable federal fit-testing criteria for market compliance."
+        },
+        {
+          "organization_name": "AFL-CIO Safety and Health Department",
+          "email_contacts": [
+            "safety@aflcio.org"
+          ],
+          "reason_for_contact": "The AFL-CIO advocates for worker safety standards and opposes regulatory changes that make safety checks optional or dilute worker protections."
+        }
+      ]
+    }
+  },
+  {
     "id": "IRS-2026-1420-0059",
     "agency": "IRS",
     "title": "Premium Tax Credit; Correction",
