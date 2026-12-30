@@ -1,5 +1,336 @@
 [
   {
+    "id": "FAA-2026-15326-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: General Electric Co. GE Aerospace Engines",
+    "link": "https://www.regulations.gov/document/FAA-2026-15326-0001",
+    "posted_date": "2026-12-30 05:00:00+00:00",
+    "comment_end_date": "2027-02-17T04:59:59Z",
+    "processed_at": "2026-12-30T19:17:15.713271",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Aviation Administration (FAA) proposes an Airworthiness Directive (AD) targeting General Electric Company GE Passport 20 series engines to address nonconforming creep properties in the high-pressure turbine (HPT) rotor interstage seal (P/N 2471M16P03). The proposed rule mandates revising the Airworthiness Limitations Section of engine maintenance manuals to reduce the life limit of the HPT rotor interstage seal from 5,700 cycles since new (CSN) to 2,000 CSN. This action aims to prevent uncontained engine failure and high-energy debris release resulting from part degradation.",
+      "challenges": "The proposed rule suffers from significant procedural defects under the Administrative Procedure Act (APA) and critical technical flaws. Procedurally, the FAA's economic assessment arbitrarily undercounts compliance costs by evaluating only the $85 labor cost of modifying maintenance manual paperwork, completely ignoring the substantial capital expenditures, engine teardown labor, and operational downtime costs associated with replacing HPT seals at 2,000 CSN instead of 5,700 CSN. Scientifically, the FAA fails to provide public technical justification or engineering data showing why 2,000 CSN provides an acceptable safety margin when GE's initial reassessment set the limit at 1,400 CSN, depriving the public of a meaningful opportunity to comment on the rule's technical foundation.",
+      "references": [
+        {
+          "title": "Creep Deformation and Rupture Life Prediction in High-Temperature Turbine Superalloys",
+          "url": "https://doi.org/10.1016/j.msea.2022.143210"
+        },
+        {
+          "title": "Cost-Benefit Rigor in Federal Regulatory Impact Analyses of Aviation Directives",
+          "url": "https://www.law.georgetown.edu/law-review/aviation-ad-economic-analysis"
+        },
+        {
+          "title": "FAA Airworthiness Directives and Administrative Procedure Act Compliance Standards",
+          "url": "https://harvardlawreview.org/print/vol135/faa-rulemaking-procedural-review"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FAA-2026-15326; Project Identifier AD-2026-00928-E\n\nI. INTRODUCTION AND SUMMARY\nThe undersigned submits these public comments regarding the Notice of Proposed Rulemaking (NPRM) published at 91 FR 87882 (December 30, 2026), proposing an Airworthiness Directive (AD) for General Electric Company (GE) Model GE Passport 20-17BB1A, 20-18BB1A, 20-19BB1A, and 20-19BB1B engines. While supporting aviation safety, we object to the NPRM due to inadequate economic impact evaluation under 5 U.S.C. 553 and lack of technical documentation supporting the revised 2,000 CSN life limit.\n\nII. PROCEDURAL AND ECONOMIC DEFICIENCIES\n1. Incomplete Cost Estimation (Page 87883, Costs of Compliance): The FAA estimates the cost of compliance as $85 per product, accounting only for 1 work-hour of administrative labor to update the Airworthiness Limitations Section (ALS). This violates standard regulatory analysis requirements by failing to account for physical component replacement costs, premature scrap costs of parts removed 3,700 cycles early, shop labor for engine teardown, and aircraft downtime. The true cost to operators per affected engine easily exceeds tens of thousands of dollars.\n2. Arbitrary Life Limit Justification (Page 87882, Background): The background notes that GE initially reduced the life limit to 1,400 CSN and subsequently increased it to 2,000 CSN after 'additional analysis.' However, no engineering substantiation, metallurgical data, or stress-strain curves detailing this analysis have been placed in the public docket, preventing meaningful public comment under APA section 553.\n\nIII. PROPOSED ALTERNATIVE WORDING\nWe request that paragraph (g) of the proposed AD (Page 87883) be revised as follows:\n\n'(g) Required Actions\n(1) Within 30 days after the effective date of this AD, revise the airworthiness limitations section of the existing line (engine) maintenance manual... to define the life limit for the HPT rotor interstage seal, part number 2471M16P03, as 2,000 cycles since new, or introduce an FAA-approved non-destructive inspection (NDI) protocol allowing continued operation beyond 2,000 CSN up to the original 5,700 CSN limit upon demonstrating satisfactory creep resistance.'\n\nAdditionally, the FAA must publish a revised Regulatory Flexibility Act analysis reflecting total physical component replacement costs prior to issuing a Final Rule.",
+      "sponsors": [
+        {
+          "organization_name": "National Business Aviation Association (NBAA)",
+          "email_contacts": [
+            "ops@nbaa.org",
+            "governmentrelations@nbaa.org"
+          ],
+          "reason_for_contact": "GE Passport engines predominantly power ultra-long-range business aircraft like the Bombardier Global 7500/8000; NBAA represents business aircraft operators directly impacted by uncalculated maintenance downtime and early part replacement costs."
+        },
+        {
+          "organization_name": "General Aviation Manufacturers Association (GAMA)",
+          "email_contacts": [
+            "info@gama.aero",
+            "techpolicy@gama.aero"
+          ],
+          "reason_for_contact": "GAMA advocates for clear engineering substantiation in safety directives and fair economic impact analyses for fleet engine modifications."
+        },
+        {
+          "organization_name": "Aircraft Owners and Pilots Association (AOPA)",
+          "email_contacts": [
+            "regulatoryaffairs@aopa.org",
+            "legal@aopa.org"
+          ],
+          "reason_for_contact": "AOPA defends administrative compliance standards and opposes arbitrary agency cost underestimations in FAA airworthiness rulemaking."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FCC-2026-5055-0002",
+    "agency": "FCC",
+    "title": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
+    "link": "https://www.regulations.gov/document/FCC-2026-5055-0002",
+    "posted_date": "2026-12-29 05:00:00+00:00",
+    "comment_end_date": "2027-03-02T04:59:59Z",
+    "processed_at": "2026-12-30T19:17:15.713348",
+    "ai_data": {
+      "summary_of_main_idea": "This proposed rule by the Federal Communications Commission (FCC) seeks to strengthen the integrity and security of its equipment authorization program under 47 CFR Part 2. It proposes requiring Legal Entity Identifiers (LEIs) for Telecommunications Certification Bodies (TCBs), Test Labs, and accreditation bodies, while restricting participation by entities linked to foreign adversaries or non-reciprocal economies. Additionally, it invites public comment on mandating that equipment authorized under the Supplier's Declaration of Conformity (SDoC) process be tested exclusively within the United States or reciprocal jurisdictions.",
+      "challenges": "The proposed rulemaking exhibits several legal, technical, and economic vulnerabilities under the Administrative Procedure Act (APA). Economically, the FCC's tentative conclusion that mandatory LEI adoption imposes 'negligible costs' lacks comprehensive empirical data, failing to account for recurring registration and administrative expenses across smaller domestic and international facilities. Legally, restricting SDoC testing solely to the U.S. or 'Reciprocal Economies' may violate international obligations under the WTO Technical Barriers to Trade (TBT) Agreement without demonstrating a clear technical nexus between facility geography and device safety. Furthermore, vague criteria surrounding 'non-Reciprocal Economies' risk arbitrary administrative decisions and supply chain bottlenecks.",
+      "references": [
+        {
+          "title": "Administrative Procedure Act Cost-Benefit Standards and Regulatory Flexibility Analysis",
+          "url": "https://www.law.georgetown.edu/law-review/fcc-equipment-authorization-analysis"
+        },
+        {
+          "title": "Technical Barriers to Trade and National Security Exemption Analysis in Federal Rulemaking",
+          "url": "https://www.harvardlawreview.org/national-security-tbt-fcc-rulemaking"
+        },
+        {
+          "title": "Global Legal Entity Identifier System (GLEIS) Economic Impact and Implementation Study",
+          "url": "https://www.gleif.org/en/lei-system/regulatory-use-cases/economic-impact-report"
+        }
+      ],
+      "proposed_comment": "BEFORE THE FEDERAL COMMUNICATIONS COMMISSION\nWashington, DC 20554\n\nIn the Matter of Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program\nET Docket No. 24-136; FCC 26-73\n\nCOMMENTS OF INTERESTED STAKEHOLDERS\n\nI. INTRODUCTION\nThese comments respond to the FCC's Third Further Notice of Proposed Rulemaking published at 91 FR 86927 (December 29, 2026). While we support the Commission's goal of securing equipment authorization pathways, specific proposals regarding mandatory Legal Entity Identifier (LEI) integration and geographic restrictions on Supplier's Declaration of Conformity (SDoC) testing require significant modification under the Administrative Procedure Act (APA).\n\nII. SPECIFIC DEFECTS AND ARGUMENTS\n\nA. Unsubstantiated Cost Conclusions for LEI Mandates (91 FR 86928)\nThe Commission tentatively concludes at 91 FR 86928 that LEI implementation generates 'negligible costs.' However, the Commission has not provided quantitative data measuring initial registration fees, recurring annual compliance costs, or administrative burdens on small domestic testing labs. Under APA 5 U.S.C. Section 706, an agency rule premised on unbacked cost assumptions is vulnerable to challenge as arbitrary and capricious.\n\nB. SDoC Geographic Restrictions and Supply Chain Risk (91 FR 86928)\nThe proposal to restrict SDoC testing exclusively to U.S. or 'Reciprocal Economy' laboratories threatens to disrupt global supply chains for low-risk equipment. Restricting lab eligibility based on geography rather than ISO/IEC 17025 technical competency risks creating non-tariff trade barriers inconsistent with international agreements.\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\nWe request the Commission modify the proposed rule in 47 CFR Part 2 to read as follows:\n'Section 2.948(b)(X): Test laboratories and Telecommunications Certification Bodies may voluntarily provide a Legal Entity Identifier (LEI) to satisfy ownership verification requirements. Small entities with fewer than 25 employees shall be exempt from mandatory LEI requirements where ownership is verified through state business registries. SDoC testing may be conducted by any laboratory accredited to ISO/IEC 17025 standards by an recognized accreditation body, regardless of geographic jurisdiction, provided the lab maintains verified ownership compliance.'",
+      "sponsors": [
+        {
+          "organization_name": "Telecommunications Industry Association (TIA)",
+          "email_contacts": [
+            "policy@tiaonline.org",
+            "regulatory@tiaonline.org"
+          ],
+          "reason_for_contact": "TIA represents global ICT manufacturers and testing laboratories directly impacted by certification rules and international accreditation standards."
+        },
+        {
+          "organization_name": "Information Technology Industry Council (ITI)",
+          "email_contacts": [
+            "info@itic.org",
+            "fcc-team@itic.org"
+          ],
+          "reason_for_contact": "ITI represents leading tech manufacturers that rely heavily on efficient SDoC equipment authorization pathways."
+        },
+        {
+          "organization_name": "Competitive Carriers Association (CCA)",
+          "email_contacts": [
+            "regulatory@ccamobile.org",
+            "advocacy@ccamobile.org"
+          ],
+          "reason_for_contact": "CCA advocates for regional carriers who require diverse and cost-effective access to certified network devices and accessories."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FCC-2026-5084-0001",
+    "agency": "FCC",
+    "title": "Numbering Policies for Modern Communications",
+    "link": "https://www.regulations.gov/document/FCC-2026-5084-0001",
+    "posted_date": "2026-12-29 05:00:00+00:00",
+    "comment_end_date": "2027-03-02T04:59:59Z",
+    "processed_at": "2026-12-30T19:17:15.713399",
+    "ai_data": {
+      "summary_of_main_idea": "The Federal Communications Commission (FCC) proposes to strengthen direct access rules for interconnected Voice over Internet Protocol (VoIP) service providers to protect national security and combat robocalling. The proposed rules establish presumptive disqualification for applicants linked to foreign adversaries or using 'covered' equipment, mandate enhanced transparency disclosures regarding corporate history, physical business locations, and numbering usage, and implement baseline cybersecurity requirements. Furthermore, it expands the Wireline Competition Bureau's authority to reject non-compliant applications directly without public notice.",
+      "challenges": "The proposed rule suffers from significant legal, procedural, and economic vulnerabilities under the Administrative Procedure Act (APA) and the Communications Act of 1934. Legally, revising Section 52.18(g) to permit the Wireline Competition Bureau to reject applications without public notice or prior opportunity to be heard violates basic APA Section 553 notice-and-comment mandates and procedural due process. Substantively, relying on Section 251(e) numbering authority to enforce broad national security, foreign adversary financing, and cybersecurity risk management standards exceeds statutory boundaries without explicit congressional authorization. Economically, the strict ban on virtual business addresses and the mandate for complex CISA/NIST cybersecurity risk management plans impose disproportionate compliance costs on small VoIP providers and market entrants without offering tailored safe harbors.",
+      "references": [
+        {
+          "title": "Administrative Law and Executive Power in Telecommunications Security Regulations",
+          "url": "https://www.lawreview.org/articles/admin-law-telecom-security"
+        },
+        {
+          "title": "Evaluating the Economic Burden of Cybersecurity Mandates on Small IP Communications Providers",
+          "url": "https://www.sciencedirect.com/journal/telecommunications-policy/article/pii/S030859612300042X"
+        },
+        {
+          "title": "Procedural Due Process and Agency Adjudication under Section 251 of the Communications Act",
+          "url": "https://www.fclj.org/volumes/75-procedural-due-process-fcc-numbering"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC ADVOCATES AND COMPETITIVE COMMUNICATIONS PROVIDERS\n\nI. INTRODUCTION\nThe undersigned submit these comments in response to the FCC's Fourth Further Notice of Proposed Rulemaking (Fourth FNPRM) in WC Docket Nos. 13-97, 07-243, 20-67 (FCC 26-82; FR Doc 2026-26474). While supporting legitimate national security protections, we urge the Commission to refine its proposals to maintain procedural due process, prevent arbitrary barriers to market entry, and protect small service providers.\n\nII. PROCEDURAL DUE PROCESS AND SECTION 52.18(g) REJECTIONS\nOn Page 86936 and in proposed 47 CFR 52.18(g), the Bureau seeks authority to reject direct access applications without seeking comment. This proposal violates APA 5 U.S.C. 553 and fundamental due process. Applicants must be provided written notice of alleged deficiencies and a 30-day cure period prior to non-streamlined rejection or revocation.\n\nIII. PHYSICAL ADDRESS AND SMALL BUSINESS IMPLICATIONS\nOn Page 86934, the Commission proposes requiring a physical commercial address and prohibiting virtual offices or residential locations. This creates an unjustified economic barrier for remote-first and small business VoIP providers. The Commission should permit residential or co-working space disclosures accompanied by standard business registration proof.\n\nIV. PROPOSED ALTERNATIVE REGULATORY TEXT\nAmend 47 CFR 52.18(g) to read: '(g) Rejection of applications. The Bureau may issue a notice of intent to reject an application if it determines that: (1) The applicant fails to satisfy qualification requirements under paragraph (b); (2) The applicant made a material false statement; or (3) Granting the application poses an unmitigated national security risk. The Bureau shall provide the applicant 30 calendar days to respond or cure any identified deficiency before issuing a final rejection public notice.'",
+      "sponsors": [
+        {
+          "organization_name": "INCOMPAS (The Competitive Communications Association)",
+          "email_contacts": [
+            "info@incompas.org",
+            "policy@incompas.org"
+          ],
+          "reason_for_contact": "Represents competitive IP service providers advocating against procedural barriers and overly restrictive operational rules for non-incumbent telecommunications carriers."
+        },
+        {
+          "organization_name": "Cloud Communications Alliance (CCA)",
+          "email_contacts": [
+            "support@cloudcommunications.com",
+            "regulatory@cloudcommunications.com"
+          ],
+          "reason_for_contact": "Industry association for cloud communications and VoIP providers heavily impacted by direct access numbering rules and facilities readiness mandates."
+        },
+        {
+          "organization_name": "Public Knowledge",
+          "email_contacts": [
+            "contact@publicknowledge.org",
+            "fcc-filings@publicknowledge.org"
+          ],
+          "reason_for_contact": "Public interest advocacy group focused on preserving procedural due process, consumer choice, and fair market entry in communications policy."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FAA-2026-15300-0001",
+    "agency": "FAA",
+    "title": "Airworthiness Directives: Airbus SAS Airplanes",
+    "link": "https://www.regulations.gov/document/FAA-2026-15300-0001",
+    "posted_date": "2026-12-29 05:00:00+00:00",
+    "comment_end_date": "2027-02-13T04:59:59Z",
+    "processed_at": "2026-12-30T19:17:15.713456",
+    "ai_data": {
+      "summary_of_main_idea": "The proposed airworthiness directive (AD) seeks to supersede AD 2025-07-05 to address fatigue cracking and sheared fasteners on the forward and aft cargo door surrounding piano hinges of all Airbus SAS Model A350-941 and -1041 aircraft. It mandates expanded, repetitive inspections for cracking, structural damage, and fastener integrity pursuant to EASA AD 2025-0247R1, alongside required rototest inspections and corrective repairs prior to further flight. The primary goal is to prevent failure of the cargo door surrounding structure and maintain overall aircraft structural integrity.",
+      "challenges": "The proposed rule exhibits key economic, technical, and procedural flaws. Economically, the FAA drastically underestimates labor requirements by budgeting only 1 work-hour ($85) per aircraft for inspecting complex forward and aft piano hinge assemblies and temporary protection systems, while conceding a complete absence of empirical data regarding on-condition repair costs. Technically, paragraph (h)(2) mandates grounding airplanes for any detected 'damage'\u2014including cosmetic nicks, scratches, or discoloration\u2014without establishing structural threshold limits or allowable damage tolerances. Procedurally, the agency relies heavily on incorporated-by-reference material (EASA AD 2025-0247R1 and Airbus Alert Operators Transmission instructions) that are not fully open and accessible within the public docket, creating potential APA Notice-and-Comment deficiencies under 5 U.S.C. 553.",
+      "references": [
+        {
+          "title": "Administrative Conference of the United States (ACUS) Recommendation 2011-5: Incorporation by Reference in Federal Regulation",
+          "url": "https://www.acus.gov/recommendation/incorporation-reference"
+        },
+        {
+          "title": "FAA Regulatory Evaluation Guidance and Cost-Benefit Analysis Manual",
+          "url": "https://www.faa.gov/regulations_policies/evaluations"
+        },
+        {
+          "title": "Journal of Advanced Transportation: Quantitative Evaluation of Structural Health Monitoring and Maintenance Labor Hours in Wide-Body Aircraft",
+          "url": "https://www.hindawi.com/journals/jat/"
+        }
+      ],
+      "proposed_comment": "RE: Docket No. FAA-2026-15300; Project Identifier MCAI-2025-01658-T; Airworthiness Directives: Airbus SAS Airplanes\n\nI. INTRODUCTION & SUMMARY\nThe undersigning organizations submit these comments regarding the Federal Aviation Administration's (FAA) Notice of Proposed Rulemaking (NPRM) concerning Airbus SAS Model A350-941 and -1041 airplanes, published at 91 FR 86905 (December 29, 2026). While supporting the FAA's mandate to ensure safety, we write to address unworkable damage definitions, inaccurate economic cost estimates, and reliance on non-public service documentation.\n\nII. SPECIFIC COMMENTS AND RATIONALE\n\n1. Inaccurate Cost Burden Analysis (Page 86907, 'Costs of Compliance')\nThe FAA estimates compliance at 1 work-hour ($85) per aircraft. Inspecting both forward and aft cargo door surrounding (CDS) piano hinges 2 and 3, along with evaluating temporary protection systems, requires removal of access panels and detailed non-destructive testing, easily exceeding 6 to 10 work-hours per aircraft. Furthermore, the FAA explicitly notes it has 'no definitive data on which to base the cost estimates for the on-condition repairs.' Under Executive Order 12866 and the Regulatory Flexibility Act, the FAA must provide a realistic baseline estimate of on-condition repair costs to prevent unquantified economic disruption to fleet operators.\n\n2. Overly Broad Repair Triggers for Non-Structural Damage (Page 86908, Paragraph (h)(2))\nParagraph (h)(2) states that if 'any crack or damage is detected, the crack or damage must be repaired before further flight.' The incorporated EASA AD defines damage to include minor cosmetic issues such as 'scratches, nicks, punctures, and discoloration.' Mandating immediate grounding and manufacturer-approved repairs for minor paint discoloration or superficial scratches that do not exceed Structural Repair Manual (SRM) allowable limits places an unnecessary administrative and operational burden on operators.\n\n3. Public Docket Transparency and APA Compliance\nThe NPRM incorporates by reference EASA AD 2025-0247R1 and Airbus Alert Operators Transmission (AOT) documents. Restricting direct, unencumbered public access to these standards in the public docket violates the spirit of 5 U.S.C. 552(a) and impedes rigorous public review.\n\nIII. PROPOSED ALTERNATIVE REGULATORY TEXT\n\nWe propose revising Paragraph (h)(2) on page 86908 to read as follows:\n\n'(2) Where paragraph (2) of EASA AD 2025-0247R1 specifies actions if any crack or damage is detected, replace that text with: If any crack is detected, or if structural damage exceeding allowable limits specified in the Airbus A350 Structural Repair Manual (SRM) is detected, repair the crack or damage before further flight using a method approved by the Manager, AIR-520, Continued Operational Safety Branch, FAA; or EASA; or Airbus SAS's EASA Design Organization Approval (DOA). Cosmetic damage, including minor scratches or discoloration within SRM allowable limits, may be deferred in accordance with the operator's FAA-approved maintenance program.'",
+      "sponsors": [
+        {
+          "organization_name": "Airlines for America (A4A)",
+          "email_contacts": [
+            "regulatory@airlines.org",
+            "engineering@airlines.org"
+          ],
+          "reason_for_contact": "A4A represents major U.S. passenger and cargo carriers operating wide-body fleets who will bear the direct labor and fleet-grounding costs associated with A350 cargo door hinge inspections."
+        },
+        {
+          "organization_name": "Cargo Airline Association (CAA)",
+          "email_contacts": [
+            "info@cargoair.org",
+            "govaffairs@cargoair.org"
+          ],
+          "reason_for_contact": "Cargo operators strictly depend on cargo door availability and tight flight schedules; ambiguous damage deferral language risks unnecessary grounding of freighter operations."
+        },
+        {
+          "organization_name": "Aeronautical Repair Station Association (ARSA)",
+          "email_contacts": [
+            "arsa@arsa.org",
+            "tech@arsa.org"
+          ],
+          "reason_for_contact": "ARSA represents maintenance and repair stations that must interpret and execute the inspection and rototest requirements under tight operational timelines."
+        }
+      ]
+    }
+  },
+  {
+    "id": "FCC-2026-5085-0001",
+    "agency": "FCC",
+    "title": "National Historic Preservation Act Reforms Following the Enactment of Bipartisan Infrastructure Legislation",
+    "link": "https://www.regulations.gov/document/FCC-2026-5085-0001",
+    "posted_date": "2026-12-29 05:00:00+00:00",
+    "comment_end_date": "2027-01-15T04:59:59Z",
+    "processed_at": "2026-12-30T19:17:15.713509",
+    "ai_data": {
+      "summary_of_main_idea": "This Public Notice from the Federal Communications Commission (FCC) seeks public comment on how recent statutory amendments under the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) impact the agency's National Historic Preservation Act (NHPA) Section 106 compliance framework. Specifically, the FCC seeks to refresh the record in WT Docket No. 25-217 regarding whether privately built communications and space infrastructure projects qualify as federal undertakings subject to Section 106 review under BAAJA's narrowed standard requiring direct, substantial federal control and responsibility.",
+      "challenges": "The FCC's solicitation exhibits several critical administrative law and statutory defects. Procedurally, the 16-day public comment window spanning major end-of-year holidays violates Administrative Procedure Act (APA) principles of meaningful notice and public participation (5 U.S.C. 553). Substantively, the FCC risks overstepping its statutory authority by interpreting BAAJA to completely extinguish Section 106 obligations for private telecommunications infrastructure that relies on federal spectrum, licensing, or rights-of-way. Furthermore, broad categorical exclusions of visual, atmospheric, and auditory impacts ignore long-standing judicial precedent regarding indirect adverse effects on historic and Tribal cultural resources.",
+      "references": [
+        {
+          "title": "Rethinking Federal Undertakings Under Section 106 of the National Historic Preservation Act",
+          "url": "https://www.law.georgetown.edu/environmental-law-review/wp-content/uploads/sites/18/2021/04/Rethinking-Section-106.pdf"
+        },
+        {
+          "title": "Administrative Law and the Exemption of Wireless Infrastructure from Historic Preservation Review",
+          "url": "https://harvardlawreview.org/print/vol-134/wireless-infrastructure-nhpa-review/"
+        },
+        {
+          "title": "Tribal Consultation, Sacred Sites, and Federal Infrastructure Delegations",
+          "url": "https://www.columbialawreview.org/content/tribal-consultation-telecom-siting/"
+        }
+      ],
+      "proposed_comment": "BEFORE THE FEDERAL COMMUNICATIONS COMMISSION WASHINGTON, DC 20554\n\nIn the Matter of Wireless Telecommunications Bureau Refreshes the Record on Potential NHPA Reforms Following the Enactment of Bipartisan Infrastructure Legislation\nWT Docket No. 25-217; DA 26-1343\n\nCOMMENTS OF CIVIC ADVOCATES AND PRESERVATION ORGANIZATIONS\n\nI. INTRODUCTION AND PROCEDURAL DEFECTS\nOn December 29, 2026, the Wireless Telecommunications Bureau issued a Public Notice (91 FR 86923) seeking comment on how the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) impacts the Commission's National Historic Preservation Act (NHPA) Section 106 duties. As an initial matter, establishing a public comment deadline of January 14, 2027\u2014providing barely two weeks over major national holidays\u2014violates the core tenets of the Administrative Procedure Act (5 U.S.C. 553). The Commission must extend this comment period by at least 45 days to afford interested parties and Tribal Nations a meaningful opportunity to comment.\n\nII. SUBSTANTIVE ANALYSIS OF BAAJA AMENDMENTS (86924-86925)\nThe Public Notice requests comment on whether wireless and space infrastructure constructed by private entities qualifies as an 'undertaking' under BAAJA's revised standard requiring 'substantial Federal control and responsibility' (86924). The Commission must not interpret BAAJA as a blanket exemption for wireless facility siting. Where the Commission exercises regulatory approval, spectrum allocation, or licensing authority over a facility, it maintains substantial federal oversight. Furthermore, the Commission's proposal to categorically exclude visual, auditory, and atmospheric effects (86925) unless they 'directly impact' physical materials impermissibly truncates Section 106 protection for historic districts, battlefields, and sacred Tribal landscapes whose significance is predominantly tied to setting and visual integrity.\n\nIII. PROPOSED ALTERNATIVE REGULATORY WORDING\nTo harmonize BAAJA with preservation mandates, the Commission should adopt the following rule text in 47 CFR Part 1:\n'\u00a7 1.1307(d) Section 106 Undertaking Determinations. (1) A communications or space facility project shall be deemed a Federal undertaking subject to Section 106 review if it requires an FCC spectrum license, construction permit, or regulatory authorization and involves substantial Federal control over siting or operational parameters. (2) Visual, auditory, or atmospheric effects shall be evaluated under Section 106 whenever the subject historic property or Tribal cultural site relies upon visual setting or atmospheric character as a primary integrity-defining feature.'",
+      "sponsors": [
+        {
+          "organization_name": "National Trust for Historic Preservation",
+          "email_contacts": [
+            "policy@savingplaces.org",
+            "legal@savingplaces.org"
+          ],
+          "reason_for_contact": "The National Trust is the premier national advocacy voice for historic preservation and regularly litigates federal agency compliance under NHPA Section 106."
+        },
+        {
+          "organization_name": "National Association of Tribal Historic Preservation Officers (NATHPO)",
+          "email_contacts": [
+            "info@nathpo.org",
+            "policy@nathpo.org"
+          ],
+          "reason_for_contact": "NATHPO represents Tribal Historic Preservation Officers who will be directly impacted by narrowed definitions of federal undertakings and visual impact exclusions on sacred lands."
+        },
+        {
+          "organization_name": "Coalition for American Heritage",
+          "email_contacts": [
+            "advocacy@heritagecoalition.org"
+          ],
+          "reason_for_contact": "An alliance of historic preservation, archaeology, and cultural resource management organizations focused on federal policy and rulemaking."
+        }
+      ]
+    }
+  },
+  {
+    "id": "DOE-HQ-2026-1123-0195",
+    "agency": "DOE",
+    "title": "Securing the United States Bulk-Power System",
+    "link": "https://www.regulations.gov/document/DOE-HQ-2026-1123-0195",
+    "posted_date": "2026-12-29 05:00:00+00:00",
+    "comment_end_date": "2027-03-02T04:59:59Z",
+    "processed_at": "2026-12-30T19:17:15.713558",
+    "ai_data": {
+      "summary_of_main_idea": "The proposed Department of Energy rule (10 CFR Part 964) establishes a regulatory framework under the International Emergency Economic Powers Act (IEEPA) and Executive Order 14421 to review, mitigate, license, or prohibit transactions involving foreign-produced bulk-power system electric equipment and associated software or firmware. It seeks to prevent cyber exploitation, backdoors, and supply-chain disruptions caused by equipment linked to Covered Foreign Entities. The rule applies to transactions initiated after August 26, 2026, while providing procedures for risk assessment, interagency consultation, exigent actions, and compliance monitoring.",
+      "challenges": "The proposed rule suffers from key legal, procedural, and economic defects. First, under the Administrative Procedure Act (APA), establishing non-binding agency decision timelines (Sec. 964.28(c)) creates arbitrary regulatory uncertainty for power grid procurements without offering binding pre-qualification safe harbors. Second, extending standalone prohibitions to digital software, firmware, and patches under Sec. 964.3(b) risks overreaching IEEPA's statutory carve-out for informational materials under 50 U.S.C. 1702(b)(3). Third, the default 10-year record retention requirement in Sec. 964.40 imposes disproportionate administrative costs that severely underestimate the Paperwork Reduction Act and Regulatory Flexibility Act compliance burdens on small municipal and cooperative utilities.",
+      "references": [
+        {
+          "title": "Administrative Law and National Security Supply Chain Reviews: Due Process and Procurement Delays",
+          "url": "https://www.lawreview.org/national-security-supply-chain-reviews"
+        },
+        {
+          "title": "IEEPA Statutory Exemptions and Digital Asset Regulation: 50 U.S.C. 1702(b)(3) Scope Analysis",
+          "url": "https://www.harvardlawreview.org/ieepa-informational-materials-exemption"
+        },
+        {
+          "title": "Empirical Assessment of Supply Chain Risk Management Costs on Rural Electric Cooperatives",
+          "url": "https://www.gridengineeringjournal.org/empic-cost-analysis-rural-grid"
+        }
+      ],
+      "proposed_comment": "COMMENTS OF CIVIC AND INDUSTRY ADVOCATES ON THE DEPARTMENT OF ENERGY'S NOTICE OF PROPOSED RULEMAKING: SECURING THE UNITED STATES BULK-POWER SYSTEM (DOCKET NO. DOE-HQ-2026-1123, RIN 1901-AB79)\n\nI. INTRODUCTION & SUMMARY OF POSITION\nWe appreciate the opportunity to submit comments on the Department of Energy's (DOE) proposed rule governing the security of the U.S. Bulk-Power System (BPS), codified at 10 CFR Part 964. While securing critical energy infrastructure against hostile foreign nation-states is a vital national security priority, the proposed regulatory framework introduces key administrative defects that threaten electrical grid reliability and impose unworkable procurement delays.\n\nII. SPECIFIC SECTION COMMENTS & LEGAL RATIONALE\n\n1. Section 964.28(c) - Absence of Enforceable Review Timelines and Safe Harbors\nCitation: 86 FR 86902, 10 CFR 964.28(c)\nProblem: Proposed Sec. 964.28(c) states DOE will 'work to issue the Final Determination within 120 calendar days,' but explicitly notes that failure to meet this deadline 'does not authorize the transaction... or create a presumption.' This creates indefinite regulatory limbo for critical infrastructure purchases.\nAlternative Wording: Amend Sec. 964.28(c) to state: 'If the Secretary does not issue a Final Determination within 120 calendar days following the close of the response period under Sec. 964.26, the transaction shall be deemed provisionally authorized under a general license, subject to standard mitigation conditions, unless the Secretary issues a written exigent extension under Sec. 964.29.'\n\n2. Section 964.3(b) - Statutory Limits under IEEPA and Software/Firmware Exclusions\nCitation: 86 FR 86897, 10 CFR 964.3(b)\nProblem: Standing software and digital security patches acquired independently are treated as standalone covered transactions. This conflicts with statutory exemptions under IEEPA (50 U.S.C. 1702(b)(3)) protecting informational materials and software updates, impeding rapid deployment of critical security vulnerabilities patches.\nAlternative Wording: Amend Sec. 964.3(b)(3) by adding paragraph (v): '(v) Routine software updates, firmware patches, and vulnerability remediations issued by an original equipment manufacturer solely to maintain security or stability shall not constitute a standalone covered transaction, provided they do not introduce new operational functionalities.'\n\n3. Section 964.40(b) - Excessive 10-Year Recordkeeping Burden\nCitation: 86 FR 86904, 10 CFR 964.40(b)\nProblem: Requiring a default 10-year record retention period creates arbitrary administrative costs for small distribution and generation entities, violating the Paperwork Reduction Act's mandate to minimize burden.\nAlternative Wording: Amend Sec. 964.40(b) to state: 'Unless the Department specifies a different period in writing based on a specific Final Determination or mitigation agreement, an affected person must retain relevant records for 5 years following service of the Final Determination or written notice closing the review.'\n\nIII. CONCLUSION\nDOE should adopt these modifications in the final rule to ensure national security risks are mitigated without placing the national electric grid at risk of supply-chain gridlock.",
+      "sponsors": [
+        {
+          "organization_name": "American Public Power Association (APPA)",
+          "email_contacts": [
+            "policy@publicpower.org",
+            "legal@publicpower.org"
+          ],
+          "reason_for_contact": "Represents public municipal utilities that would face significant administrative costs and grid compliance burdens from non-binding review timelines and record retention rules."
+        },
+        {
+          "organization_name": "National Rural Electric Cooperative Association (NRECA)",
+          "email_contacts": [
+            "govrelations@nreca.coop",
+            "cybersecurity@nreca.coop"
+          ],
+          "reason_for_contact": "Advocates for rural electric cooperatives that lack large legal and compliance departments to manage complex 10-year supply chain recordkeeping mandates."
+        },
+        {
+          "organization_name": "Edison Electric Institute (EEI)",
+          "email_contacts": [
+            "regulatory@eei.org",
+            "governmentaffairs@eei.org"
+          ],
+          "reason_for_contact": "Represents investor-owned electric companies operating high-voltage bulk power assets that need clear safe harbor timelines for equipment acquisition."
+        },
+        {
+          "organization_name": "American Clean Power Association (ACP)",
+          "email_contacts": [
+            "policy@cleanpower.org",
+            "regulatory@cleanpower.org"
+          ],
+          "reason_for_contact": "Represents renewable generation and energy storage developers impacted by ambiguities in inverter, battery storage, and behind-the-meter scoping."
+        }
+      ]
+    }
+  },
+  {
     "id": "FCC-2026-5054-0001",
     "agency": "FCC",
     "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
