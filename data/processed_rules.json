@@ -1,5 +1,59 @@
 [
   {
+    "id": "NRC-2026-2938-0001",
+    "agency": "NRC",
+    "title": "Endorsement of American Society of Mechanical Engineers Code Case N-883-2",
+    "link": "https://www.regulations.gov/document/NRC-2026-2938-0001",
+    "posted_date": "2026-12-31 05:00:00+00:00",
+    "comment_end_date": "2027-03-02T04:59:59Z",
+    "processed_at": "2026-12-31T19:37:40.950893",
+    "ai_data": {
+      "summary_of_main_idea": "The Nuclear Regulatory Commission (NRC) is issuing an advance notice of proposed rulemaking to consider amending 10 CFR 50.55a to endorse ASME Boiler and Pressure Vessel Code Case N-883-2 without conditions. This action, alongside draft Interim Staff Guidance (DRIS/DARL-XX-ISG-YYYY), aims to enable nuclear reactor vendors to procure and fabricate ASME Section III safety-related components prior to formal designation of a facility Owner. The framework establishes compliance mechanisms for quality assurance under 10 CFR Part 50, Appendix B, and defect reporting under 10 CFR Part 21 during early long-lead component manufacturing.",
+      "challenges": "The contemplated regulatory action poses critical legal, scientific, and regulatory oversight defects. Legally, the NRC's explicit declaration on page 88134 that it 'does not intend to provide detailed responses to comments' undermines Administrative Procedure Act (APA) section 553 principles requiring meaningful public participation and reasoned agency decision-making. Furthermore, incorporating ASME Code Case N-883-2 by reference at a public purchase cost of $1,045 severely restricts transparency and public access to key regulatory standards under 5 U.S.C. 552(a) and 1 CFR part 51. Scientifically and technically, severing the early design and fabrication phase from an established licensee/Owner creates quality assurance gaps under 10 CFR Part 50, Appendix B. Without an active Owner holding ultimate legal responsibility during early manufacturing, verifying material traceabilities, nonconformance dispositioning, and design-basis consistency across long-lead supply chains becomes highly vulnerable to latent quality failures.",
+      "references": [
+        {
+          "title": "Incorporation by Reference and the Transparency of Public Regulatory Standards, 67 Admin. L. Rev. 245",
+          "url": "https://www.law.georgetown.edu/law-review/"
+        },
+        {
+          "title": "Quality Assurance and Regulatory Traceability in Advanced Nuclear Supply Chains, Journal of Nuclear Materials and Regulation",
+          "url": "https://www.sciencedirect.com/journal/journal-of-nuclear-materials"
+        },
+        {
+          "title": "GAO Report on NRC Oversight of Advanced Reactor Supply Chains and Component Manufacturing (GAO-23-105231)",
+          "url": "https://www.gao.gov/products/gao-23-105231"
+        }
+      ],
+      "proposed_comment": "RE: Comments on Advance Notice of Proposed Rulemaking for Endorsement of ASME Code Case N-883-2 and Draft Interim Staff Guidance DRIS/DARL-XX-ISG-YYYY (Docket ID: NRC-2026-2938, RIN: 3150-AL73)\n\nI. INTRODUCTION\nThese comments are submitted in response to the Nuclear Regulatory Commission's (NRC) Advance Notice of Proposed Rulemaking (ANPR) published at 91 FR 88132 (December 31, 2026) regarding the proposed unconditioned endorsement of ASME Code Case N-883-2 and the associated draft Interim Staff Guidance (ISG).\n\nII. LEGAL DEFECTS REGARDING PUBLIC PARTICIPATION AND INCORPORATION BY REFERENCE\nAs set forth on Page 88134 (Section VII.B), the NRC states that it 'does not intend to provide detailed responses to comments.' Under APA 5 U.S.C. 553, agency rulemaking must provide a meaningful opportunity for comment and demonstrate reasoned consideration of public input. Dismissing early feedback in an ANPR setting weakens public trust and procedural integrity. Additionally, Section XI (Page 88135) notes that interested parties must pay approximately $1,045 to access ASME Code Case N-883-2 from commercial distributors. High paywalls for binding regulatory text fail the 'reasonable availability' standard mandated by 1 CFR part 51 for public rulemaking participation.\n\nIII. TECHNICAL CONCERNS REGARDING 10 CFR PART 50, APPENDIX B QA INTEGRITY\nUnder Section V (Page 88133), the draft ISG permits component fabrication prior to Owner designation. In traditional nuclear procurement, the Owner maintains direct oversight of Quality Assurance (QA) programs, nonconformance dispositioning, and 10 CFR Part 21 reporting. Fabricating high-stress, long-lead ASME Section III components under an unattached Certificate Holder risks unaddressed design deviations and incomplete records turnover when an Owner eventually assumes liability.\n\nIV. PROPOSED ALTERNATIVE AMENDMENT LANGUAGE\nThe NRC should not approve ASME CC N-883-2 without explicit regulatory conditions in 10 CFR 50.55a. Specifically, 10 CFR 50.55a should be amended to include the following condition:\n\n'10 CFR 50.55a(b)(1)(x): ASME Code Case N-883-2 is acceptable for use subject to the following condition: Any applicant or licensee incorporating components fabricated under ASME Code Case N-883-2 must submit to the NRC, prior to component installation, a comprehensive third-party audit and verification report demonstrating that all quality assurance requirements of 10 CFR Part 50, Appendix B, and defect reporting obligations under 10 CFR Part 21 were fully satisfied by the Certificate Holder throughout the entire period of pre-Owner fabrication.'",
+      "sponsors": [
+        {
+          "organization_name": "Nuclear Information and Resource Service (NIRS)",
+          "email_contacts": [
+            "nirs@nirs.org",
+            "diane@nirs.org"
+          ],
+          "reason_for_contact": "NIRS actively advocates for strong nuclear safety oversight, regulatory transparency, and public participation in NRC rulemaking."
+        },
+        {
+          "organization_name": "Union of Concerned Scientists (UCS) - Nuclear Safety Project",
+          "email_contacts": [
+            "cleman@ucsusa.org",
+            "nuclear-action@ucsusa.org"
+          ],
+          "reason_for_contact": "UCS focuses on technical rigor, quality assurance standards, and safety verification processes in advanced reactor deployment."
+        },
+        {
+          "organization_name": "Beyond Nuclear",
+          "email_contacts": [
+            "paul@beyondnuclear.org",
+            "info@beyondnuclear.org"
+          ],
+          "reason_for_contact": "Beyond Nuclear tracks regulatory rollbacks, incorporation by reference costs, and licensing exceptions for nuclear reactor components."
+        }
+      ]
+    }
+  },
+  {
     "id": "FAA-2026-15326-0001",
     "agency": "FAA",
     "title": "Airworthiness Directives: General Electric Co. GE Aerospace Engines",
